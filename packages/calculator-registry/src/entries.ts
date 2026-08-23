@@ -115,7 +115,7 @@ const breadthEntries: RegistryEntry[] = [
     engines: ["E14", "E24"],
     title: "Savings Goal Calculator: How Much to Save Each Month",
     description:
-      "Work out the deposit needed each week, fortnight or month to reach a savings target by your chosen date, verified by re-running the forward calculation.",
+      "Work out the deposit needed each month, quarter or year to reach a savings target by your chosen date, verified by re-running the forward calculation.",
   }),
   simpleEntry({
     id: "AU-DEBT-001",
@@ -277,7 +277,7 @@ const entries: RegistryEntry[] = [
     id: "AU-PAY-001",
     slug: "pay-calculator",
     displayName: "Pay Calculator",
-    title: "Pay Calculator Australia: Take-Home Pay FY 2026-27",
+    title: "Pay Calculator Australia: Salary & Take-Home Pay FY 2026-27",
     description:
       "Australian pay calculator showing income tax, Medicare levy, study-loan repayments, employer super and PAYG withholding separately, each with its working.",
   }),

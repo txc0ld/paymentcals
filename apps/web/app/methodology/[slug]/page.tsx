@@ -70,13 +70,32 @@ export default async function MethodologyPage({ params }: { params: Promise<{ sl
             Statutory values come only from versioned, hash-verified rule packs citing official
             sources. Current status of the packs this calculator can use:
           </p>
-          <ul className="mt-4 grid gap-2">
+          <ul className="mt-4 grid gap-4">
             {packs.map((pack) => (
-              <li key={pack.rulePackId} className="flex flex-wrap items-baseline justify-between gap-2 border-b border-hairline pb-2">
-                <span className="font-mono text-[13px] text-ink">{pack.rulePackId}</span>
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-ink-3">
-                  {pack.status} · v{pack.rulesVersion}
-                </span>
+              <li key={pack.rulePackId} className="grid gap-2 border-b border-hairline pb-4">
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <span className="font-mono text-[13px] text-ink">{pack.rulePackId}</span>
+                  <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-ink-3">
+                    {pack.status} · v{pack.rulesVersion}
+                  </span>
+                </div>
+                <ul className="grid gap-1.5">
+                  {pack.sources.map((source) => (
+                    <li key={source.sourceId} className="grid gap-0.5 border-l border-hairline-strong pl-3">
+                      <a
+                        href={source.url}
+                        rel="noopener noreferrer"
+                        target="_blank"
+                        className="inline-flex min-h-11 items-center text-[13px] text-ink underline decoration-hairline-strong underline-offset-2 hover:decoration-current focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                      >
+                        {source.title}
+                      </a>
+                      <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-ink-3">
+                        {source.authority} · retrieved {source.retrievedAt.slice(0, 10)}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
               </li>
             ))}
           </ul>

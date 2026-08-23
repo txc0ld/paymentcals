@@ -10,6 +10,9 @@ export function GET(): Response {
   const lines = [
     "# PaymentCalcs",
     "",
+    "> Deterministic Australian financial calculators — pay, tax, mortgage, loans, savings",
+    "> and GST — where every result shows its working, assumptions and official sources.",
+    "",
     "Deterministic Australian financial calculators. Every result shows its working,",
     "assumptions, sources and limitations. Statutory values come from versioned rule",
     "packs citing official sources (ATO and state revenue offices) and are never",

@@ -24,8 +24,11 @@ export function CalculatorStructuredData({ id }: { id: string }) {
         url,
         applicationCategory: "FinanceApplication",
         operatingSystem: "Web",
+        inLanguage: "en-AU",
+        isAccessibleForFree: true,
         offers: { "@type": "Offer", price: "0", priceCurrency: "AUD" },
-        creator: { "@type": "Organization", name: "PaymentCalcs" },
+        // Entity link to the sitewide Organization node in the root layout graph.
+        creator: { "@id": `${SITE_URL}/#organization` },
       },
       {
         "@type": "BreadcrumbList",
