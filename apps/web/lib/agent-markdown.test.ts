@@ -26,10 +26,18 @@ describe("renderMarkdownForPath", () => {
       const calculator = renderMarkdownForPath(routePath(entry));
       expect(calculator, routePath(entry)).not.toBeNull();
       expect(calculator).toContain(entry.displayName);
+      // Every calculator's FAQ copy reaches the markdown twin, with no
+      // site-relative links left behind (agents read these out of context).
+      expect(calculator, routePath(entry)).toContain("## Common questions");
+      expect(calculator).not.toMatch(/\]\(\//);
 
       const methodology = renderMarkdownForPath(`/methodology/${entry.slug}`);
       expect(methodology, entry.slug).not.toBeNull();
       expect(methodology).toContain("## Engines and formulas");
+      if (entry.rulePackDependencies.length > 0) {
+        // Pack sources render inline: authority, linked title, retrieval date.
+        expect(methodology, entry.slug).toMatch(/\(retrieved \d{4}-\d{2}-\d{2}\)/);
+      }
     }
   });
 

@@ -2,10 +2,37 @@ import type { ReactNode } from "react";
 
 export interface FaqItem {
   question: string;
-  /** Plain-text answer used for FAQPage JSON-LD (no markup). */
+  /**
+   * Answer copy. Inline links use markdown syntax — `[label](/path)` — so the
+   * same string serves the HTML render, the FAQPage JSON-LD (links stripped to
+   * their labels) and the markdown twins served to agents.
+   */
   answer: string;
-  /** Optional richer rendering; falls back to the plain answer. */
-  render?: ReactNode;
+}
+
+const LINK_PATTERN = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+
+/** Answer with markdown links reduced to their labels, for JSON-LD. */
+export function faqPlainText(answer: string): string {
+  return answer.replace(LINK_PATTERN, "$1");
+}
+
+/** Answer with markdown links rendered as anchors. */
+function renderAnswer(answer: string): ReactNode[] {
+  const nodes: ReactNode[] = [];
+  let last = 0;
+  for (const match of answer.matchAll(LINK_PATTERN)) {
+    const index = match.index ?? 0;
+    if (index > last) nodes.push(answer.slice(last, index));
+    nodes.push(
+      <a key={index} href={match[2]}>
+        {match[1]}
+      </a>,
+    );
+    last = index + match[0].length;
+  }
+  if (last < answer.length) nodes.push(answer.slice(last));
+  return nodes;
 }
 
 /**
@@ -21,7 +48,7 @@ export function FaqSection({ title = "Common questions", items }: { title?: stri
     mainEntity: items.map((item) => ({
       "@type": "Question",
       name: item.question,
-      acceptedAnswer: { "@type": "Answer", text: item.answer },
+      acceptedAnswer: { "@type": "Answer", text: faqPlainText(item.answer) },
     })),
   };
   return (
@@ -35,7 +62,9 @@ export function FaqSection({ title = "Common questions", items }: { title?: stri
         {items.map((item) => (
           <div key={item.question}>
             <h3 className="mb-2 font-sans text-base font-bold uppercase tracking-wide">{item.question}</h3>
-            <div className="text-sm leading-6 text-ink-2">{item.render ?? <p>{item.answer}</p>}</div>
+            <div className="text-sm leading-6 text-ink-2">
+              <p>{renderAnswer(item.answer)}</p>
+            </div>
           </div>
         ))}
       </div>

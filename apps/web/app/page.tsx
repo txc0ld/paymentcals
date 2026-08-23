@@ -49,13 +49,16 @@ export default function HomePage() {
           <span className="editorial-badge reveal-up mb-10 inline-flex w-fit items-center font-mono text-[10px] uppercase tracking-[0.22em] text-ink-3">
             Rule_Grid // {calculatorRegistry.length} calculators
           </span>
-          <h1 className="reveal-up delay-1 max-w-[12ch] text-[length:var(--pc-text-h1)] font-medium leading-[0.92] tracking-[var(--pc-tracking-tight)] text-ink [text-wrap:balance]">
+          {/* "Know the number." is the display headline; the H1 carries the
+           * page's actual subject so search and answer engines see a
+           * descriptive top heading (visually it renders as the subtitle). */}
+          <p className="reveal-up delay-1 max-w-[12ch] text-[length:var(--pc-text-h1)] font-medium leading-[0.92] tracking-[var(--pc-tracking-tight)] text-ink [text-wrap:balance]">
             Know the <span className="text-ink-3">number.</span>
-          </h1>
-          <p className="reveal-up delay-2 mt-8 max-w-md text-[length:var(--pc-text-body)] leading-relaxed text-ink-2">
-            Deterministic Australian money calculators. Official rules, exact arithmetic, full
-            working.
           </p>
+          <h1 className="reveal-up delay-2 mt-8 max-w-md text-[length:var(--pc-text-body)] font-normal leading-relaxed text-ink-2">
+            Deterministic Australian financial calculators. Official rules, exact arithmetic, full
+            working.
+          </h1>
           <div className="reveal-up delay-2 mt-12">
             <Link href="/calculators" className="btn-editorial group inline-flex min-h-12 items-center gap-4 px-8 py-4 font-mono text-sm font-semibold uppercase tracking-[0.16em]">
               <span className="relative z-10">Open calculators</span>

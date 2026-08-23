@@ -1,6 +1,8 @@
 import { calculatorRegistry, routePath, type RegistryEntry } from "@paymentcalcs/calculator-registry";
 import { allAuRulePacks } from "@paymentcalcs/rules-au";
+import { calculatorFaqs } from "./calculator-faqs";
 import { ENGINE_NOTES } from "./engine-notes";
+import { latestRuleRetrievalDate } from "./rule-freshness";
 import { CONTENT_PAGES, type ContentPage } from "./site-content";
 import { SITE_NAME, SITE_URL } from "./site";
 
@@ -91,9 +93,16 @@ function engineNotesFor(entry: RegistryEntry) {
   });
 }
 
+/** FAQ answers carry markdown links with site-relative hrefs; make them absolute. */
+function absoluteLinks(markdown: string): string {
+  return markdown.replaceAll("](/", `](${SITE_URL}/`);
+}
+
 function calculatorMarkdown(entry: RegistryEntry): string[] {
   const notes = engineNotesFor(entry);
   const packs = allAuRulePacks.filter((pack) => entry.rulePackDependencies.includes(pack.domain));
+  const latestRetrieval = latestRuleRetrievalDate(entry.id);
+  const faqs = calculatorFaqs(entry.id);
   return [
     ...heading(`${entry.displayName} — ${SITE_NAME}`),
     entry.seo.description,
@@ -110,6 +119,16 @@ function calculatorMarkdown(entry: RegistryEntry): string[] {
           "",
           ...packs.map((pack) => `- ${pack.rulePackId} (${pack.status}, v${pack.rulesVersion})`),
           "",
+          ...(latestRetrieval
+            ? [`Statutory rules retrieved from official sources; latest retrieval ${latestRetrieval}.`, ""]
+            : []),
+        ]
+      : []),
+    ...(faqs.length > 0
+      ? [
+          "## Common questions",
+          "",
+          ...faqs.flatMap((item) => [`### ${item.question}`, "", absoluteLinks(item.answer), ""]),
         ]
       : []),
     `Full method: [${entry.displayName} methodology](${SITE_URL}/methodology/${entry.slug})`,
@@ -138,7 +157,13 @@ function methodologyMarkdown(entry: RegistryEntry): string[] {
           "",
           "Statutory values come only from versioned, hash-verified rule packs citing official sources.",
           "",
-          ...packs.map((pack) => `- ${pack.rulePackId}: ${pack.status} · v${pack.rulesVersion}`),
+          ...packs.flatMap((pack) => [
+            `- ${pack.rulePackId}: ${pack.status} · v${pack.rulesVersion}`,
+            ...pack.sources.map(
+              (source) =>
+                `  - ${source.authority}: [${source.title}](${source.url}) (retrieved ${source.retrievedAt.slice(0, 10)})`,
+            ),
+          ]),
           "",
         ]
       : []),

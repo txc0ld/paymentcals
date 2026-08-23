@@ -8,7 +8,10 @@ import { expect, test } from "@playwright/test";
 test.describe("homepage", () => {
   test("renders hero and calculator index, axe-clean", async ({ page }) => {
     await page.goto("/");
-    await expect(page.getByRole("heading", { level: 1 })).toContainText("Know the number.");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText(
+      "Deterministic Australian financial calculators.",
+    );
+    await expect(page.getByText("Know the number.")).toBeVisible();
     await expect(page.getByRole("link", { name: /Open calculators/i })).toBeVisible();
 
     const results = await new AxeBuilder({ page }).exclude("header nav").withTags(["wcag2a", "wcag2aa"]).analyze();
