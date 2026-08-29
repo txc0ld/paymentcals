@@ -131,6 +131,11 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
         "The balloon falls due as a lump sum on the final repayment date, and settling it typically means paying it, refinancing it or selling the vehicle — options that depend on your contract and are not modelled here. The calculator's job is to state the amount and the date it falls due. Refinancing the residual would be a new loan with its own rate, term and fees, which you can price in the [loan calculator](/au/loans-debt/loan-calculator).",
     },
     {
+      question: "Can I use this for a car loan under an ABN or for business use?",
+      answer:
+        "The schedule mathematics is identical whether the borrower is an individual, a sole trader or a company, so repayments, total interest and the balloon behave the same for a loan taken under an ABN. What differs for business use is tax treatment — GST credits, depreciation and interest deductibility — which this calculator does not model. GST on a business purchase price can be split out in the [GST calculator](/au/business/gst-calculator).",
+    },
+    {
       question: "Are dealer fees and on-road costs included?",
       answer:
         "Only to the extent you include them in the amount financed and the fee fields, which cover an establishment fee and an ongoing monthly fee. Registration, vehicle duty, insurance and dealer charges are not sourced by the calculator — add anything financed into the loan amount so the schedule charges interest on it. The [methodology page](/methodology/car-loan-calculator) lists the assumptions in full.",
@@ -382,6 +387,11 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
       question: "Does this calculator include stamp duty concessions?",
       answer:
         "Yes, where a jurisdiction's published concession schedule has been transcribed into a verified rule pack. Selecting a buyer type prices that scheme from its own rate table and shows the concessional duty beside the general-rate figure for the same value. Eligibility is assessed by the revenue office rather than here — the [stamp duty calculator](/au/property-mortgage/stamp-duty-calculator) shows the same figures with the full bracket ladder.",
+    },
+    {
+      question: "Does this calculate conveyancing fees?",
+      answer:
+        "Conveyancing and legal fees are professional charges set by the conveyancer or solicitor you engage rather than by statute, so there is no published rate table for the calculator to source them from. Enter the fee you have been quoted and it is added to the duty figure alongside your other upfront costs. The duty component itself always comes from the official rate table for the state or territory selected.",
     },
     {
       question: "Is lenders mortgage insurance included in the buying costs?",
@@ -728,9 +738,9 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
         "Indexation is applied once a year, on the date stated in the resolved rule pack, to any part of the debt that has been unpaid for the number of months the rules specify. The rate is published by the ATO and is based on the lower of the CPI and the Wage Price Index. This calculator applies one published year of indexation to the balance entered and does not project any later year.",
     },
     {
-      question: "Is the study-loan amount withheld from my pay the same as my compulsory repayment?",
+      question: "Is the HECS taken out of my pay each fortnight the same as my compulsory repayment?",
       answer:
-        "No. The study-loan component an employer withholds each pay is an estimate produced by the ATO withholding schedule, and it accumulates towards the compulsory repayment assessed on your return. The annual figure shown here is the assessed repayment, not a per-pay deduction, so the two can differ over a year — the [PAYG withholding calculator](/au/pay-tax/payg-withholding-calculator) shows the per-pay side from the published coefficients.",
+        "No. The study-loan component an employer withholds each week, fortnight or month is an estimate produced by the ATO withholding schedule, and it accumulates towards the compulsory repayment assessed on your return. The annual figure shown here is the assessed repayment, not a per-pay deduction, so the two can differ over a year — the [PAYG withholding calculator](/au/pay-tax/payg-withholding-calculator) shows the per-pay side from the published coefficients.",
     },
     {
       question: "Which loans count towards the compulsory repayment?",

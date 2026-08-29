@@ -133,7 +133,7 @@ const breadthEntries: RegistryEntry[] = [
     displayName: "Car Loan Calculator",
     category: "loans-debt",
     engines: ["E11"],
-    title: "Car Loan Calculator Australia: Repayments and Balloon",
+    title: "Car Loan Repayment Calculator Australia: Balloon and Residual",
     description:
       "Calculate car loan repayments with or without a balloon or residual payment. See total cost, total interest and the full schedule, period by period.",
   }),
@@ -199,9 +199,9 @@ const breadthEntries: RegistryEntry[] = [
     calculationClass: "B",
     engines: ["E08"],
     rulePacks: ["stamp-duty"],
-    title: "Property Purchase Costs Calculator Australia: Upfront Cash",
+    title: "Property Buying Costs Calculator Australia: Conveyancing and Duty",
     description:
-      "Add transfer duty to conveyancing, inspection, loan and registration costs for the total cash needed to buy. Duty comes from official state rate tables.",
+      "Add transfer duty to conveyancing fees, inspection, loan and registration costs for the total cash needed to buy. Duty comes from official state rate tables.",
   }),
   simpleEntry({
     id: "AU-BIZ-006",
