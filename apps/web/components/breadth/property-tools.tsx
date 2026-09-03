@@ -549,7 +549,7 @@ export function AffordabilityEstimate() {
           <EmptyState>Enter your income to see an indicative borrowing range under generic assumptions.</EmptyState>
         ) : range.high.isZero() ? (
           <div className="nexus-panel-soft grid min-w-0 gap-4 p-6 md:p-8">
-            <h2 className="text-lg font-semibold tracking-tight text-ink">No surplus under these assumptions</h2>
+            <h2 className="text-lg font-bold tracking-tight text-ink">No surplus under these assumptions</h2>
             <p className="text-[14px] leading-6 text-ink-2">
               After the expense floor and debt repayments there is no monthly surplus to service a
               loan in this model.

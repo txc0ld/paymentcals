@@ -2,7 +2,9 @@
 
 import { useEffect, useState } from "react";
 
-/** Persists the user choice locally; first visits use the native dark theme. */
+/** Persists the user choice locally; first visits use the native dark theme.
+ * Rendered inside the mix-blend-difference header, so it is styled in white
+ * like the other nav items: the blend inverts it against a light canvas. */
 export function ThemeToggle() {
   const [theme, setTheme] = useState<"light" | "dark" | null>(null);
 
@@ -33,7 +35,7 @@ export function ThemeToggle() {
       type="button"
       onClick={toggle}
       aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
-      className="nexus-quiet-button flex h-11 w-11 items-center justify-center text-ink-2 hover:text-ink focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus"
+      className="flex h-11 w-11 items-center justify-center border border-white/30 text-white/70 transition-colors duration-500 hover:border-white hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-white"
     >
       {theme === null ? (
         <span className="h-3.5 w-3.5 border-2 border-current" aria-hidden="true" />

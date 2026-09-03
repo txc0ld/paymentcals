@@ -43,9 +43,12 @@ export function parseLoanBasics(state: LoanBasicsState): ParsedLoanBasics {
   } else if (principal.money.minorUnits.startsWith("-")) {
     errors.principal = "The loan amount must be positive.";
   }
-  if (!/^\d+(\.\d+)?$/.test(state.ratePctRaw.trim())) {
+  const rateRaw = state.ratePctRaw.trim();
+  // An untouched rate field means "no result yet", not a mistake to flag in red.
+  const rateMissing = rateRaw === "";
+  if (!rateMissing && !/^\d+(\.\d+)?$/.test(rateRaw)) {
     errors.rate = "Enter the annual rate as a percentage, like 5.99.";
-  } else if (Number.parseFloat(state.ratePctRaw) > 30) {
+  } else if (Number.parseFloat(rateRaw) > 30) {
     errors.rate = "Rates above 30% are outside this calculator's domain.";
   }
   if (!/^\d+(\.\d+)?$/.test(state.termYearsRaw.trim()) || Number.parseFloat(state.termYearsRaw) <= 0 || Number.parseFloat(state.termYearsRaw) > 40) {
@@ -54,7 +57,7 @@ export function parseLoanBasics(state: LoanBasicsState): ParsedLoanBasics {
   if (state.interestOnly && (!/^\d+$/.test(state.ioYearsRaw.trim()) || Number.parseInt(state.ioYearsRaw, 10) >= Number.parseFloat(state.termYearsRaw || "0"))) {
     errors.io = "Interest-only years must be a whole number shorter than the term.";
   }
-  const ok = Object.keys(errors).length === 0 && principal.ok;
+  const ok = Object.keys(errors).length === 0 && principal.ok && !rateMissing;
   const ppy = PPY[state.frequency];
   return {
     principal: principal.ok ? moneyToDecimalString(principal.money) : "0",

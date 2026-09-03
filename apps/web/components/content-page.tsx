@@ -7,7 +7,7 @@ export function ContentPageArticle({ page, label }: { page: ContentPage; label: 
   return (
     <article className="mx-auto w-full max-w-[100rem] px-4 py-16 md:px-8 md:py-24">
       <p className="mb-4 font-mono text-[10px] uppercase tracking-[0.2em] text-ink-3">{label}</p>
-      <h1 className="max-w-[18ch] text-balance text-[length:var(--pc-text-h2)] font-semibold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-ink">
+      <h1 className="max-w-[18ch] text-balance text-[length:var(--pc-text-h2)] font-bold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-ink">
         {page.title}
       </h1>
       <p className="mt-4 max-w-[65ch] text-[15px] leading-7 text-ink-2">{page.intro}</p>
@@ -15,7 +15,7 @@ export function ContentPageArticle({ page, label }: { page: ContentPage; label: 
       <div className="mt-14 max-w-5xl">
         {page.sections.map((section) => (
           <section key={section.heading} className="border-t border-hairline py-8">
-            <h2 className="text-[length:var(--pc-text-h3)] font-semibold tracking-tight text-ink">
+            <h2 className="text-[length:var(--pc-text-h3)] font-bold tracking-tight text-ink">
               {section.heading}
             </h2>
             {section.paragraphs.map((paragraph) => (

@@ -49,7 +49,7 @@ export function CategoryDirectory({ category }: { category: string }) {
         <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-ink-3">
           Directory // {entries.length} nodes
         </span>
-        <h1 className="max-w-[16ch] text-balance text-[length:var(--pc-text-h2)] font-semibold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-ink">
+        <h1 className="max-w-[16ch] text-balance text-[length:var(--pc-text-h2)] font-bold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-ink">
           {CATEGORY_LABELS[category] ?? category}
         </h1>
         <p className="max-w-2xl text-[14px] leading-6 text-ink-2">

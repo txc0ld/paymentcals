@@ -34,19 +34,19 @@ export default function Page() {
         <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-ink-3">
           Directory // {calculatorRegistry.length} nodes
         </span>
-        <h1 className="text-balance text-[length:var(--pc-text-h2)] font-semibold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-ink">
+        <h1 className="text-balance text-[length:var(--pc-text-h2)] font-bold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-ink">
           All calculators
         </h1>
         <p className="max-w-2xl text-[14px] leading-6 text-ink-2">
           {calculatorRegistry.length} calculators live in this build, grouped by what you are
           working out. Every result shows its working, assumptions, sources and limitations.
         </p>
-        <nav aria-label="Categories" className="mt-2 flex flex-wrap gap-x-8 gap-y-3">
+        <nav aria-label="Categories" className="flex flex-wrap gap-x-8 gap-y-1">
           {CATEGORY_ORDER.map((category) => (
             <a
               key={category}
               href={`#${category}`}
-              className="font-mono text-[11px] uppercase tracking-[0.16em] text-[var(--pc-accent-text)] transition-colors duration-500 hover:text-ink"
+              className="inline-flex min-h-11 items-center font-mono text-[11px] uppercase tracking-[0.16em] text-[var(--pc-accent-text)] transition-colors duration-500 hover:text-ink focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus"
             >
               {CATEGORY_LABELS[category]}
             </a>
@@ -63,17 +63,17 @@ export default function Page() {
               <div className="mb-8 flex flex-wrap items-baseline justify-between gap-4 border-b border-hairline pb-5">
                 <h2
                   id={`${category}-heading`}
-                  className="text-2xl font-semibold tracking-[var(--pc-tracking-tight)] text-ink md:text-3xl"
+                  className="text-2xl font-bold tracking-[var(--pc-tracking-tight)] text-ink md:text-3xl"
                 >
                   {CATEGORY_LABELS[category]}
                 </h2>
-                <span className="flex items-baseline gap-6">
+                <span className="flex items-center gap-6">
                   <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-ink-3">
                     {entries.length} calculators
                   </span>
                   <Link
                     href={CATEGORY_PATHS[category] ?? "/calculators"}
-                    className="font-mono text-[10px] uppercase tracking-[0.18em] text-[var(--pc-accent-text)] transition-colors duration-500 hover:text-ink"
+                    className="inline-flex min-h-11 items-center font-mono text-[10px] uppercase tracking-[0.18em] text-[var(--pc-accent-text)] transition-colors duration-500 hover:text-ink focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus"
                   >
                     Category page ↗
                   </Link>

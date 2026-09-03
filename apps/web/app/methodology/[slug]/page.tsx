@@ -34,7 +34,7 @@ export default async function MethodologyPage({ params }: { params: Promise<{ sl
       <p className="mb-4 font-mono text-[10px] uppercase tracking-[0.2em] text-ink-3">
         Methodology · {entry.id}
       </p>
-      <h1 className="max-w-[18ch] text-balance text-[length:var(--pc-text-h2)] font-semibold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-ink">
+      <h1 className="max-w-[18ch] text-balance text-[length:var(--pc-text-h2)] font-bold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-ink">
         {entry.displayName}
       </h1>
       <p className="mt-4 max-w-[65ch] text-[15px] leading-7 text-ink-2">{entry.seo.description}</p>
@@ -42,7 +42,7 @@ export default async function MethodologyPage({ params }: { params: Promise<{ sl
       {/* max-w-5xl is the page measure; the intro above shares it so the
        * section rules and the engine grid line up on the same right edge. */}
       <div className="mt-14 max-w-5xl border-t border-hairline pt-8">
-        <h2 className="text-[length:var(--pc-text-h3)] font-semibold tracking-tight text-ink">Engines and formulas</h2>
+        <h2 className="text-[length:var(--pc-text-h3)] font-bold tracking-tight text-ink">Engines and formulas</h2>
         {/* rule-grid: engine counts are odd as often as not, and a gap-px fill
          * would paint the unfilled cell of the last row as a solid block. */}
         <ul className="rule-grid mt-6 md:grid-cols-2">
@@ -65,7 +65,7 @@ export default async function MethodologyPage({ params }: { params: Promise<{ sl
 
       {packs.length > 0 ? (
         <>
-          <h2 className="mt-12 border-t border-hairline pt-8 text-[length:var(--pc-text-h3)] font-semibold tracking-tight text-ink">Rule packs</h2>
+          <h2 className="mt-12 border-t border-hairline pt-8 text-[length:var(--pc-text-h3)] font-bold tracking-tight text-ink">Rule packs</h2>
           <p className="mt-2 text-[14px] leading-6 text-ink-2">
             Statutory values come only from versioned, hash-verified rule packs citing official
             sources. Current status of the packs this calculator can use:
@@ -102,7 +102,7 @@ export default async function MethodologyPage({ params }: { params: Promise<{ sl
         </>
       ) : null}
 
-      <h2 className="mt-12 border-t border-hairline pt-8 text-[length:var(--pc-text-h3)] font-semibold tracking-tight text-ink">Verification</h2>
+      <h2 className="mt-12 border-t border-hairline pt-8 text-[length:var(--pc-text-h3)] font-bold tracking-tight text-ink">Verification</h2>
       <p className="mt-2 text-[14px] leading-6 text-ink-2">
         Engines carry boundary tests at every bracket edge, property-based tests, reconciliation
         invariants and, where official worked examples exist, tests that reproduce them exactly.

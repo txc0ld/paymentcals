@@ -97,13 +97,19 @@ const SITE_JSON_LD = JSON.stringify({
 });
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  // next/font variables go on the root element: tokens.css resolves
+  // var(--font-jakarta) at :root, where a body-scoped variable is invisible.
   return (
-    <html lang="en-AU" suppressHydrationWarning className="scroll-smooth">
+    <html
+      lang="en-AU"
+      suppressHydrationWarning
+      className={`${jakarta.variable} ${geistMono.variable} scroll-smooth`}
+    >
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
       </head>
       <body
-        className={`${jakarta.variable} ${geistMono.variable} min-h-[100dvh] bg-canvas text-ink selection:bg-accent selection:text-accent-contrast`}
+        className="min-h-[100dvh] bg-canvas text-ink selection:bg-accent selection:text-accent-contrast"
       >
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: SITE_JSON_LD }} />
 
@@ -161,12 +167,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <a
                 href="https://fantomlabs.io"
                 rel="noopener"
-                className="font-mono text-[11px] uppercase tracking-[0.14em] text-ink-3 transition-colors duration-500 hover:text-ink focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                className="inline-flex min-h-8 w-fit items-center font-mono text-[11px] uppercase tracking-[0.14em] text-ink-3 transition-colors duration-500 hover:text-ink focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus"
               >
                 A website by Fantom Labs ↗
               </a>
             </div>
-            <div className="grid content-start gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-3">
+            <div className="grid content-start gap-0.5 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-3 *:py-1.5">
               <span className="text-ink-2">Trust</span>
               <Link href="/sources" className="transition-colors duration-500 hover:text-ink">Sources &amp; rule packs</Link>
               <Link href="/changelog" className="transition-colors duration-500 hover:text-ink">Changelog</Link>
@@ -176,7 +182,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <span>Your numbers stay on your device</span>
               <span>No accounts. No ads.</span>
             </div>
-            <div className="grid content-start gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-3">
+            <div className="grid content-start gap-0.5 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-3 *:py-1.5">
               <span className="text-ink-2">Status</span>
               <span>P0 build · pre-launch preview</span>
               <Link href="/developers" className="transition-colors duration-500 hover:text-ink">For developers &amp; agents</Link>

@@ -34,21 +34,22 @@ export function CalculatorHeader({
       <div className="flex min-w-0 flex-wrap items-center justify-between gap-x-6 gap-y-4">
         {/* Accent titles (owner directive): display-size text, so the 3.75:1
          * light-theme ratio meets the WCAG large-text threshold. */}
-        <h1 className="text-balance text-[length:var(--pc-text-h2)] font-semibold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-accent">
+        <h1 className="text-balance text-[length:var(--pc-text-h2)] font-bold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-accent">
           {meta.title}
         </h1>
         {modeControl}
       </div>
       {/* Each rule travels with the item that follows it, so a wrapped meta
-       * line never ends on a dangling separator. */}
-      <div className="flex min-w-0 flex-wrap items-center gap-x-4 gap-y-3 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-3">
+       * line never ends on a dangling separator; below sm the line always
+       * wraps, so the rules are dropped rather than lead a line. */}
+      <div className="flex min-w-0 flex-wrap items-center gap-x-6 gap-y-3 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-3 sm:gap-x-4">
         <span>{meta.jurisdictionLabel}</span>
         <span className="flex min-w-0 items-center gap-x-4">
-          <span aria-hidden="true" className="h-3 w-px shrink-0 bg-hairline-strong" />
+          <span aria-hidden="true" className="hidden h-3 w-px shrink-0 bg-hairline-strong sm:block" />
           <span>{meta.periodLabel}</span>
         </span>
         <span className="flex min-w-0 items-center gap-x-4">
-          <span aria-hidden="true" className="h-3 w-px shrink-0 bg-hairline-strong" />
+          <span aria-hidden="true" className="hidden h-3 w-px shrink-0 bg-hairline-strong sm:block" />
           <span title={CLASS_DESCRIPTIONS[meta.calculationClass]}>
             {CLASS_DESCRIPTIONS[meta.calculationClass]}
           </span>
@@ -57,7 +58,7 @@ export function CalculatorHeader({
         {methodologyHref ? (
           <a
             href={methodologyHref}
-            className="text-[var(--pc-accent-text)] underline decoration-hairline-strong underline-offset-2 hover:decoration-current focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus"
+            className="inline-flex min-h-11 items-center text-[var(--pc-accent-text)] underline decoration-hairline-strong underline-offset-2 hover:decoration-current focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus"
           >
             Methodology
           </a>

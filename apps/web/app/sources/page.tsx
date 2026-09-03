@@ -15,7 +15,7 @@ export default function SourcesPage() {
         <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-ink-3">
           Source register // Australia
         </span>
-        <h1 className="text-balance text-[length:var(--pc-text-h2)] font-semibold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-ink">
+        <h1 className="text-balance text-[length:var(--pc-text-h2)] font-bold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-ink">
           Sources
         </h1>
         <p className="max-w-2xl text-[15px] leading-7 text-ink-2">

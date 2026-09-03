@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { calculatorRegistry } from "@paymentcalcs/calculator-registry";
+import { allAuRulePacks } from "@paymentcalcs/rules-au";
 import { StrataCanvas } from "../components/strata-canvas";
 import { StatCounter } from "../components/stat-counter";
 
@@ -38,6 +39,10 @@ const CAPABILITIES = [
   },
 ];
 
+/* Real build counts, never typed by hand: the pack figure drifts every time
+ * a pack is authored, so it is read from the same array /sources renders. */
+const ACTIVE_PACK_COUNT = allAuRulePacks.filter((pack) => pack.status === "active").length;
+
 export default function HomePage() {
   return (
     <>
@@ -55,7 +60,7 @@ export default function HomePage() {
           <p className="reveal-up delay-1 max-w-[12ch] text-[length:var(--pc-text-h1)] font-medium leading-[0.92] tracking-[var(--pc-tracking-tight)] text-ink [text-wrap:balance]">
             Know the <span className="text-ink-3">number.</span>
           </p>
-          <h1 className="reveal-up delay-2 mt-8 max-w-md text-[length:var(--pc-text-body)] font-normal leading-relaxed text-ink-2">
+          <h1 className="reveal-up delay-2 mt-8 max-w-md font-sans text-[length:var(--pc-text-body)] font-normal normal-case leading-relaxed tracking-normal text-ink-2">
             Deterministic Australian financial calculators. Official rules, exact arithmetic, full
             working.
           </h1>
@@ -70,7 +75,7 @@ export default function HomePage() {
 
       {/* S2 — Sources row */}
       <section aria-label="Rule sources" className="border-y border-hairline px-4 py-10 md:px-8">
-        <div className="mx-auto flex w-full max-w-[100rem] flex-wrap items-baseline gap-x-12 gap-y-4">
+        <div className="mx-auto flex w-full max-w-[100rem] flex-wrap items-baseline gap-x-8 gap-y-4 lg:gap-x-10">
           <h2 className="font-mono text-[10px] font-normal uppercase tracking-[0.2em] text-ink-3">
             Rules cited from
           </h2>
@@ -219,7 +224,7 @@ export default function HomePage() {
         <div className="mx-auto grid w-full max-w-[100rem] gap-12 md:grid-cols-3">
           {[
             { value: calculatorRegistry.length, suffix: "", label: "Calculators live in this build" },
-            { value: 22, suffix: "", label: "Versioned rule packs, each citing its source" },
+            { value: ACTIVE_PACK_COUNT, suffix: "", label: "Versioned rule packs, each citing its source" },
             { value: 100, suffix: "%", label: "Of results render their full working" },
           ].map((stat, index) => (
             <div key={stat.label} className={`reveal-up delay-${index} grid gap-3 border-l border-hairline pl-6`}>

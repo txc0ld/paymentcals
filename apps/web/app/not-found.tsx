@@ -21,7 +21,7 @@ export default function NotFound() {
   return (
     <section className="mx-auto w-full max-w-[100rem] px-4 py-16 md:px-8 md:py-24">
       <p className="mb-4 font-mono text-[10px] uppercase tracking-[0.2em] text-ink-3">HTTP 404</p>
-      <h1 className="max-w-[18ch] text-balance text-[length:var(--pc-text-h2)] font-semibold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-ink">
+      <h1 className="max-w-[18ch] text-balance text-[length:var(--pc-text-h2)] font-bold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-ink">
         No page at this address
       </h1>
       <p className="mt-4 max-w-[65ch] text-[15px] leading-7 text-ink-2">

@@ -29,13 +29,16 @@
   --font-mono: var(--pc-font-mono);
 }
 
-h1,
-h2,
-h3 {
-  font-family: var(--pc-font-display);
-  font-weight: 700;
-  letter-spacing: 0.01em;
-  text-transform: uppercase;
+/* Base layer so weight/case utilities on individual headings still win. */
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-family: var(--pc-font-display);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+  }
 }
 
 html {
