@@ -752,7 +752,7 @@ export function StampDutyCalculator({ variant }: { variant: "duty" | "buying_cos
                 </div>
                 <p className="text-[12px] leading-5 text-ink-2">
                   Each figure is computed from that jurisdiction&rsquo;s own rule pack and its own published
-                  method — per-$100 bands, percentage bands or a statutory formula. The rows are listed in a
+                  method: per-$100 bands, percentage bands or a statutory formula. The rows are listed in a
                   fixed order and are not ranked. They are not directly comparable as a like-for-like cost:
                   thresholds, concessions, first-home schemes, foreign surcharges and land-tax treatment differ by
                   jurisdiction and none of them are modelled here.

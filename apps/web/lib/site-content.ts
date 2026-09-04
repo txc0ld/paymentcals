@@ -27,12 +27,12 @@ export const ABOUT_PAGE: ContentPage = {
   description:
     "What PaymentCalcs is, how its calculators are built, and the rules the project holds itself to.",
   intro:
-    "PaymentCalcs is an independent Australian project that builds deterministic financial calculators: pay, tax, mortgage, property, loan, savings and small-business arithmetic. Every result renders its full working — formulas, intermediate values, assumptions, sources and limitations — beside the number.",
+    "PaymentCalcs is an independent Australian project that builds deterministic financial calculators: pay, tax, mortgage, property, loan, savings and small-business arithmetic. Every result renders its full working (formulas, intermediate values, assumptions, sources and limitations) beside the number.",
   sections: [
     {
       heading: "How the numbers are produced",
       paragraphs: [
-        "No statutory value is written from memory. Every rate, threshold and bracket lives in a versioned rule pack that records the official document it came from — source URL, publishing authority, retrieval date and a content hash of the retrieved document — so any figure on the site can be traced back to its source.",
+        "No statutory value is written from memory. Every rate, threshold and bracket lives in a versioned rule pack that records the official document it came from (source URL, publishing authority, retrieval date and a content hash of the retrieved document), so any figure on the site can be traced back to its source.",
         "Calculation engines are pure functions of the request and the rule packs. They perform no network access and read no clock, so the same inputs against the same pack versions always produce the same result. Money is held in integer cents; rate arithmetic uses decimal maths, never floating point.",
         "If a verified rule pack cannot be resolved for the selected jurisdiction and date, the calculator says so and stops. It never substitutes another year's rules, another state's rates, or a plausible number. No large language model takes part in any calculation path.",
       ],
@@ -67,7 +67,7 @@ export const CONTACT_PAGE: ContentPage = {
     {
       heading: "Report a wrong number",
       paragraphs: [
-        "If a figure looks wrong, open an issue with the calculator name, your inputs, the result you saw and — ideally — a link to the official source you compared against. A discrepancy against an official ATO or state revenue office figure is treated as a release-gating bug, not a cosmetic one.",
+        "If a figure looks wrong, open an issue with the calculator name, your inputs, the result you saw and, ideally, a link to the official source you compared against. A discrepancy against an official ATO or state revenue office figure is treated as a release-gating bug, not a cosmetic one.",
       ],
       links: [{ label: "Open an issue on GitHub", href: GITHUB_ISSUES_URL }],
     },
@@ -107,20 +107,20 @@ export const PRIVACY_PAGE: ContentPage = {
       paragraphs: [
         "Calculations run entirely in your browser. The numbers you type are not sent to a server to be computed and are not stored by the site's operators.",
         "Saved scenarios are written to your browser's local storage (IndexedDB) on your device only. Deleting your browser data deletes them; there is no copy anywhere else.",
-        "The share feature encodes a scenario into the link itself. A shared link carries those inputs to whoever you give it to — sharing is always your explicit action.",
+        "The share feature encodes a scenario into the link itself. A shared link carries those inputs to whoever you give it to. Sharing is always your explicit action.",
       ],
     },
     {
       heading: "Analytics",
       paragraphs: [
         "In production the site measures page visits with Plausible and Ahrefs Analytics, which are cookieless, and Google Analytics 4, which sets cookies to tell repeat visits apart. There is no account identity to join any of this to.",
-        "Custom analytics events pass through an allowlist layer that rejects any property carrying a money amount, income, balance, rate-as-personal-fact, age or free text — this rejection is enforced by tests. Plausible receives the page path only. Ahrefs Analytics and Google Analytics record the page address as the browser reports it, which can include a scenario string when you open a shared link.",
+        "Custom analytics events pass through an allowlist layer that rejects any property carrying a money amount, income, balance, rate-as-personal-fact, age or free text. This rejection is enforced by tests. Plausible receives the page path only. Ahrefs Analytics and Google Analytics record the page address as the browser reports it, which can include a scenario string when you open a shared link.",
       ],
     },
     {
       heading: "What does not exist here",
       paragraphs: [
-        "No accounts or sign-in. No advertising or ad trackers. No sale or sharing of personal information. No server-side database of user data — there is nothing to breach and nothing to subpoena.",
+        "No accounts or sign-in. No advertising or ad trackers. No sale or sharing of personal information. No server-side database of user data. There is nothing to breach and nothing to subpoena.",
         "Questions about this policy go through the public issue tracker.",
       ],
       links: [{ label: "Contact", href: "/contact" }],
@@ -134,7 +134,7 @@ export const DEVELOPERS_PAGE: ContentPage = {
   description:
     "Machine-readable surfaces of PaymentCalcs: llms.txt, markdown content negotiation, sitemap, structured data and the open-source repository.",
   intro:
-    "PaymentCalcs publishes its content in machine-readable forms so AI agents and developers can read the same numbers, methods and caveats people see — without scraping rendered HTML.",
+    "PaymentCalcs publishes its content in machine-readable forms so AI agents and developers can read the same numbers, methods and caveats people see, without scraping rendered HTML.",
   sections: [
     {
       heading: "When to use PaymentCalcs",
@@ -159,7 +159,7 @@ export const DEVELOPERS_PAGE: ContentPage = {
     {
       heading: "Source code",
       paragraphs: [
-        "The entire site is open source: engines, rule packs, tests and this page. The rule-pack format — source URL, authority, retrieval date, content hash, review status — is documented in the repository, and every pack's provenance is listed on the sources page.",
+        "The entire site is open source: engines, rule packs, tests and this page. The rule-pack format (source URL, authority, retrieval date, content hash, review status) is documented in the repository, and every pack's provenance is listed on the sources page.",
         "There is no public HTTP API and no first-party MCP server yet. If you build against the repository's engines directly, pin a commit: rule packs change when the law does.",
       ],
       links: [{ label: "github.com/txc0ld/paymentcals", href: GITHUB_URL }],

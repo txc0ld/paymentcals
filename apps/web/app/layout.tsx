@@ -50,7 +50,7 @@ const THEME_INIT = `(function(){try{var s=localStorage.getItem("pc-theme");docum
  * site-search endpoint to point one at.
  */
 const SITE_DESCRIPTION =
-  "Deterministic Australian financial calculators — pay, tax, mortgage, loans, savings and business. Every result shows its working, assumptions, sources and limitations; statutory values come from versioned rule packs citing official sources.";
+  "Deterministic Australian financial calculators for pay, tax, mortgage, loans, savings and business. Every result shows its working, assumptions, sources and limitations; statutory values come from versioned rule packs citing official sources.";
 
 const SITE_JSON_LD = JSON.stringify({
   "@context": "https://schema.org",
@@ -197,7 +197,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </div>
             <div className="grid content-start gap-0.5 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-3 *:py-1.5">
               <span className="text-ink-2">Status</span>
-              <span>P0 build · pre-launch preview</span>
+              <a
+                href="https://github.com/txc0ld/paymentcals"
+                rel="noopener"
+                className="transition-colors duration-500 hover:text-ink"
+              >
+                Open source on GitHub ↗
+              </a>
               <Link href="/developers" className="transition-colors duration-500 hover:text-ink">For developers &amp; agents</Link>
               <span>© {new Date().getFullYear()} PaymentCalcs</span>
             </div>
@@ -207,14 +213,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <RevealObserver />
         <PageViewTracker />
         {process.env.NODE_ENV === "production" ? (
-          // script.manual.js: no automatic pageviews. The URL carries scenario
+          // lazyOnload: analytics load after the page is idle, off the
+          // interaction-critical path (TBT measured 540-630ms on throttled mobile
+          // with gtag alone at ~174KB). script.manual.js: no automatic pageviews. The URL carries scenario
           // state in ?s=, so pageviews are emitted path-only through
           // analytics-safe (PageViewTracker) — never the full URL (§18.4).
           <Script
             defer
             data-domain="paymentcalcs.com"
             src="https://plausible.io/js/script.manual.js"
-            strategy="afterInteractive"
+            strategy="lazyOnload"
           />
         ) : null}
         {process.env.NODE_ENV === "production" ? (
@@ -224,7 +232,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             async
             data-key="b8lMHh3xHhRhvXuaku6K8A"
             src="https://analytics.ahrefs.com/analytics.js"
-            strategy="afterInteractive"
+            strategy="lazyOnload"
           />
         ) : null}
         {process.env.NODE_ENV === "production" ? (
@@ -234,9 +242,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Script
               async
               src="https://www.googletagmanager.com/gtag/js?id=G-G68G9EJR79"
-              strategy="afterInteractive"
+              strategy="lazyOnload"
             />
-            <Script id="ga4-init" strategy="afterInteractive">
+            <Script id="ga4-init" strategy="lazyOnload">
               {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());

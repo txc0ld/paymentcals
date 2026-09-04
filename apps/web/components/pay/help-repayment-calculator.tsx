@@ -567,8 +567,8 @@ export function HelpRepaymentCalculator() {
                   <p className="max-w-2xl text-[13px] leading-5 text-ink-2">
                     Indexation applies on {appliesOn} to debt that has been unpaid for{" "}
                     {indexationRules.unpaidForMonths} months or more, at the lower of CPI and WPI
-                    (published by the ATO). This is one year&rsquo;s published indexation applied once —
-                    no later year is projected.
+                    (published by the ATO). This is one year&rsquo;s published indexation applied once.
+                    No later year is projected.
                   </p>
                   <table className="w-full border-collapse text-left">
                     <caption className="sr-only">

@@ -43,7 +43,7 @@ export function TimelineEditor({
     <div className="grid gap-4">
       <p className="text-[13px] leading-5 text-ink-3">
         Scheduled model: each event takes effect from the first repayment date on or after its date,
-        in order — rate changes first, then offset movements, repayments and fees. Mid-period timing
+        in order: rate changes first, then offset movements, repayments and fees. Mid-period timing
         is not modelled.
       </p>
       <ol className="grid gap-4">

@@ -517,7 +517,7 @@ function IncomeRangeSection({
       </div>
       <p className="text-[12px] leading-5 text-ink-3">
         Positions compare your taxable income with all taxable individuals in the ATO&rsquo;s{" "}
-        {pack.rules.incomeYear} statistics ({Number(pack.rules.totalIndividuals).toLocaleString("en-AU")} people) —
+        {pack.rules.incomeYear} statistics ({Number(pack.rules.totalIndividuals).toLocaleString("en-AU")} people),
         a historical distribution, not a ranking of current incomes.
       </p>
     </section>
@@ -1474,7 +1474,7 @@ export function PayCalculator({ variant }: { variant: PayVariant }) {
                   <MoneyField
                     id="pay-compare"
                     label="Annual gross to compare"
-                    description="Same settings, different salary — a pay-rise check."
+                    description="Same settings, different salary: a pay-rise check."
                     value={state.compareRaw}
                     onChange={(compareRaw) => patch({ compareRaw })}
                   />
@@ -1571,7 +1571,7 @@ export function PayCalculator({ variant }: { variant: PayVariant }) {
                 {solvedForTarget && solvedForTarget.status === "solved" ? (
                   <p className="text-[12px] leading-5 text-ink-3">
                     Solved by bisection over the full forward engine in {solvedForTarget.iterations}{" "}
-                    iterations, then re-run on the solved gross — the verified net above is the engine&rsquo;s
+                    iterations, then re-run on the solved gross. The verified net above is the engine&rsquo;s
                     own answer, not the solver&rsquo;s. {NET_TO_GROSS_TOLERANCE_NOTE}
                   </p>
                 ) : null}

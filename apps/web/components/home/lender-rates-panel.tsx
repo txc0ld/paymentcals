@@ -55,7 +55,7 @@ export function LenderRatesPanel({ id, onUse }: { id: string; onUse: (ratePercen
         open={open}
         onToggle={setOpen}
         heading={`Published average rates (RBA F5, ${monthLabel(pack.rules.observationDate)})`}
-        summary="Reserve Bank of Australia published averages of lender rates — not offers or advertised rates."
+        summary="Reserve Bank of Australia published averages of lender rates, not offers or advertised rates."
       >
         <ul className="grid min-w-0 gap-2">
           {pack.rules.series.map((series) => (

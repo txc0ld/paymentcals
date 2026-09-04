@@ -432,7 +432,7 @@ export function SavingsCalculator({ variant }: { variant: "compound" | "goal" })
               </div>
               <p className="text-[12px] leading-5 text-ink-3">
                 Each cell is a full re-run of the same engine on the same starting balance, compounding and
-                timing — nine simulations in total, with only the rate and the deposit changed. Rates are not
+                timing: nine simulations in total, with only the rate and the deposit changed. Rates are not
                 offers and a deposit you have not committed to is not a plan.
               </p>
             </section>
@@ -463,7 +463,7 @@ export function SavingsCalculator({ variant }: { variant: "compound" | "goal" })
               "Tax on interest, account fees and inflation are excluded from the nominal figures.",
               ...(realValue?.ok
                 ? [
-                    `The real-value column uses the ABS All groups CPI actually published between ${realValue.window.fromQuarter.date} and ${realValue.window.toQuarter.date} — a window the same length as your projection. It is a historical yardstick, not a forecast of future inflation.`,
+                    `The real-value column uses the ABS All groups CPI actually published between ${realValue.window.fromQuarter.date} and ${realValue.window.toQuarter.date}, a window the same length as your projection. It is a historical yardstick, not a forecast of future inflation.`,
                   ]
                 : []),
             ]}

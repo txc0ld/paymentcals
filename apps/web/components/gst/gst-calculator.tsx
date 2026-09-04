@@ -695,7 +695,7 @@ export function GstCalculator() {
                         {formatMoney(reverseTarget.verified.exclusiveAmount)} excluding GST
                         {reverseTarget.overshoot.isZero()
                           ? ", exactly the net amount entered"
-                          : ` — ${formatMoney(moneyFromDecimalString("AUD", reverseTarget.overshoot.toFixed(2), 2))} above the net amount entered, because invoice amounts move in whole cents`}
+                          : `, ${formatMoney(moneyFromDecimalString("AUD", reverseTarget.overshoot.toFixed(2), 2))} above the net amount entered, because invoice amounts move in whole cents`}
                         . The solver reached this in {reverseTarget.iterations}{" "}
                         {reverseTarget.iterations === 1 ? "iteration" : "iterations"}
                         {reverseTarget.discontinuity ? ", stopping at the cent boundary inside the bracket" : ""}.

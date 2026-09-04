@@ -30,7 +30,7 @@ const CAPABILITIES = [
   },
   {
     title: "Every result shows its working",
-    body: "Formulas, intermediate values, assumptions, sources and limitations render beside every figure — not behind a support ticket.",
+    body: "Formulas, intermediate values, assumptions, sources and limitations render beside every figure, not behind a support ticket.",
     wide: true,
   },
   {
@@ -198,7 +198,7 @@ export default function HomePage() {
               stamp duty for every state and territory, mortgage and loan schedules run as full
               period-by-period ledgers, savings projections and GST arithmetic. Every statutory
               rate and threshold comes from a versioned rule pack citing the official document it
-              was taken from — never from memory, and never from a model.
+              was taken from, never from memory and never from a model.
             </p>
             <p>
               Calculations run in your browser over exact integer-cent arithmetic. If a verified

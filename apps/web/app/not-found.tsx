@@ -25,7 +25,7 @@ export default function NotFound() {
         No page at this address
       </h1>
       <p className="mt-4 max-w-[65ch] text-[15px] leading-7 text-ink-2">
-        The path does not exist on this site — it may be mistyped, moved or never built. Where to
+        The path does not exist on this site. It may be mistyped, moved or never built. Where to
         look instead:
       </p>
       <ul className="mt-10 grid max-w-3xl gap-px border-t border-hairline">

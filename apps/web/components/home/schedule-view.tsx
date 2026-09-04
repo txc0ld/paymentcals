@@ -175,7 +175,7 @@ export function ScheduleView({
           ? " "
           : ` Payments and principal exclude fees; ${formatMajor(result.totalFees)} in fees over the loan is reported separately. `}
         Reconciliation{" "}
-        {result.reconciliationPassed ? "passed for every period." : "FAILED — this result is not valid."}
+        {result.reconciliationPassed ? "passed for every period." : "FAILED: this result is not valid."}
       </p>
     </div>
   );

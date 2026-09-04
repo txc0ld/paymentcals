@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { calculatorRegistry, routePath } from "@paymentcalcs/calculator-registry";
 import { allAuRulePacks } from "@paymentcalcs/rules-au";
 import { MethodologyStructuredData } from "../../../components/structured-data";
+import { socialCard } from "../../../lib/calculator-metadata";
 import { ENGINE_NOTES } from "../../../lib/engine-notes";
 import { latestRuleRetrievalDate } from "../../../lib/rule-freshness";
 
@@ -24,6 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `How the ${entry.displayName} Works: Method and Sources`,
     description: `The engines, formulas, rule packs, official sources and verification tests behind the PaymentCalcs ${entry.displayName}. Read this to check how each figure is produced.`,
     alternates: { canonical: `/methodology/${slug}` },
+    openGraph: socialCard(`/methodology/${slug}`, `How the ${entry.displayName} Works: Method and Sources`, `Engines, formulas, rule packs, official sources and verification behind the ${entry.displayName}.`, entry.id),
   };
 }
 

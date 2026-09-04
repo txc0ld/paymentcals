@@ -5,7 +5,7 @@ import { ImageResponse } from "next/og";
  * the mono wordmark, and exactly one accent element. System fonts only —
  * loading a custom face here would need a network fetch at build time.
  */
-export const alt = "PaymentCalcs — Australian financial calculators that show their working";
+export const alt = "PaymentCalcs: Australian financial calculators that show their working";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

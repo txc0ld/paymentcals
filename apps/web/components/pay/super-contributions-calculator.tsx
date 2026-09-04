@@ -439,7 +439,7 @@ export function SuperContributionsCalculator() {
                       </svg>
                       <p className="text-[12px] leading-5 text-ink-3">
                         Median balances by age group for {sex.toLowerCase()} taxpayers in the{" "}
-                        {effectiveIncomeRange.replace(/^[a-z]\.\s*/, "")} range, published cell by cell — the
+                        {effectiveIncomeRange.replace(/^[a-z]\.\s*/, "")} range, published cell by cell. The
                         source releases no all-income aggregate, so groups are never blended here.
                       </p>
                     </>

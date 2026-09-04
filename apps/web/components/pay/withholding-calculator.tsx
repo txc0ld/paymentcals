@@ -738,7 +738,7 @@ export function WithholdingCalculator() {
                     </span>
                     <span className="font-mono text-[13px] leading-6 tabular-nums text-ink">
                       {formatMoney(reconciliation.annualisedWithholding)} withheld over the year against an
-                      annual liability of {formatMoney(reconciliation.annualLiability)} — variance{" "}
+                      annual liability of {formatMoney(reconciliation.annualLiability)}, variance{" "}
                       {formatMoney(reconciliation.variance)}.
                     </span>
                     <span className="text-[12px] leading-5 text-ink-3">

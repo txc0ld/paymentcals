@@ -389,7 +389,7 @@ export function ContractorCalculator() {
           <WorkingPanel
             summary={
               result
-                ? `The year starts at ${WEEKDAYS_PER_YEAR} weekdays. Leave, public holidays and non-billable days come off it, utilisation is applied to what is left, and the revenue that covers your income, super replacement and overheads — plus the risk margin — is divided across those billable days.`
+                ? `The year starts at ${WEEKDAYS_PER_YEAR} weekdays. Leave, public holidays and non-billable days come off it, utilisation is applied to what is left, and the revenue that covers your income, super replacement and overheads, plus the risk margin, is divided across those billable days.`
                 : "Enter a target annual income to see the day rate and the working behind it."
             }
             steps={[

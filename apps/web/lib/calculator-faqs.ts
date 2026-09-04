@@ -12,7 +12,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "How do I add GST to a price?",
       answer:
-        "Select the add mode, enter the amount excluding GST, and the calculator applies the current Australian GST rate from the active rule pack to produce the GST amount and the GST-inclusive total. The rate is never hard-coded in the page — it is resolved from a versioned pack that cites the Australian Taxation Office, listed on the [sources page](/sources) with its retrieval date and content hash.",
+        "Select the add mode, enter the amount excluding GST, and the calculator applies the current Australian GST rate from the active rule pack to produce the GST amount and the GST-inclusive total. The rate is never hard-coded in the page. It is resolved from a versioned pack that cites the Australian Taxation Office, listed on the [sources page](/sources) with its retrieval date and content hash.",
     },
     {
       question: "How do I work out the GST included in a price?",
@@ -22,7 +22,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "How does GST registration work?",
       answer:
-        "Registration is required once your GST turnover reaches the relevant threshold, and the calculator displays the thresholds from its registration rule pack — a general threshold, a separate threshold for non-profit bodies, the number of days you have to register after reaching it, and the categories such as taxi and ride-sourcing that must register regardless of turnover. Those figures are reference-only and never feed the arithmetic on this page. The turnover test is applied to your current or projected twelve-month turnover, and registration itself is done with the Australian Taxation Office.",
+        "Registration is required once your GST turnover reaches the relevant threshold, and the calculator displays the thresholds from its registration rule pack: a general threshold, a separate threshold for non-profit bodies, the number of days you have to register after reaching it, and the categories such as taxi and ride-sourcing that must register regardless of turnover. Those figures are reference-only and never feed the arithmetic on this page. The turnover test is applied to your current or projected twelve-month turnover, and registration itself is done with the Australian Taxation Office.",
     },
     {
       question: "Why do my invoice lines not add up to the GST total?",
@@ -64,7 +64,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Is GST included in a contractor day rate?",
       answer:
-        "No — where you are registered, GST is quoted on top of the rate and is never treated as your revenue, because it is collected on behalf of the Australian Taxation Office. Switching the GST registered toggle adds the current rate from the active GST rule pack to the quoted figure while leaving the underlying rate unchanged. The [GST calculator](/au/business/gst-calculator) shows the registration turnover thresholds and the arithmetic in full.",
+        "No. Where you are registered, GST is quoted on top of the rate and is never treated as your revenue, because it is collected on behalf of the Australian Taxation Office. Switching the GST registered toggle adds the current rate from the active GST rule pack to the quoted figure while leaving the underlying rate unchanged. The [GST calculator](/au/business/gst-calculator) shows the registration turnover thresholds and the arithmetic in full.",
     },
     {
       question: "What is not included in the day rate calculation?",
@@ -74,7 +74,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Do contractors pay their own super and tax?",
       answer:
-        "Generally yes — both come out of the rate, because there is no employer withholding tax each payday and no employer super guarantee contribution unless the contract is one the guarantee treats as employment. Income tax on business profit is assessed at individual marginal rates and is typically prepaid through PAYG instalments, then settled when the return is lodged, and retirement saving comes from personal contributions paid into a fund. The [pay calculator](/au/pay-tax/pay-calculator) has a sole-trader mode that shows the annual tax position on business profit.",
+        "Generally yes. Both come out of the rate, because there is no employer withholding tax each payday and no employer super guarantee contribution unless the contract is one the guarantee treats as employment. Income tax on business profit is assessed at individual marginal rates and is typically prepaid through PAYG instalments, then settled when the return is lodged, and retirement saving comes from personal contributions paid into a fund. The [pay calculator](/au/pay-tax/pay-calculator) has a sole-trader mode that shows the annual tax position on business profit.",
     },
   ],
   "AU-DEBT-001": [
@@ -86,7 +86,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "What is the difference between the interest rate and the comparison rate?",
       answer:
-        "The interest rate prices the balance; a comparison rate is a single figure that folds prescribed fees into a rate on a standardised loan size and term. This calculator does not quote a comparison rate — it takes your rate, your establishment fee and your ongoing monthly fee as separate inputs and reports the actual dollars: total interest, total fees and total paid. Comparing the total cost of two offers in dollars sidesteps the standardised assumptions a comparison rate relies on.",
+        "The interest rate prices the balance; a comparison rate is a single figure that folds prescribed fees into a rate on a standardised loan size and term. This calculator does not quote a comparison rate. It takes your rate, your establishment fee and your ongoing monthly fee as separate inputs and reports the actual dollars: total interest, total fees and total paid. Comparing the total cost of two offers in dollars sidesteps the standardised assumptions a comparison rate relies on.",
     },
     {
       question: "How do fees change the cost of a personal loan?",
@@ -101,7 +101,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Does making extra repayments on a personal loan save interest?",
       answer:
-        "Yes, and the calculator prices it: an extra amount per period goes to principal, so the balance entering each subsequent period is lower and less interest is charged from then on. Whether your contract permits extra repayments without a fee is a matter for the loan terms, which are not modelled here — the [methodology page](/methodology/loan-calculator) lists every assumption and limitation.",
+        "Yes, and the calculator prices it: an extra amount per period goes to principal, so the balance entering each subsequent period is lower and less interest is charged from then on. Whether your contract permits extra repayments without a fee is a matter for the loan terms, which are not modelled here. The [methodology page](/methodology/loan-calculator) lists every assumption and limitation.",
     },
     {
       question: "Is a car loan calculated the same way?",
@@ -118,7 +118,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "What is a balloon payment on a car loan?",
       answer:
-        "A balloon or residual is an amount deliberately left outstanding at the end of the term, due as a lump sum on the final date. Because the schedule only has to amortise down to the balloon rather than to zero, each repayment is smaller — but the balloon reduces each repayment, not the amount you owe, so more of the balance carries interest for longer. The calculator shows the balloon due at term end beside the repayment and the total paid including it.",
+        "A balloon or residual is an amount deliberately left outstanding at the end of the term, due as a lump sum on the final date. Because the schedule only has to amortise down to the balloon rather than to zero, each repayment is smaller, but the balloon reduces each repayment, not the amount you owe, so more of the balance carries interest for longer. The calculator shows the balloon due at term end beside the repayment and the total paid including it.",
     },
     {
       question: "Does a balloon payment cost more overall?",
@@ -128,17 +128,17 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "What happens at the end of a car loan with a balloon?",
       answer:
-        "The balloon falls due as a lump sum on the final repayment date, and settling it typically means paying it, refinancing it or selling the vehicle — options that depend on your contract and are not modelled here. The calculator's job is to state the amount and the date it falls due. Refinancing the residual would be a new loan with its own rate, term and fees, which you can price in the [loan calculator](/au/loans-debt/loan-calculator).",
+        "The balloon falls due as a lump sum on the final repayment date, and settling it typically means paying it, refinancing it or selling the vehicle, options that depend on your contract and are not modelled here. The calculator's job is to state the amount and the date it falls due. Refinancing the residual would be a new loan with its own rate, term and fees, which you can price in the [loan calculator](/au/loans-debt/loan-calculator).",
     },
     {
       question: "Can I use this for a car loan under an ABN or for business use?",
       answer:
-        "The schedule mathematics is identical whether the borrower is an individual, a sole trader or a company, so repayments, total interest and the balloon behave the same for a loan taken under an ABN. What differs for business use is tax treatment — GST credits, depreciation and interest deductibility — which this calculator does not model. GST on a business purchase price can be split out in the [GST calculator](/au/business/gst-calculator).",
+        "The schedule mathematics is identical whether the borrower is an individual, a sole trader or a company, so repayments, total interest and the balloon behave the same for a loan taken under an ABN. What differs for business use is tax treatment (GST credits, depreciation and interest deductibility), which this calculator does not model. GST on a business purchase price can be split out in the [GST calculator](/au/business/gst-calculator).",
     },
     {
       question: "Are dealer fees and on-road costs included?",
       answer:
-        "Only to the extent you include them in the amount financed and the fee fields, which cover an establishment fee and an ongoing monthly fee. Registration, vehicle duty, insurance and dealer charges are not sourced by the calculator — add anything financed into the loan amount so the schedule charges interest on it. The [methodology page](/methodology/car-loan-calculator) lists the assumptions in full.",
+        "Only to the extent you include them in the amount financed and the fee fields, which cover an establishment fee and an ongoing monthly fee. Registration, vehicle duty, insurance and dealer charges are not sourced by the calculator. Add anything financed into the loan amount so the schedule charges interest on it. The [methodology page](/methodology/car-loan-calculator) lists the assumptions in full.",
     },
   ],
   "AU-DEBT-012": [
@@ -155,7 +155,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "How is the credit card minimum payment worked out?",
       answer:
-        "The minimum here is the greater of a percentage of the balance and a dollar floor, both of which are editable fields because card contracts differ. The calculator uses whatever percentage and floor you enter rather than assuming an industry standard — check your card's terms and set them to match. The cycle table shows the minimum computed for each statement period.",
+        "The minimum here is the greater of a percentage of the balance and a dollar floor, both of which are editable fields because card contracts differ. The calculator uses whatever percentage and floor you enter rather than assuming an industry standard. Check your card's terms and set them to match. The cycle table shows the minimum computed for each statement period.",
     },
     {
       question: "How much interest will I save by paying more than the minimum?",
@@ -170,7 +170,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Does new spending on the card change the payoff time?",
       answer:
-        "Yes — new spending is added to the balance in the cycle it occurs, so it both extends the schedule and increases the interest charged from that point. Enter a monthly spending figure to see the effect, or leave it at zero to model a card you have stopped using. If you are weighing consolidating the balance into a fixed-term loan, the [loan calculator](/au/loans-debt/loan-calculator) prices that alternative in total dollars.",
+        "Yes. New spending is added to the balance in the cycle it occurs, so it both extends the schedule and increases the interest charged from that point. Enter a monthly spending figure to see the effect, or leave it at zero to model a card you have stopped using. If you are weighing consolidating the balance into a fixed-term loan, the [loan calculator](/au/loans-debt/loan-calculator) prices that alternative in total dollars.",
     },
   ],
   "AU-HOME-001": [
@@ -204,12 +204,12 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "What is a mortgage simulator?",
       answer:
-        "It runs your loan forward on a scheduled ledger, one repayment period at a time, with dated events applied on the periods they actually fall in. Rate changes, extra repayments, offset balances and fees each land on their own date instead of being averaged across the term. Every period is reconciled — opening balance plus interest less repayment must equal the closing balance — and a reconciliation failure stops the result rather than being shown as a warning; the [methodology page](/methodology/mortgage-simulator) lists the invariants.",
+        "It runs your loan forward on a scheduled ledger, one repayment period at a time, with dated events applied on the periods they actually fall in. Rate changes, extra repayments, offset balances and fees each land on their own date instead of being averaged across the term. Every period is reconciled (opening balance plus interest less repayment must equal the closing balance), and a reconciliation failure stops the result rather than being shown as a warning; the [methodology page](/methodology/mortgage-simulator) lists the invariants.",
     },
     {
       question: "How do I compare two mortgage scenarios?",
       answer:
-        "Switch the simulator into compare mode and edit scenario A and scenario B separately; both run through the same ledger on the same loan so the difference is attributable to the events you changed. The results show each scenario's total interest and payoff date alongside the interest difference and the time difference between them. Nothing is inferred about which scenario suits you — the calculator reports the two schedules and the gap.",
+        "Switch the simulator into compare mode and edit scenario A and scenario B separately; both run through the same ledger on the same loan so the difference is attributable to the events you changed. The results show each scenario's total interest and payoff date alongside the interest difference and the time difference between them. Nothing is inferred about which scenario suits you. The calculator reports the two schedules and the gap.",
     },
     {
       question: "Does the simulator model daily interest accrual?",
@@ -224,7 +224,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Are the simulator's interest rates real lender rates?",
       answer:
-        "No — every rate in the simulator is a figure you enter, including the dated changes. The calculator holds no lender pricing and makes no forecast of where rates go next. It reports what the schedule does at the rates and dates you supply, with those inputs listed in the assumptions.",
+        "No. Every rate in the simulator is a figure you enter, including the dated changes. The calculator holds no lender pricing and makes no forecast of where rates go next. It reports what the schedule does at the rates and dates you supply, with those inputs listed in the assumptions.",
     },
     {
       question: "Why does the payoff date move when I add a fee?",
@@ -246,7 +246,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Is it better to make regular extra repayments or one lump sum?",
       answer:
-        "The calculator prices both and shows the difference rather than ranking them: enter an amount per repayment period, a one-off lump sum on a chosen date, or both. A lump sum paid earlier sits against the balance for more periods, while regular extras build up gradually — the ledger applies each on its own date so timing is reflected, not assumed. Compare the two interest-saved figures to see the trade-off in dollars.",
+        "The calculator prices both and shows the difference rather than ranking them: enter an amount per repayment period, a one-off lump sum on a chosen date, or both. A lump sum paid earlier sits against the balance for more periods, while regular extras build up gradually. The ledger applies each on its own date so timing is reflected, not assumed. Compare the two interest-saved figures to see the trade-off in dollars.",
     },
     {
       question: "Do extra repayments stay available if I need the money back?",
@@ -256,7 +256,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Does the calculator account for extra repayment limits or fees?",
       answer:
-        "No — annual extra repayment caps, break costs on fixed rates and redraw fees vary by contract and are not modelled here, which the limitations panel states. The schedule assumes every extra repayment you enter is accepted on its date. Check the caps in your loan contract before treating the saving as achievable.",
+        "No. Annual extra repayment caps, break costs on fixed rates and redraw fees vary by contract and are not modelled here, which the limitations panel states. The schedule assumes every extra repayment you enter is accepted on its date. Check the caps in your loan contract before treating the saving as achievable.",
     },
   ],
   "AU-HOME-006": [
@@ -268,17 +268,17 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Is an offset account better than making extra repayments?",
       answer:
-        "On interest alone the two are close, because both reduce the balance that interest is charged on — the calculator runs both on the same loan and shows the interest saved and time saved for each. The difference is access: offset money stays yours to withdraw at any time, while money paid into the loan is gone into the balance and redraw depends on your contract. The [extra repayments calculator](/au/property-mortgage/extra-repayments-calculator) prices the other side of that comparison in full.",
+        "On interest alone the two are close, because both reduce the balance that interest is charged on. The calculator runs both on the same loan and shows the interest saved and time saved for each. The difference is access: offset money stays yours to withdraw at any time, while money paid into the loan is gone into the balance and redraw depends on your contract. The [extra repayments calculator](/au/property-mortgage/extra-repayments-calculator) prices the other side of that comparison in full.",
     },
     {
       question: "How much do I need in an offset account for it to be worth it?",
       answer:
-        "Enter your offset balance and the calculator prices the exact interest saved over the life of the loan against a baseline with no offset. Because the saving scales with the balance and the rate, there is no universal threshold — the figure to weigh it against is the account fee or the interest you forgo elsewhere, which you enter yourself. The result also shows the cash still sitting in the offset, labelled as available rather than repaid.",
+        "Enter your offset balance and the calculator prices the exact interest saved over the life of the loan against a baseline with no offset. Because the saving scales with the balance and the rate, there is no universal threshold. The figure to weigh it against is the account fee or the interest you forgo elsewhere, which you enter yourself. The result also shows the cash still sitting in the offset, labelled as available rather than repaid.",
     },
     {
       question: "Does money in an offset account reduce my loan balance?",
       answer:
-        "No — the loan balance is unchanged and the offset money remains in your account. Only the interest calculation treats the two as netted, which is why the schedule shows the offset cash separately from principal in every row. Withdrawing from the offset raises the interest charged from that period onward, and the calculator applies a one-off withdrawal on the date you set.",
+        "No. The loan balance is unchanged and the offset money remains in your account. Only the interest calculation treats the two as netted, which is why the schedule shows the offset cash separately from principal in every row. Withdrawing from the offset raises the interest charged from that period onward, and the calculator applies a one-off withdrawal on the date you set.",
     },
     {
       question: "How is offset interest calculated on this site?",
@@ -337,19 +337,19 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Does the calculator include break costs on a fixed rate?",
       answer:
-        "Only if you enter them as a switching cost — the calculator holds no lender pricing and cannot look up your break fee, discharge fee or new lender's charges. Ask your current lender for a payout figure and enter it in the cash or financed switching cost field. The [methodology page](/methodology/refinance-calculator) lists what is and is not modelled.",
+        "Only if you enter them as a switching cost. The calculator holds no lender pricing and cannot look up your break fee, discharge fee or new lender's charges. Ask your current lender for a payout figure and enter it in the cash or financed switching cost field. The [methodology page](/methodology/refinance-calculator) lists what is and is not modelled.",
     },
   ],
   "AU-HOME-017": [
     {
       question: "How is stamp duty calculated in NSW, VIC and QLD?",
       answer:
-        "Every Australian state and territory charges general transfer duty on a sliding bracket scale: the dutiable value falls into a band, and duty is a fixed base for that band plus a rate applied to the amount above the band's floor. The states differ in how that rate is expressed — some per $100 or part thereof, some as a percentage of the excess, and one applies a statutory formula before percentage slabs — and this calculator uses each jurisdiction's own method rather than a single approximation. The published rates come from the active rule pack for the state you select, each citing its revenue office on the [sources page](/sources).",
+        "Every Australian state and territory charges general transfer duty on a sliding bracket scale: the dutiable value falls into a band, and duty is a fixed base for that band plus a rate applied to the amount above the band's floor. The states differ in how that rate is expressed. Some per $100 or part thereof, some as a percentage of the excess, and one applies a statutory formula before percentage slabs, and this calculator uses each jurisdiction's own method rather than a single approximation. The published rates come from the active rule pack for the state you select, each citing its revenue office on the [sources page](/sources).",
     },
     {
       question: "Who is eligible for first home buyer stamp duty concessions?",
       answer:
-        "Eligibility is assessed by the state or territory revenue office, not by this calculator, and typically turns on matters it does not hold — prior property ownership, residence requirements, citizenship or residency status and the property's use. What the calculator does is price the published concession schedule: select a buyer type and it applies that scheme's own rate table from its separate rule pack, showing the concessional duty beside the general-rate figure for the same value. Buyer-type concessions are offered for the jurisdictions whose published schedules have been transcribed and verified; elsewhere only the general rate is available and the calculator says so.",
+        "Eligibility is assessed by the state or territory revenue office, not by this calculator, and typically turns on matters it does not hold: prior property ownership, residence requirements, citizenship or residency status and the property's use. What the calculator does is price the published concession schedule: select a buyer type and it applies that scheme's own rate table from its separate rule pack, showing the concessional duty beside the general-rate figure for the same value. Buyer-type concessions are offered for the jurisdictions whose published schedules have been transcribed and verified; elsewhere only the general rate is available and the calculator says so.",
     },
     {
       question: "Which states does this stamp duty calculator cover?",
@@ -359,7 +359,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Is stamp duty calculated on the purchase price or the property value?",
       answer:
-        "Duty is assessed on the dutiable value, which the revenue office determines and which may differ from what you paid — commonly the greater of the consideration and the market value. This calculator uses the figure you enter as the dutiable value and states that assumption in the limitations panel. Where a revenue office assesses a different value, the duty will differ accordingly.",
+        "Duty is assessed on the dutiable value, which the revenue office determines and which may differ from what you paid, commonly the greater of the consideration and the market value. This calculator uses the figure you enter as the dutiable value and states that assumption in the limitations panel. Where a revenue office assesses a different value, the duty will differ accordingly.",
     },
     {
       question: "What is not included in this stamp duty estimate?",
@@ -376,7 +376,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "What are the upfront costs of buying a house in Australia?",
       answer:
-        "The largest is usually general transfer duty, which this calculator computes from the published rates in the active rule pack for the state or territory you select. Around it sit costs that vary by transaction rather than by statute — conveyancing or legal fees, building and pest inspections, lenders mortgage insurance, loan application and registration fees, and moving costs — which you enter yourself. The result adds your entered amounts to the duty figure and reports the total cash needed at settlement.",
+        "The largest is usually general transfer duty, which this calculator computes from the published rates in the active rule pack for the state or territory you select. Around it sit costs that vary by transaction rather than by statute. Conveyancing or legal fees, building and pest inspections, lenders mortgage insurance, loan application and registration fees, and moving costs, which you enter yourself. The result adds your entered amounts to the duty figure and reports the total cash needed at settlement.",
     },
     {
       question: "How much cash do I need to buy a property?",
@@ -386,7 +386,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Does this calculator include stamp duty concessions?",
       answer:
-        "Yes, where a jurisdiction's published concession schedule has been transcribed into a verified rule pack. Selecting a buyer type prices that scheme from its own rate table and shows the concessional duty beside the general-rate figure for the same value. Eligibility is assessed by the revenue office rather than here — the [stamp duty calculator](/au/property-mortgage/stamp-duty-calculator) shows the same figures with the full bracket ladder.",
+        "Yes, where a jurisdiction's published concession schedule has been transcribed into a verified rule pack. Selecting a buyer type prices that scheme from its own rate table and shows the concessional duty beside the general-rate figure for the same value. Eligibility is assessed by the revenue office rather than here. The [stamp duty calculator](/au/property-mortgage/stamp-duty-calculator) shows the same figures with the full bracket ladder.",
     },
     {
       question: "Does this calculate conveyancing fees?",
@@ -396,7 +396,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Is lenders mortgage insurance included in the buying costs?",
       answer:
-        "Only if you enter it — LMI premiums are set by insurers and vary with the loan-to-value ratio, the loan size and the lender, so the calculator holds no pricing table for them. Your lender can quote the premium for your loan, and it goes into the costs you enter. The ratio that drives it can be checked in the [LVR calculator](/au/property-mortgage/lvr-calculator).",
+        "Only if you enter it. LMI premiums are set by insurers and vary with the loan-to-value ratio, the loan size and the lender, so the calculator holds no pricing table for them. Your lender can quote the premium for your loan, and it goes into the costs you enter. The ratio that drives it can be checked in the [LVR calculator](/au/property-mortgage/lvr-calculator).",
     },
     {
       question: "Why does the duty figure change when I change state?",
@@ -413,7 +413,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Is the deposit the only cash I need at settlement?",
       answer:
-        "No — transfer duty, conveyancing, inspections, loan fees and any lenders mortgage insurance are payable on top, which is why this calculator reports total cash needed as deposit plus the costs you enter. It does not source those costs for you. The [property buying costs calculator](/au/property-mortgage/property-buying-costs-calculator) prices duty from the published rates for your state and lets you add the rest.",
+        "No. Transfer duty, conveyancing, inspections, loan fees and any lenders mortgage insurance are payable on top, which is why this calculator reports total cash needed as deposit plus the costs you enter. It does not source those costs for you. The [property buying costs calculator](/au/property-mortgage/property-buying-costs-calculator) prices duty from the published rates for your state and lets you add the rest.",
     },
     {
       question: "How long will it take to save a house deposit?",
@@ -435,7 +435,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "What is LVR and why does it matter?",
       answer:
-        "The loan-to-value ratio is the loan amount divided by the property value, expressed as a percentage — borrow $400,000 against a $500,000 property and the LVR is 80%. Lenders use it as a measure of how much of the purchase is funded by debt, and it commonly feeds their pricing, their lenders mortgage insurance requirement and their credit policy. This calculator computes the ratio from the two figures you enter and marks it against the bands lenders commonly reference.",
+        "The loan-to-value ratio is the loan amount divided by the property value, expressed as a percentage. Borrow $400,000 against a $500,000 property and the LVR is 80%. Lenders use it as a measure of how much of the purchase is funded by debt, and it commonly feeds their pricing, their lenders mortgage insurance requirement and their credit policy. This calculator computes the ratio from the two figures you enter and marks it against the bands lenders commonly reference.",
     },
     {
       question: "How do I calculate loan to value ratio?",
@@ -450,7 +450,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Does my LVR change over time?",
       answer:
-        "Yes, in both directions: each repayment reduces the loan balance and lowers the ratio, while a change in the property's value moves it too. Because this calculator takes a value and a loan amount as inputs, you can recompute the ratio by entering a current balance and a current valuation — the [mortgage repayment calculator](/au/property-mortgage/mortgage-repayment-calculator) shows the balance at each point of the schedule.",
+        "Yes, in both directions: each repayment reduces the loan balance and lowers the ratio, while a change in the property's value moves it too. Because this calculator takes a value and a loan amount as inputs, you can recompute the ratio by entering a current balance and a current valuation. The [mortgage repayment calculator](/au/property-mortgage/mortgage-repayment-calculator) shows the balance at each point of the schedule.",
     },
     {
       question: "Is LVR calculated before or after upfront costs?",
@@ -467,7 +467,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Is a borrowing estimate the same as pre-approval?",
       answer:
-        "No, and the calculator is labelled as an estimate throughout for that reason. Lenders apply their own rate buffers, expense benchmarks, income shading, credit policy and serviceability tests, and they verify your income and liabilities — none of which happens here. A result from this page carries no weight with any lender and the amount they assess can differ materially.",
+        "No, and the calculator is labelled as an estimate throughout for that reason. Lenders apply their own rate buffers, expense benchmarks, income shading, credit policy and serviceability tests, and they verify your income and liabilities, none of which happens here. A result from this page carries no weight with any lender and the amount they assess can differ materially.",
     },
     {
       question: "What is a serviceability buffer?",
@@ -482,7 +482,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Does the estimate include stamp duty and deposit?",
       answer:
-        "No — the range is what a monthly surplus could service, not what you can afford to buy. The purchase price you can reach also depends on your deposit and the upfront costs. Work the deposit out in the [home deposit calculator](/au/property-mortgage/home-deposit-calculator), add duty and fees in the [buying costs calculator](/au/property-mortgage/property-buying-costs-calculator), then read this range as the borrowing side of the same sum.",
+        "No. The range is what a monthly surplus could service, not what you can afford to buy. The purchase price you can reach also depends on your deposit and the upfront costs. Work the deposit out in the [home deposit calculator](/au/property-mortgage/home-deposit-calculator), add duty and fees in the [buying costs calculator](/au/property-mortgage/property-buying-costs-calculator), then read this range as the borrowing side of the same sum.",
     },
   ],
   "AU-PAY-001": [
@@ -494,7 +494,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "What is the difference between the tax you owe and the tax withheld from your pay?",
       answer:
-        "The tax you owe is the annual liability assessed on your income for the whole financial year; the tax withheld is what an employer sends to the ATO each pay under the published PAYG schedule for that pay cycle. These are two separate engines here, and the annual figure is never divided by the number of pays to produce the withheld one. The results show annualised withholding, annual liability and the variance between them, which is the amount that settles when a return is lodged — the [PAYG withholding calculator](/au/pay-tax/payg-withholding-calculator) shows the schedule coefficients behind the withheld figure.",
+        "The tax you owe is the annual liability assessed on your income for the whole financial year; the tax withheld is what an employer sends to the ATO each pay under the published PAYG schedule for that pay cycle. These are two separate engines here, and the annual figure is never divided by the number of pays to produce the withheld one. The results show annualised withholding, annual liability and the variance between them, which is the amount that settles when a return is lodged. The [PAYG withholding calculator](/au/pay-tax/payg-withholding-calculator) shows the schedule coefficients behind the withheld figure.",
     },
     {
       question: "Is superannuation part of take-home pay?",
@@ -568,7 +568,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "What is taken out of gross pay in Australia?",
       answer:
-        "Income tax at the statutory brackets, the Medicare levy, the Medicare levy surcharge where private hospital cover is not held and income exceeds the published thresholds, and any compulsory study or training support loan repayment. Pre-tax deductions such as salary sacrifice come out before tax is calculated, and post-tax deductions come out of the remaining cash. Employer super is not taken out of gross pay — it is paid on top, unless the figure entered is a package that includes it, which the [salary including super calculator](/au/pay-tax/salary-including-super-calculator) handles directly.",
+        "Income tax at the statutory brackets, the Medicare levy, the Medicare levy surcharge where private hospital cover is not held and income exceeds the published thresholds, and any compulsory study or training support loan repayment. Pre-tax deductions such as salary sacrifice come out before tax is calculated, and post-tax deductions come out of the remaining cash. Employer super is not taken out of gross pay. It is paid on top, unless the figure entered is a package that includes it, which the [salary including super calculator](/au/pay-tax/salary-including-super-calculator) handles directly.",
     },
     {
       question: "Does a gross salary include superannuation?",
@@ -654,7 +654,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "What is my take-home pay on an hourly rate?",
       answer:
-        "It is the annualised earnings from your rate and hours, less income tax at the brackets in the ATO-sourced rule pack for the year selected, the Medicare levy, any surcharge and any compulsory study-loan repayment. The result panel shows both the annual salary the rate implies and the net amount at each pay frequency. The amount an employer would deduct each pay is shown separately because it follows the ATO schedule — see the [take-home pay calculator](/au/pay-tax/take-home-pay-calculator) for the same breakdown starting from an annual figure.",
+        "It is the annualised earnings from your rate and hours, less income tax at the brackets in the ATO-sourced rule pack for the year selected, the Medicare levy, any surcharge and any compulsory study-loan repayment. The result panel shows both the annual salary the rate implies and the net amount at each pay frequency. The amount an employer would deduct each pay is shown separately because it follows the ATO schedule. See the [take-home pay calculator](/au/pay-tax/take-home-pay-calculator) for the same breakdown starting from an annual figure.",
     },
     {
       question: "How do unpaid weeks change the annual figure?",
@@ -713,7 +713,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "How does a study or training support loan change withholding?",
       answer:
-        "A separate study-loan component is calculated from its own published coefficient table and added to the ordinary withholding, so the total withheld each pay rises. The results show the PAYG component and the study-loan component on separate lines. That withheld amount accumulates towards the compulsory annual repayment rather than being it — the [HELP repayment calculator](/au/pay-tax/help-repayment-calculator) works out the annual figure it is counted against.",
+        "A separate study-loan component is calculated from its own published coefficient table and added to the ordinary withholding, so the total withheld each pay rises. The results show the PAYG component and the study-loan component on separate lines. That withheld amount accumulates towards the compulsory annual repayment rather than being it. The [HELP repayment calculator](/au/pay-tax/help-repayment-calculator) works out the annual figure it is counted against.",
     },
     {
       question: "Why does the amount withheld differ between weekly, fortnightly and monthly pay?",
@@ -740,7 +740,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Is the HECS taken out of my pay each fortnight the same as my compulsory repayment?",
       answer:
-        "No. The study-loan component an employer withholds each week, fortnight or month is an estimate produced by the ATO withholding schedule, and it accumulates towards the compulsory repayment assessed on your return. The annual figure shown here is the assessed repayment, not a per-pay deduction, so the two can differ over a year — the [PAYG withholding calculator](/au/pay-tax/payg-withholding-calculator) shows the per-pay side from the published coefficients.",
+        "No. The study-loan component an employer withholds each week, fortnight or month is an estimate produced by the ATO withholding schedule, and it accumulates towards the compulsory repayment assessed on your return. The annual figure shown here is the assessed repayment, not a per-pay deduction, so the two can differ over a year. The [PAYG withholding calculator](/au/pay-tax/payg-withholding-calculator) shows the per-pay side from the published coefficients.",
     },
     {
       question: "Which loans count towards the compulsory repayment?",
@@ -831,7 +831,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Do self-employed people get super?",
       answer:
-        "Not from an employer — the super guarantee is an obligation on employers, and a sole trader has none, so no guarantee contribution arises from the business itself. Super for a self-employed person therefore comes from personal contributions paid into a fund out of business income. Those contributions can be claimed as a deduction where the conditions are met, and they count towards the concessional cap alongside any employer or salary sacrifice amounts from other work. Switching this calculator to self-employed removes the employer figure and measures personal contributions against the whole cap.",
+        "Not from an employer. The super guarantee is an obligation on employers, and a sole trader has none, so no guarantee contribution arises from the business itself. Super for a self-employed person therefore comes from personal contributions paid into a fund out of business income. Those contributions can be claimed as a deduction where the conditions are met, and they count towards the concessional cap alongside any employer or salary sacrifice amounts from other work. Switching this calculator to self-employed removes the employer figure and measures personal contributions against the whole cap.",
     },
   ],
   "GL-SAVE-002": [
@@ -853,7 +853,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "Is a compound interest projection guaranteed?",
       answer:
-        "No. The projection holds the rate you entered constant for the whole term and includes no fees or tax unless you have built them into your inputs. Real accounts reprice, and returns on market investments vary from year to year. The result is general information computed from your own inputs — the assumptions are listed with the result so it is clear exactly what was, and was not, modelled.",
+        "No. The projection holds the rate you entered constant for the whole term and includes no fees or tax unless you have built them into your inputs. Real accounts reprice, and returns on market investments vary from year to year. The result is general information computed from your own inputs. The assumptions are listed with the result so it is clear exactly what was, and was not, modelled.",
     },
     {
       question: "What formula does this calculator use?",
@@ -865,7 +865,7 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "How is the required deposit worked out?",
       answer:
-        "The calculator solves the future-value annuity relationship for the one unknown — the deposit per period — given your target amount, opening balance, rate, term and deposit timing. The solved deposit, rounded up to the cent, is then run through the full period-by-period projection forward, and every figure shown is read from that forward run rather than from the solve, so the deposit and the projected outcome can never disagree.",
+        "The calculator solves the future-value annuity relationship for the one unknown, the deposit per period, given your target amount, opening balance, rate, term and deposit timing. The solved deposit, rounded up to the cent, is then run through the full period-by-period projection forward, and every figure shown is read from that forward run rather than from the solve, so the deposit and the projected outcome can never disagree.",
     },
     {
       question: "Does it matter whether deposits go in at the start or end of each period?",

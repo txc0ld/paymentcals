@@ -16,7 +16,7 @@ import { SITE_NAME, SITE_URL } from "./site";
  */
 
 const NOT_ADVICE =
-  "Results are general information calculated from stated inputs and published rules — not financial advice.";
+  "Results are general information calculated from stated inputs and published rules, not financial advice.";
 
 function heading(title: string): string[] {
   return [`# ${title}`, ""];
@@ -77,7 +77,7 @@ function categoryHubMarkdown(path: string): string[] | null {
   const hub = categoryHubByPath(path);
   if (!hub) return null;
   const entries = calculatorRegistry.filter((entry) => routePath(entry).startsWith(`${path}/`));
-  return [...heading(`${hub.title} — ${SITE_NAME}`), hub.blurb, "", ...entries.map(entryLine)];
+  return [...heading(`${hub.title} · ${SITE_NAME}`), hub.blurb, "", ...entries.map(entryLine)];
 }
 
 function engineNotesFor(entry: RegistryEntry) {
@@ -98,7 +98,7 @@ function calculatorMarkdown(entry: RegistryEntry): string[] {
   const latestRetrieval = latestRuleRetrievalDate(entry.id);
   const faqs = calculatorFaqs(entry.id);
   return [
-    ...heading(`${entry.displayName} — ${SITE_NAME}`),
+    ...heading(`${entry.displayName} · ${SITE_NAME}`),
     entry.seo.description,
     "",
     `This is an interactive calculator; open it at ${SITE_URL}${routePath(entry)} to enter inputs. ${NOT_ADVICE}`,
@@ -137,7 +137,7 @@ function methodologyMarkdown(entry: RegistryEntry): string[] {
   const notes = engineNotesFor(entry);
   const packs = allAuRulePacks.filter((pack) => entry.rulePackDependencies.includes(pack.domain));
   return [
-    ...heading(`How the ${entry.displayName} works — ${SITE_NAME}`),
+    ...heading(`How the ${entry.displayName} works · ${SITE_NAME}`),
     `This page documents how the [${entry.displayName}](${SITE_URL}${routePath(entry)}) produces its figures: the engines and formulas it runs, the rule packs it reads statutory values from, the official documents those packs cite, and how the engines are verified.`,
     "",
     "## Engines and formulas",
@@ -175,7 +175,7 @@ function methodologyMarkdown(entry: RegistryEntry): string[] {
 
 function sourcesMarkdown(): string[] {
   const lines = [
-    ...heading(`Sources and rule packs — ${SITE_NAME}`),
+    ...heading(`Sources and rule packs · ${SITE_NAME}`),
     "Every statutory value on this site comes from one of these versioned rule packs. Each records the official document it was prepared from: authority, title, URL, retrieval date and content hash.",
   ];
   for (const pack of allAuRulePacks) {
@@ -189,7 +189,7 @@ function sourcesMarkdown(): string[] {
 
 function changelogMarkdown(): string[] {
   return [
-    ...heading(`Changelog — ${SITE_NAME}`),
+    ...heading(`Changelog · ${SITE_NAME}`),
     "Rule-pack activations, calculator releases and method changes are recorded on the changelog page, and the full commit-level history is public in the repository.",
     "",
     `- [Changelog page](${SITE_URL}/changelog)`,
@@ -212,13 +212,13 @@ function contentPageMarkdown(page: ContentPage): string[] {
 
 export function notFoundMarkdown(path: string): string {
   return [
-    "# 404 — no page at this address",
+    "# 404: no page at this address",
     "",
     `Nothing exists at \`${path}\` on ${SITE_NAME}. Where to look instead:`,
     "",
-    `- [All calculators](${SITE_URL}/calculators) — every calculator with its methodology`,
-    `- [llms.txt](${SITE_URL}/llms.txt) — a plain-text map of this site for agents`,
-    `- [sitemap.xml](${SITE_URL}/sitemap.xml) — every indexable URL`,
+    `- [All calculators](${SITE_URL}/calculators): every calculator with its methodology`,
+    `- [llms.txt](${SITE_URL}/llms.txt): a plain-text map of this site for agents`,
+    `- [sitemap.xml](${SITE_URL}/sitemap.xml): every indexable URL`,
     `- [Sources and rule packs](${SITE_URL}/sources)`,
     `- [Home](${SITE_URL}/)`,
     "",

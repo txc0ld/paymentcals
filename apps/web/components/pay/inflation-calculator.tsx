@@ -326,7 +326,7 @@ export function InflationCalculator() {
                   <p className="max-w-2xl text-[13px] leading-5 text-ink-2">
                     Between {result.fromQuarter.date} and {result.toQuarter.date} the CPI rose{" "}
                     {pctRise}%. An unchanged {formatMajor(new Dec(salary.money.minorUnits).div(100).toFixed(2))} now buys what{" "}
-                    {formatMajor(result.effectiveValue)} bought then — {formatMajor(result.erosion)} of purchasing
+                    {formatMajor(result.effectiveValue)} bought then: {formatMajor(result.erosion)} of purchasing
                     power. Matching inflation takes a rise of {formatMajor(result.shortfall)} ({pctRise}%).
                   </p>
                 </div>
@@ -486,7 +486,7 @@ export function InflationCalculator() {
                   </span>
                 </div>
                 <p className="text-[12px] leading-5 text-ink-3">
-                  Published quarters only — this calculator never extrapolates or forecasts. CPI is an
+                  Published quarters only: this calculator never extrapolates or forecasts. CPI is an
                   economy-wide basket; your own costs can move differently.
                 </p>
               </section>

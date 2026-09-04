@@ -253,8 +253,8 @@ export function RateSensitivityLadder({
         </table>
       </div>
       <p className="text-[12px] leading-5 text-ink-3">
-        Each row is a full re-run of the schedule at that rate, held at that rate for the whole term
-        — not a rate change part-way through, which the rate change calculator models instead. Rows
+        Each row is a full re-run of the schedule at that rate, held at that rate for the whole term,
+        not a rate change part-way through, which the rate change calculator models instead. Rows
         that would fall below zero per cent are not run. A dash means that run has not finished yet.
       </p>
     </div>
