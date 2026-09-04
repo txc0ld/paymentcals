@@ -244,6 +244,7 @@ export function InflationCalculator() {
           <CalculatorHeader
             meta={{
               title: entry.displayName,
+              lede: entry.seo.description,
               jurisdictionLabel: "Australia",
               periodLabel: rules ? `CPI to ${rules.quarters[rules.quarters.length - 1]!.date}` : "Quarterly CPI",
               calculationClass: entry.calculationClass,

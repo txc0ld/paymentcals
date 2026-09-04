@@ -122,6 +122,7 @@ export function MortgageSimulator() {
         <CalculatorHeader
           meta={{
             title: entry.displayName,
+            lede: entry.seo.description,
             jurisdictionLabel: "Australia",
             periodLabel: "Scheduled model",
             calculationClass: entry.calculationClass,

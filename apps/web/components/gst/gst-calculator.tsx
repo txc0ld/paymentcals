@@ -519,6 +519,7 @@ export function GstCalculator() {
           <CalculatorHeader
             meta={{
               title: entry.displayName,
+              lede: entry.seo.description,
               jurisdictionLabel: "Australia",
               periodLabel:
                 resolution !== "pending" && resolution.ok

@@ -200,6 +200,7 @@ export function SavingsCalculator({ variant }: { variant: "compound" | "goal" })
         <CalculatorHeader
           meta={{
             title: entry.displayName,
+            lede: entry.seo.description,
             jurisdictionLabel: "Universal",
             periodLabel: "Deterministic arithmetic",
             calculationClass: entry.calculationClass,

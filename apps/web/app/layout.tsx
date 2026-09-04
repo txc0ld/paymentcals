@@ -63,6 +63,19 @@ const SITE_JSON_LD = JSON.stringify({
       description: SITE_DESCRIPTION,
       logo: `${SITE_URL}/icon`,
       sameAs: ["https://github.com/txc0ld/paymentcals"],
+      areaServed: { "@type": "Country", name: "Australia" },
+      knowsAbout: [
+        "Australian income tax",
+        "PAYG withholding",
+        "HECS-HELP repayments",
+        "Superannuation guarantee",
+        "Transfer (stamp) duty",
+        "Mortgage amortisation",
+        "GST",
+      ],
+      // Stated in the footer ("A website by Fantom Labs"); mirrored here so the
+      // entity graph carries the same claim the page makes.
+      parentOrganization: { "@type": "Organization", name: "Fantom Labs", url: "https://fantomlabs.io" },
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "customer support",

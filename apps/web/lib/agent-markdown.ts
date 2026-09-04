@@ -3,6 +3,8 @@ import { allAuRulePacks } from "@paymentcalcs/rules-au";
 import { calculatorFaqs } from "./calculator-faqs";
 import { ENGINE_NOTES } from "./engine-notes";
 import { latestRuleRetrievalDate } from "./rule-freshness";
+import { categoryHubByPath, CATEGORY_HUBS } from "./category-hubs";
+import { relatedCalculators } from "./related-calculators";
 import { CONTENT_PAGES, type ContentPage } from "./site-content";
 import { SITE_NAME, SITE_URL } from "./site";
 
@@ -12,14 +14,6 @@ import { SITE_NAME, SITE_URL } from "./site";
  * packs and content data as the HTML pages so the two representations
  * cannot drift apart.
  */
-
-const CATEGORY_HUBS: Record<string, { title: string; blurb: string }> = {
-  "/au/pay-tax": { title: "Pay and tax calculators", blurb: "Income tax, take-home pay, PAYG withholding, study loans and super." },
-  "/au/property-mortgage": { title: "Property and mortgage calculators", blurb: "Repayments, offset, extra repayments, refinance, stamp duty, LVR and buying costs." },
-  "/au/loans-debt": { title: "Loan and debt calculators", blurb: "Personal and car loans, credit card payoff, amortisation schedules." },
-  "/au/business": { title: "Business calculators", blurb: "GST arithmetic and contractor day-rate economics." },
-  "/global/savings-investing": { title: "Savings and investing calculators", blurb: "Compound interest and savings goals from explicit inputs." },
-};
 
 const NOT_ADVICE =
   "Results are general information calculated from stated inputs and published rules — not financial advice.";
@@ -71,8 +65,8 @@ function calculatorsIndexMarkdown(): string[] {
     ...heading(`All ${SITE_NAME} calculators`),
     `${calculatorRegistry.length} calculators, grouped by category. ${NOT_ADVICE}`,
   ];
-  for (const [hubPath, hub] of Object.entries(CATEGORY_HUBS)) {
-    const entries = calculatorRegistry.filter((entry) => routePath(entry).startsWith(`${hubPath}/`));
+  for (const hub of Object.values(CATEGORY_HUBS)) {
+    const entries = calculatorRegistry.filter((entry) => routePath(entry).startsWith(`${hub.path}/`));
     if (entries.length === 0) continue;
     lines.push("", `## ${hub.title}`, "", ...entries.map(entryLine));
   }
@@ -80,7 +74,7 @@ function calculatorsIndexMarkdown(): string[] {
 }
 
 function categoryHubMarkdown(path: string): string[] | null {
-  const hub = CATEGORY_HUBS[path];
+  const hub = categoryHubByPath(path);
   if (!hub) return null;
   const entries = calculatorRegistry.filter((entry) => routePath(entry).startsWith(`${path}/`));
   return [...heading(`${hub.title} — ${SITE_NAME}`), hub.blurb, "", ...entries.map(entryLine)];
@@ -131,7 +125,11 @@ function calculatorMarkdown(entry: RegistryEntry): string[] {
           ...faqs.flatMap((item) => [`### ${item.question}`, "", absoluteLinks(item.answer), ""]),
         ]
       : []),
-    `Full method: [${entry.displayName} methodology](${SITE_URL}/methodology/${entry.slug})`,
+    "## Related calculators",
+    "",
+    ...relatedCalculators(entry.id).map(entryLine),
+    "",
+    `Full method: [How the ${entry.displayName} works](${SITE_URL}/methodology/${entry.slug})`,
   ];
 }
 
@@ -139,8 +137,8 @@ function methodologyMarkdown(entry: RegistryEntry): string[] {
   const notes = engineNotesFor(entry);
   const packs = allAuRulePacks.filter((pack) => entry.rulePackDependencies.includes(pack.domain));
   return [
-    ...heading(`${entry.displayName} — methodology`),
-    entry.seo.description,
+    ...heading(`How the ${entry.displayName} works — ${SITE_NAME}`),
+    `This page documents how the [${entry.displayName}](${SITE_URL}${routePath(entry)}) produces its figures: the engines and formulas it runs, the rule packs it reads statutory values from, the official documents those packs cite, and how the engines are verified.`,
     "",
     "## Engines and formulas",
     "",
@@ -236,7 +234,7 @@ export function renderMarkdownForPath(rawPath: string): string | null {
   else if (path === "/calculators") lines = calculatorsIndexMarkdown();
   else if (path === "/sources") lines = sourcesMarkdown();
   else if (path === "/changelog") lines = changelogMarkdown();
-  else if (CATEGORY_HUBS[path]) lines = categoryHubMarkdown(path);
+  else if (categoryHubByPath(path)) lines = categoryHubMarkdown(path);
   else {
     const contentPage = CONTENT_PAGES.find((page) => page.path === path);
     if (contentPage) lines = contentPageMarkdown(contentPage);

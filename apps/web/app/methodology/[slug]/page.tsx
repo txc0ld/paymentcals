@@ -3,7 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { calculatorRegistry, routePath } from "@paymentcalcs/calculator-registry";
 import { allAuRulePacks } from "@paymentcalcs/rules-au";
+import { MethodologyStructuredData } from "../../../components/structured-data";
 import { ENGINE_NOTES } from "../../../lib/engine-notes";
+import { latestRuleRetrievalDate } from "../../../lib/rule-freshness";
 
 /** §24 / §13.29: one methodology page per calculator, from the registry. */
 
@@ -15,9 +17,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const entry = calculatorRegistry.find((candidate) => candidate.slug === slug);
   if (!entry) return {};
+  // Distinct from the calculator page's title and description on purpose:
+  // the two pages target different intents (use the tool vs. audit the method)
+  // and must not compete for the same head term.
   return {
-    title: `${entry.displayName} — Methodology`,
-    description: `How the ${entry.displayName} calculates: engines, formulas, rule packs and limitations.`,
+    title: `How the ${entry.displayName} Works: Method and Sources`,
+    description: `The engines, formulas, rule packs, official sources and verification tests behind the PaymentCalcs ${entry.displayName}. Read this to check how each figure is produced.`,
     alternates: { canonical: `/methodology/${slug}` },
   };
 }
@@ -28,16 +33,34 @@ export default async function MethodologyPage({ params }: { params: Promise<{ sl
   if (!entry) notFound();
 
   const packs = allAuRulePacks.filter((pack) => entry.rulePackDependencies.includes(pack.domain));
+  const latest = latestRuleRetrievalDate(entry.id);
 
   return (
     <article className="mx-auto w-full max-w-[100rem] px-4 py-16 md:px-8 md:py-24">
+      <MethodologyStructuredData id={entry.id} />
       <p className="mb-4 font-mono text-[10px] uppercase tracking-[0.2em] text-ink-3">
         Methodology · {entry.id}
       </p>
       <h1 className="max-w-[18ch] text-balance text-[length:var(--pc-text-h2)] font-bold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-ink">
-        {entry.displayName}
+        How the {entry.displayName} works
       </h1>
-      <p className="mt-4 max-w-[65ch] text-[15px] leading-7 text-ink-2">{entry.seo.description}</p>
+      <p className="mt-4 max-w-[65ch] text-[15px] leading-7 text-ink-2">
+        This page documents how the{" "}
+        <Link
+          href={routePath(entry)}
+          className="underline decoration-hairline-strong underline-offset-2 hover:decoration-current focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus"
+        >
+          {entry.displayName}
+        </Link>{" "}
+        produces its figures: the engines and formulas it runs, the rule packs it reads statutory
+        values from, the official documents those packs cite, and how the engines are verified.
+        {latest ? (
+          <>
+            {" "}
+            Official sources were last retrieved on <time dateTime={latest}>{latest}</time>.
+          </>
+        ) : null}
+      </p>
 
       {/* max-w-5xl is the page measure; the intro above shares it so the
        * section rules and the engine grid line up on the same right edge. */}

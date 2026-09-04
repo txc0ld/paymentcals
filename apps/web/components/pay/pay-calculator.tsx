@@ -815,6 +815,7 @@ export function PayCalculator({ variant }: { variant: PayVariant }) {
           <CalculatorHeader
             meta={{
               title: entry.displayName,
+              lede: entry.seo.description,
               jurisdictionLabel: "Australia",
               periodLabel: `FY ${state.financialYear}`,
               calculationClass: entry.calculationClass,

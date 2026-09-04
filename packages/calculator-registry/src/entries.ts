@@ -102,9 +102,9 @@ const breadthEntries: RegistryEntry[] = [
     category: "savings-investing",
     scope: "global",
     engines: ["E14"],
-    title: "Compound Interest Calculator: Monthly and Yearly Growth",
+    title: "Compound Interest Calculator Australia: Savings Growth by Year",
     description:
-      "Project how savings grow with compound interest and regular deposits. See the year-by-year breakdown, the exact formula used and every assumption you can edit.",
+      "Savings calculator: project how a balance grows with compound interest and regular deposits, with the year-by-year breakdown, exact formula and editable assumptions.",
   }),
   simpleEntry({
     id: "GL-SAVE-003",
@@ -123,9 +123,9 @@ const breadthEntries: RegistryEntry[] = [
     displayName: "Loan Calculator",
     category: "loans-debt",
     engines: ["E11"],
-    title: "Loan Repayment Calculator Australia: Personal Loans",
+    title: "Personal Loan Calculator Australia: Repayments and Schedule",
     description:
-      "Calculate personal loan repayments, total interest and payoff date, with a full amortisation schedule, optional monthly fees and the working behind every figure.",
+      "Calculate personal loan repayments, total interest and payoff date, with a full loan payment schedule, optional monthly fees and the working behind every figure.",
   }),
   simpleEntry({
     id: "AU-DEBT-003",
@@ -153,7 +153,7 @@ const breadthEntries: RegistryEntry[] = [
     displayName: "Home Deposit Calculator",
     category: "property-mortgage",
     engines: ["E01"],
-    title: "Home Deposit Calculator Australia: How Much You Need",
+    title: "Home Loan Deposit Calculator Australia: How Much You Need",
     description:
       "Work out the house deposit needed at your chosen loan-to-value ratio, plus the upfront costs you enter, with the savings gap and every step of the arithmetic.",
   }),
@@ -201,7 +201,7 @@ const breadthEntries: RegistryEntry[] = [
     rulePacks: ["stamp-duty"],
     title: "Property Buying Costs Calculator Australia: Conveyancing and Duty",
     description:
-      "Add transfer duty to conveyancing fees, inspection, loan and registration costs for the total cash needed to buy. Duty comes from official state rate tables.",
+      "Upfront costs of buying a house: transfer duty plus conveyancing, inspection, loan and registration fees for the total cash needed. Duty from official state tables.",
   }),
   simpleEntry({
     id: "AU-BIZ-006",
@@ -211,7 +211,7 @@ const breadthEntries: RegistryEntry[] = [
     calculationClass: "B",
     engines: ["E19", "E20"],
     rulePacks: ["gst"],
-    title: "Contractor Day Rate Calculator Australia: Rate from Salary",
+    title: "Contractor Rate Calculator Australia: Day Rate from Salary",
     description:
       "Convert a target income into a contractor day rate covering super replacement, leave, overheads and utilisation, with GST quoted separately and working shown.",
   }),
@@ -242,7 +242,7 @@ const entries: RegistryEntry[] = [
     slug: "extra-repayments-calculator",
     displayName: "Extra Repayments Calculator",
     engines: ["E07"],
-    title: "Extra Repayments Calculator: Pay Off Your Home Loan Sooner",
+    title: "Extra Repayments Calculator Australia: Pay Off Your Loan Sooner",
     description:
       "See the interest and years saved by regular or one-off extra mortgage repayments, computed on a dated schedule rather than a shortcut formula. Working shown.",
   }),
@@ -336,7 +336,7 @@ const entries: RegistryEntry[] = [
     displayName: "PAYG Withholding Calculator",
     calculationClass: "A",
     engines: ["E03"],
-    title: "PAYG Withholding Calculator: Official ATO Schedule Formulas",
+    title: "PAYG Tax Withholding Calculator: ATO Schedule, Tax Withheld",
     description:
       "Calculate tax withheld each pay from the official ATO statement-of-formulas coefficients, including the study-loan component. Never annual tax split by periods.",
   }),

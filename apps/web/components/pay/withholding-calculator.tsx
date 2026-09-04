@@ -485,6 +485,7 @@ export function WithholdingCalculator() {
           <CalculatorHeader
             meta={{
               title: entry.displayName,
+              lede: entry.seo.description,
               jurisdictionLabel: "Australia",
               periodLabel: "Payments from 1 July 2026",
               calculationClass: entry.calculationClass,

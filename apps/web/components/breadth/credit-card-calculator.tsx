@@ -189,6 +189,7 @@ export function CreditCardCalculator() {
         <CalculatorHeader
           meta={{
             title: entry.displayName,
+            lede: entry.seo.description,
             jurisdictionLabel: "Australia",
             periodLabel: "Monthly statement cycles",
             calculationClass: entry.calculationClass,

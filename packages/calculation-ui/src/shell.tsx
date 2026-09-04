@@ -3,6 +3,12 @@ import { Badge } from "./primitives";
 
 export interface CalculatorHeaderMeta {
   title: string;
+  /**
+   * One-paragraph statement of what the calculator computes, rendered
+   * directly under the H1 so the page opens with an extractable answer
+   * (answer-engine pattern) rather than with input hints.
+   */
+  lede?: string;
   jurisdictionLabel: string;
   periodLabel: string;
   calculationClass: "A" | "B" | "C" | "D";
@@ -39,6 +45,7 @@ export function CalculatorHeader({
         </h1>
         {modeControl}
       </div>
+      {meta.lede ? <p className="max-w-[65ch] text-[15px] leading-7 text-ink-2">{meta.lede}</p> : null}
       {/* Each rule travels with the item that follows it, so a wrapped meta
        * line never ends on a dangling separator; below sm the line always
        * wraps, so the rules are dropped rather than lead a line. */}

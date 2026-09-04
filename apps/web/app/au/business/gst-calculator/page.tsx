@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getRegistryEntry } from "@paymentcalcs/calculator-registry";
 import { GstCalculator } from "../../../../components/gst/gst-calculator";
 import { FaqSection } from "../../../../components/seo/faq-section";
+import { RelatedCalculators } from "../../../../components/seo/related-calculators";
 import { RulesFreshness } from "../../../../components/rules-freshness";
 import { CalculatorStructuredData } from "../../../../components/structured-data";
 import { calculatorFaqs } from "../../../../lib/calculator-faqs";
@@ -21,6 +22,7 @@ export default function GstCalculatorPage() {
       <GstCalculator />
       <RulesFreshness id="AU-BIZ-001" />
       <FaqSection items={calculatorFaqs("AU-BIZ-001")} />
+      <RelatedCalculators id="AU-BIZ-001" />
     </>
   );
 }

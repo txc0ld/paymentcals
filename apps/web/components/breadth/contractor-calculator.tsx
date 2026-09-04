@@ -176,6 +176,7 @@ export function ContractorCalculator() {
           <CalculatorHeader
             meta={{
               title: entry.displayName,
+              lede: entry.seo.description,
               jurisdictionLabel: "Australia",
               periodLabel: "Capacity model",
               calculationClass: entry.calculationClass,

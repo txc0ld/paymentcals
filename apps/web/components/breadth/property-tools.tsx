@@ -134,6 +134,7 @@ export function DepositCalculator() {
         <CalculatorHeader
           meta={{
             title: entry.displayName,
+            lede: entry.seo.description,
             jurisdictionLabel: "Australia",
             periodLabel: "Deterministic arithmetic",
             calculationClass: entry.calculationClass,
@@ -389,6 +390,7 @@ export function LvrCalculator() {
         <CalculatorHeader
           meta={{
             title: entry.displayName,
+            lede: entry.seo.description,
             jurisdictionLabel: "Australia",
             periodLabel: "Deterministic arithmetic",
             calculationClass: entry.calculationClass,
@@ -505,6 +507,7 @@ export function AffordabilityEstimate() {
         <CalculatorHeader
           meta={{
             title: entry.displayName,
+            lede: entry.seo.description,
             jurisdictionLabel: "Australia",
             periodLabel: "Indicative range",
             calculationClass: "C",

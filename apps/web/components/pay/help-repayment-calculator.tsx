@@ -280,6 +280,7 @@ export function HelpRepaymentCalculator() {
           <CalculatorHeader
             meta={{
               title: entry.displayName,
+              lede: entry.seo.description,
               jurisdictionLabel: "Australia",
               periodLabel: `FY ${financialYear}`,
               calculationClass: entry.calculationClass,

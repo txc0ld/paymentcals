@@ -447,6 +447,7 @@ export function StampDutyCalculator({ variant }: { variant: "duty" | "buying_cos
           <CalculatorHeader
             meta={{
               title: entry.displayName,
+              lede: entry.seo.description,
               jurisdictionLabel: `Australia · ${state}`,
               periodLabel: buyerType === "general" ? "General rates only" : "Concessional rate",
               calculationClass: entry.calculationClass,

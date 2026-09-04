@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { calculatorRegistry, routePath, type RegistryEntry } from "@paymentcalcs/calculator-registry";
+import { CATEGORY_HUBS } from "../lib/category-hubs";
 
 export const CATEGORY_LABELS: Record<string, string> = {
   "pay-tax": "Pay & Tax",
@@ -52,6 +53,11 @@ export function CategoryDirectory({ category }: { category: string }) {
         <h1 className="max-w-[16ch] text-balance text-[length:var(--pc-text-h2)] font-bold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-ink">
           {CATEGORY_LABELS[category] ?? category}
         </h1>
+        {/* Hub blurb: the one-paragraph answer to "what is on this page",
+         * shared with the markdown twin so the two cannot drift. */}
+        {CATEGORY_HUBS[category] ? (
+          <p className="max-w-[65ch] text-[15px] leading-7 text-ink-2">{CATEGORY_HUBS[category].blurb}</p>
+        ) : null}
         <p className="max-w-2xl text-[14px] leading-6 text-ink-2">
           {entries.length} calculator{entries.length === 1 ? "" : "s"}, each with its working,
           assumptions, sources and limitations one tab away.

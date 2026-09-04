@@ -309,6 +309,7 @@ export function LoanCalculator({ variant }: { variant: "personal" | "car" }) {
         <CalculatorHeader
           meta={{
             title: entry.displayName,
+            lede: entry.seo.description,
             jurisdictionLabel: "Australia",
             periodLabel: "Scheduled model",
             calculationClass: entry.calculationClass,

@@ -6,3 +6,11 @@
  */
 export const SITE_URL = "https://www.paymentcalcs.com.au";
 export const SITE_NAME = "PaymentCalcs";
+
+/**
+ * Date the site's page copy or metadata last changed (ISO date). Feeds the
+ * sitemap's lastModified for pages whose freshness is not pack-driven.
+ * Bump it when a release changes titles, descriptions, FAQ or page copy —
+ * a stale value only delays recrawl; a fabricated one erodes trust.
+ */
+export const CONTENT_UPDATED_AT = "2026-09-05";
