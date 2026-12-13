@@ -20,7 +20,7 @@ test("the latest CPI quarter and wages agree with or without an explicit compari
   await comparison.fill(latestMonth);
   await expect(comparison).toHaveValue(latestMonth);
   await expect(result).toHaveText(amount);
-  await expect(wages).toHaveText(wageResult);
+  await expect(wages).toHaveText(wageResult, { useInnerText: true });
 });
 
 test("inflation methodology explains the CPI ratio, not salary package decomposition", async ({ page }) => {
