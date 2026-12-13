@@ -15,7 +15,13 @@ import {
   toCsv,
 } from "@paymentcalcs/calculation-ui";
 import { getRegistryEntry } from "@paymentcalcs/calculator-registry";
-import { CpiRangeError, computeRealIncome, type RealIncomeResult } from "@paymentcalcs/engine-compensation";
+import {
+  CpiRangeError,
+  computeRealIncomeForMonths,
+  computeRealIncomeForSameQuarters,
+  quarterMonthBounds,
+  type RealIncomeResult,
+} from "@paymentcalcs/engine-compensation";
 import { resolveRulePack } from "@paymentcalcs/rule-schema";
 import {
   allAuRulePacks,
@@ -38,11 +44,6 @@ type PackResolution<Pack> =
 type CpiResolution = PackResolution<CpiRulePack>;
 /** The WPI series is optional: without it the wages comparison simply hides. */
 type WpiResolution = PackResolution<WpiRulePack>;
-
-function monthToDate(month: string, end: boolean): string {
-  // <input type="month"> → mid-month date; the engine snaps to the CPI quarter.
-  return `${month}-${end ? "28" : "15"}`;
-}
 
 /** Dual-line SVG: the salary needed to keep pace (accent, rising) vs the
  * salary's effective value in start-date dollars (dashed, falling). */
@@ -131,11 +132,9 @@ export function InflationCalculator() {
   const computation = useMemo(() => {
     if (resolution === "pending" || !resolution.ok || !salary.ok) return null;
     const rules = resolution.pack.rules;
-    const lastDate = rules.quarters[rules.quarters.length - 1]?.date ?? "";
-    const to = toMonth ? monthToDate(toMonth, true) : lastDate;
     try {
       const salaryMajor = new Dec(salary.money.minorUnits).div(100).toFixed(2);
-      return { ok: true as const, result: computeRealIncome(rules, salaryMajor, monthToDate(fromMonth, false), to) };
+      return { ok: true as const, result: computeRealIncomeForMonths(rules, salaryMajor, fromMonth, toMonth) };
     } catch (error) {
       if (error instanceof CpiRangeError) return { ok: false as const, reason: error.message };
       throw error;
@@ -144,14 +143,7 @@ export function InflationCalculator() {
 
   const rules = resolution !== "pending" && resolution.ok ? resolution.pack.rules : null;
   const wpiRules = wpiResolution !== "pending" && wpiResolution.ok ? wpiResolution.pack.rules : null;
-  /* Month bounds are the intersection of both published series, so any window
-   * the user can select is one both CPI and WPI actually cover. */
-  const cpiFirst = rules ? rules.quarters[0]!.date.slice(0, 7) : undefined;
-  const cpiLast = rules ? rules.quarters[rules.quarters.length - 1]!.date.slice(0, 7) : undefined;
-  const wpiFirst = wpiRules ? wpiRules.quarters[0]!.date.slice(0, 7) : undefined;
-  const wpiLast = wpiRules ? wpiRules.quarters[wpiRules.quarters.length - 1]!.date.slice(0, 7) : undefined;
-  const minMonth = cpiFirst && wpiFirst ? (wpiFirst > cpiFirst ? wpiFirst : cpiFirst) : cpiFirst;
-  const maxMonth = cpiLast && wpiLast ? (wpiLast < cpiLast ? wpiLast : cpiLast) : cpiLast;
+  const monthBounds = rules ? quarterMonthBounds(rules) : undefined;
   const result = computation && computation.ok ? computation.result : null;
   const pctRise = result ? new Dec(result.cumulativeInflation).times(100).toFixed(2) : null;
 
@@ -162,7 +154,7 @@ export function InflationCalculator() {
     if (!wpiRules || !result || !salary.ok) return null;
     try {
       const salaryMajor = new Dec(salary.money.minorUnits).div(100).toFixed(2);
-      const wpi = computeRealIncome(wpiRules, salaryMajor, result.fromQuarter.date, result.toQuarter.date);
+      const wpi = computeRealIncomeForSameQuarters(wpiRules, salaryMajor, result);
       const wagePct = new Dec(wpi.cumulativeInflation).times(100);
       const gap = wagePct.minus(new Dec(result.cumulativeInflation).times(100));
       return {
@@ -219,15 +211,18 @@ export function InflationCalculator() {
       <input
         id={id}
         type="month"
-        min={minMonth}
-        max={maxMonth}
+        aria-describedby={`${id}-help`}
+        min={monthBounds?.min}
+        max={monthBounds?.max}
         value={value}
         onChange={(event) => onChange(event.target.value)}
         className="nexus-input min-h-11 bg-surface px-3 font-mono text-[14px] text-ink outline-none focus:border-focus"
       />
-      {placeholderLatest && !value ? (
-        <span className="text-[12px] leading-4 text-ink-3">Blank compares to the latest published quarter.</span>
-      ) : null}
+      <span id={`${id}-help`} className="text-[12px] leading-4 text-ink-3">
+        {placeholderLatest && !value
+          ? "Blank uses the latest CPI quarter in the calculator’s data."
+          : "Uses the published quarter containing this month."}
+      </span>
     </div>
   );
 
@@ -448,7 +443,11 @@ export function InflationCalculator() {
                     public, original series.
                   </p>
                 </section>
-              ) : null}
+              ) : (
+                <p className="text-[12px] leading-5 text-ink-3">
+                  Wage comparison unavailable: the calculator needs wage data for both selected quarters.
+                </p>
+              )}
 
               <section aria-label="Salary versus inflation" className="nexus-panel-soft grid gap-4 p-6 md:p-8">
                 <div className="flex min-w-0 flex-wrap items-baseline justify-between gap-x-6 gap-y-2">

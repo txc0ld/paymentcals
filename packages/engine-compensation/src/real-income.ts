@@ -39,6 +39,62 @@ export function quarterAtOrBefore(rules: CpiRules, isoDate: string): CpiQuarter 
   return match;
 }
 
+/** Calendar-quarter identity, independent of a series' observation day. */
+function quarterKey(monthOrDate: string): string {
+  return `${monthOrDate.slice(0, 4)}-Q${Math.ceil(Number(monthOrDate.slice(5, 7)) / 3)}`;
+}
+
+function exactQuarter(rules: CpiRules, monthOrDate: string): CpiQuarter {
+  const key = quarterKey(monthOrDate);
+  const quarter = rules.quarters.find((entry) => quarterKey(entry.date) === key);
+  if (!quarter) throw new CpiRangeError(`No published index for ${key}.`);
+  return quarter;
+}
+
+export function quarterMonthBounds(rules: CpiRules): { min: string; max: string } | undefined {
+  const first = rules.quarters[0];
+  const last = rules.quarters.at(-1);
+  if (!first || !last) return undefined;
+  const edgeMonth = (date: string, start: boolean) => {
+    const end = Math.ceil(Number(date.slice(5, 7)) / 3) * 3;
+    return `${date.slice(0, 4)}-${String(start ? end - 2 : end).padStart(2, "0")}`;
+  };
+  return { min: edgeMonth(first.date, true), max: edgeMonth(last.date, false) };
+}
+
+/** Month picker: select the published calendar quarter containing each month. */
+export function computeRealIncomeForMonths(
+  rules: CpiRules,
+  salary: DecimalValue,
+  fromMonth: string,
+  toMonth: string,
+): RealIncomeResult {
+  const validMonth = /^\d{4}-(0[1-9]|1[0-2])$/;
+  if (!validMonth.test(fromMonth) || (toMonth !== "" && !validMonth.test(toMonth))) {
+    throw new CpiRangeError("Choose a valid month for each date.");
+  }
+  if (toMonth && toMonth < fromMonth) {
+    throw new CpiRangeError("Comparison month cannot be before the pay-rise month.");
+  }
+  const to = toMonth ? exactQuarter(rules, toMonth) : rules.quarters.at(-1);
+  if (!to) throw new CpiRangeError("CPI pack contains no quarters");
+  return computeRealIncome(rules, salary, exactQuarter(rules, fromMonth).date, to.date);
+}
+
+/** Compare another published index on the same two calendar quarters, with no fallback. */
+export function computeRealIncomeForSameQuarters(
+  rules: CpiRules,
+  salary: DecimalValue,
+  window: Pick<RealIncomeResult, "fromQuarter" | "toQuarter">,
+): RealIncomeResult {
+  return computeRealIncome(
+    rules,
+    salary,
+    exactQuarter(rules, window.fromQuarter.date).date,
+    exactQuarter(rules, window.toQuarter.date).date,
+  );
+}
+
 export interface RealIncomeStep {
   quarterDate: string;
   index: string;

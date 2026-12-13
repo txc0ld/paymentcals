@@ -5,7 +5,7 @@ import { calculatorRegistry, routePath } from "@paymentcalcs/calculator-registry
 import { allAuRulePacks } from "@paymentcalcs/rules-au";
 import { MethodologyStructuredData } from "../../../components/structured-data";
 import { socialCard } from "../../../lib/calculator-metadata";
-import { ENGINE_NOTES } from "../../../lib/engine-notes";
+import { calculatorEngineNote } from "../../../lib/engine-notes";
 import { latestRuleRetrievalDate } from "../../../lib/rule-freshness";
 
 /** §24 / §13.29: one methodology page per calculator, from the registry. */
@@ -72,7 +72,7 @@ export default async function MethodologyPage({ params }: { params: Promise<{ sl
          * would paint the unfilled cell of the last row as a solid block. */}
         <ul className="rule-grid mt-6 md:grid-cols-2">
           {entry.engineDependencies.map((engineId) => {
-            const note = ENGINE_NOTES[engineId];
+            const note = calculatorEngineNote(entry.id, engineId);
             if (!note) return null;
             return (
               <li key={engineId} className="grid content-start gap-2 bg-surface p-6 md:p-8">

@@ -10,6 +10,9 @@ export {
 export {
   CpiRangeError,
   computeRealIncome,
+  computeRealIncomeForMonths,
+  computeRealIncomeForSameQuarters,
+  quarterMonthBounds,
   quarterAtOrBefore,
   type RealIncomeResult,
   type RealIncomeStep,

@@ -16,3 +16,15 @@ export const ENGINE_NOTES: Record<string, { name: string; method: string; formul
   E20: { name: "Business arithmetic engine", method: "GST arithmetic per §13.18 with explicit rounding levels and largest-remainder allocation so invoice lines always reconcile to totals.", formulas: ["F-GST-001", "F-GST-002"] },
   E24: { name: "Financial solver", method: "Monotonic bisection with §13.28 safeguards: bounds, tolerances, iteration caps, discontinuity detection and unattainable-target reporting.", formulas: ["§13.28 bisection"] },
 };
+
+const INFLATION_NOTE = {
+  name: "Inflation and purchasing power",
+  method: "The salary needed is the starting salary multiplied by the comparison CPI divided by the starting CPI. Effective purchasing power is the starting salary divided by that ratio. Each selected month uses its published calendar quarter. A blank comparison uses the latest CPI quarter in the rule pack. Wage growth uses WPI observations from the same two calendar quarters if both are available.",
+  formulas: [],
+};
+
+export function calculatorEngineNote(calculatorId: string, engineId: string) {
+  return calculatorId === "AU-PAY-015" && engineId === "E04"
+    ? INFLATION_NOTE
+    : ENGINE_NOTES[engineId];
+}
