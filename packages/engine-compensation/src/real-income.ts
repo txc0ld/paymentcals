@@ -65,7 +65,7 @@ export function quarterMonthBounds(rules: CpiRules): { min: string; max: string 
 /** Month picker: select the published calendar quarter containing each month. */
 export function computeRealIncomeForMonths(
   rules: CpiRules,
-  salary: DecimalValue,
+  salary: string,
   fromMonth: string,
   toMonth: string,
 ): RealIncomeResult {
@@ -84,7 +84,7 @@ export function computeRealIncomeForMonths(
 /** Compare another published index on the same two calendar quarters, with no fallback. */
 export function computeRealIncomeForSameQuarters(
   rules: CpiRules,
-  salary: DecimalValue,
+  salary: string,
   window: Pick<RealIncomeResult, "fromQuarter" | "toQuarter">,
 ): RealIncomeResult {
   return computeRealIncome(
