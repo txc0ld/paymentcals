@@ -784,12 +784,12 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
     {
       question: "What is the CPI and where does the series come from?",
       answer:
-        "The Consumer Price Index is the ABS measure of the price of a fixed basket of goods and services, published quarterly. The series used here is the ABS All groups CPI sourced through RBA table G1 and stored in a versioned rule pack with its source and retrieval date. The calculator snaps the dates you choose to the published quarters and states which quarters it used.",
+        "The Consumer Price Index is the ABS measure of the price of a fixed basket of goods and services, published quarterly. The series used here is the ABS All groups CPI sourced through RBA table G1 and stored in a versioned rule pack with its source and retrieval date. Each selected month uses its own calendar quarter when published. Leaving the comparison month blank uses the latest quarter in the CPI rule pack. The result shows the quarters used.",
     },
     {
       question: "What is the difference between the CPI and the Wage Price Index?",
       answer:
-        "The CPI measures how prices move; the Wage Price Index measures how wage rates move for the same job, excluding bonuses and changes in the composition of the workforce. Comparing the two over one window shows whether wages across the economy grew faster or slower than prices, and the comparison here reads the WPI at the exact quarters the CPI result landed on. To see what a different salary means after tax, use the [pay calculator](/au/pay-tax/pay-calculator).",
+        "The CPI measures how prices move; the Wage Price Index measures how wage rates move for the same job, excluding bonuses and changes in the composition of the workforce. Comparing the two over one window shows whether wages across the economy grew faster or slower than prices, and the wage comparison is shown only if the WPI has an observation for both CPI quarters. To see what a different salary means after tax, use the [pay calculator](/au/pay-tax/pay-calculator).",
     },
     {
       question: "What would my old salary be worth today?",

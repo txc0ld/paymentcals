@@ -1,7 +1,7 @@
 import { calculatorRegistry, routePath, type RegistryEntry } from "@paymentcalcs/calculator-registry";
 import { allAuRulePacks } from "@paymentcalcs/rules-au";
 import { calculatorFaqs } from "./calculator-faqs";
-import { ENGINE_NOTES } from "./engine-notes";
+import { calculatorEngineNote } from "./engine-notes";
 import { latestRuleRetrievalDate } from "./rule-freshness";
 import { categoryHubByPath, CATEGORY_HUBS } from "./category-hubs";
 import { relatedCalculators } from "./related-calculators";
@@ -82,7 +82,7 @@ function categoryHubMarkdown(path: string): string[] | null {
 
 function engineNotesFor(entry: RegistryEntry) {
   return entry.engineDependencies.flatMap((engineId) => {
-    const note = ENGINE_NOTES[engineId];
+    const note = calculatorEngineNote(entry.id, engineId);
     return note ? [{ engineId, note }] : [];
   });
 }
