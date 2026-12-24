@@ -1,0 +1,376 @@
+{
+ "rulePackId": "dest-mc-2026",
+ "jurisdiction": "MC",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "mc-gov-tax",
+   "authority": "Government of Monaco",
+   "title": "Tax in Monaco",
+   "url": "https://monservicepublic.gouv.mc/en/themes/tax/information/general-information/tax-in-monaco",
+   "jurisdiction": "MC",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:33:00+08:00",
+   "notes": "Page updated 7 December 2026."
+  },
+  {
+   "sourceId": "mc-chambers",
+   "authority": "Chambers and Partners",
+   "title": "Private Wealth 2026: Monaco, law and practice",
+   "url": "https://chambers.com/practice-guides/guides/private-wealth-2026/monaco/law-and-practice",
+   "jurisdiction": "MC",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T04:28:00+08:00"
+  },
+  {
+   "sourceId": "mc-ccss-letter",
+   "authority": "Caisses Sociales de Monaco",
+   "title": "Lettre d'information aux employeurs",
+   "url": "https://www.caisses-sociales.mc/content/download/3439/file/Lettre_information_aux_employeurs_octobre_2025.pdf",
+   "jurisdiction": "MC",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:20:00+08:00",
+   "notes": "The link name says October 2025; the text gives rates and ceilings at 1 October 2026."
+  },
+  {
+   "sourceId": "mc-cleiss",
+   "authority": "CLEISS (France)",
+   "title": "Les cotisations a Monaco",
+   "url": "https://www.cleiss.fr/docs/cotisations/monaco.html",
+   "jurisdiction": "FR",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "mc-cms-residence",
+   "authority": "CMS Monaco",
+   "title": "Residence certificate, tax domicile certificate, proof of usual residence in the Principality",
+   "url": "https://cms.law/en/mco/publication/residence-certificate-tax-domicile-certificate-proof-of-usual-residence-in-the-principality-clarification-is-required",
+   "jurisdiction": "MC",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "mc-gov-apply",
+   "authority": "Government of Monaco",
+   "title": "How to apply for a residence permit",
+   "url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/residency/new-entrants/how-to-apply-for-a-residence-permit",
+   "jurisdiction": "MC",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:43:00+08:00"
+  },
+  {
+   "sourceId": "mc-gov-permit",
+   "authority": "Government of Monaco",
+   "title": "The Residence Permit",
+   "url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/residency/residents/the-residence-permit",
+   "jurisdiction": "MC",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:43:00+08:00"
+  },
+  {
+   "sourceId": "mc-cms-work",
+   "authority": "CMS Monaco",
+   "title": "Recruiting foreign talent in Monaco",
+   "url": "https://cms.law/en/mco/publication/recruiting-foreign-talent-in-monaco",
+   "jurisdiction": "MC",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:30:00+08:00"
+  },
+  {
+   "sourceId": "mc-gov-nationality",
+   "authority": "Government of Monaco",
+   "title": "Acquiring Monegasque nationality",
+   "url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/monegasque-nationality/acquisition-and-loss-of-nationality/acquiring-monegasque-nationality",
+   "jurisdiction": "MC",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:30:00+08:00"
+  },
+  {
+   "sourceId": "mc-ism",
+   "authority": "International School of Monaco",
+   "title": "Bilingual terms and conditions 2026-2027",
+   "url": "https://www.ismonaco.org/wp-content/uploads/2026/03/ISM-BILINGUAL-TC-2026-2027.pdf",
+   "jurisdiction": "MC",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:33:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:24:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-tiea",
+   "authority": "Australian Treasury",
+   "title": "Tax information exchange agreements",
+   "url": "https://treasury.gov.au/tax-treaties/tax-information-exchange-agreements",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:22:00+08:00"
+  },
+  {
+   "sourceId": "qs-2027",
+   "authority": "QS Quacquarelli Symonds",
+   "title": "QS World University Rankings 2027",
+   "url": "https://www.topuniversities.com/world-university-rankings?page=-3",
+   "jurisdiction": "GB",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-06-18",
+   "notes": "The country rows were not readable, so the absence of local universities was not checked against the full table."
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "mc",
+  "name": "Monaco",
+  "region": "europe",
+  "referencePlace": "Monaco",
+  "currency": "EUR",
+  "taxYear": {
+   "label": "2026 (social security rates from 1 October 2026)",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "none",
+   "summary": "Monaco has no personal income tax for residents, apart from French nationals covered by a 1963 convention with France. It also has no wealth tax, annual property tax or council tax.",
+   "sourceIds": [
+    "mc-gov-tax",
+    "mc-chambers"
+   ],
+   "confidence": "primary"
+  },
+  "incomeTax": {
+   "layers": [],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "mc-gov-tax"
+   ],
+   "confidence": "primary",
+   "note": "No personal income tax. French nationals follow the 1963 convention with France, which is not modelled."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Basic pension (CAR), employee share",
+     "rate": "0.0685",
+     "floor": "0",
+     "ceiling": "75312"
+    },
+    {
+     "name": "Unemployment insurance (UNEDIC), employee share",
+     "rate": "0.024",
+     "floor": "0",
+     "ceiling": "192240"
+    },
+    {
+     "name": "Supplementary pension (CMRC) tranche A, employee share",
+     "rate": "0.04008",
+     "floor": "0",
+     "ceiling": "48804"
+    },
+    {
+     "name": "Supplementary pension (CMRC) tranche B, employee share",
+     "rate": "0.09716",
+     "floor": "48804",
+     "ceiling": "390432"
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "mc-ccss-letter",
+    "mc-cleiss"
+   ],
+   "confidence": "primary",
+   "note": "Monthly ceilings of EUR 6,276, 16,020, 4,067 and 32,536 are multiplied by 12. CMRC totals are 10.020% and 24.290%, of which 40% is the employee share; the column labels in the official letter were hard to read, so the split was cross-checked with CLEISS. The totals are read as already including the 2.15% and 2.70% parts that earn no pension rights. Health and family cover is paid by the employer only."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "exempt"
+   },
+   "foreignInterest": {
+    "kind": "exempt"
+   },
+   "foreignRent": {
+    "kind": "exempt"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "mc-gov-tax",
+    "mc-chambers"
+   ],
+   "confidence": "primary",
+   "note": "The government page confirms no income tax. The absence of capital gains tax is from Chambers."
+  },
+  "creditsForeignTax": false,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "There is no wealth tax, annual property tax or council tax.",
+   "sourceIds": [
+    "mc-gov-tax"
+   ],
+   "confidence": "primary"
+  },
+  "regimes": [],
+  "taxResidence": {
+   "summary": "A residence certificate for tax purposes generally asks for a valid residence card and a home in Monaco, plus at least 183 days a year there, more time there than in any other country, or a main centre of activities there.",
+   "dayCount": 183,
+   "sourceIds": [
+    "mc-cms-residence",
+    "mc-chambers"
+   ],
+   "confidence": "secondary"
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "Monaco is not on the Treasury list of income tax treaties. A tax information exchange agreement has been in force since 13 January 2011, but it does not cap Australian withholding tax or allocate taxing rights over deferred share gains.",
+   "sourceIds": [
+    "au-treasury-treaties",
+    "au-treasury-tiea"
+   ],
+   "confidence": "primary",
+   "note": "The Treasury list shows no last-updated date. The information exchange agreement was signed on 1 April 2010."
+  },
+  "routes": [
+   {
+    "id": "employee-residence",
+    "name": "Employment with a Monaco work permit and residence card",
+    "summary": "A Monaco employer advertises the job through the Employment Office, which gives priority to nationals and local residents. An Australian also needs a French-issued long-stay visa, a home in Monaco and a residence card.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "160",
+     "currency": "EUR"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "mc-cms-work",
+     "mc-gov-apply",
+     "mc-gov-permit"
+    ],
+    "confidence": "secondary",
+    "note": "CMS says that hiring someone from outside the EEA who does not yet live in Monaco or France usually needs an earlier link with the employer, such as a transfer within a group. The fee is EUR 80 per adult for the first card; visa fees are not included."
+   },
+   {
+    "id": "sufficient-resources",
+    "name": "Residence with sufficient resources",
+    "summary": "People without a local job can apply by showing a home in Monaco and enough money, usually through a reference from a Monaco bank. Working locally needs a separate permit.",
+    "localWork": "conditional",
+    "minimumCapital": {
+     "amount": "500000",
+     "currency": "EUR"
+    },
+    "governmentFees": {
+     "amount": "160",
+     "currency": "EUR"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "income",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "mc-gov-apply",
+     "mc-chambers"
+    ],
+    "confidence": "secondary",
+    "note": "The government page sets no amount. Chambers reports that banks suggest about EUR 500,000 in deposits, and that many ask for considerably more. The fee is EUR 80 per adult."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 10,
+   "yearsToCitizenshipMin": 10,
+   "yearsToCitizenshipMax": null,
+   "dualCitizenship": "renounce",
+   "languageOrCivicsTest": null,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Residence cards run for one year at first, then three years, and a ten-year card is available after ten years of residence. Naturalisation is at the Prince's discretion after ten years of residence as an adult and requires giving up the previous nationality.",
+   "sourceIds": [
+    "mc-gov-permit",
+    "mc-gov-nationality",
+    "mc-chambers"
+   ],
+   "confidence": "primary",
+   "note": "There is no permanent residence status by that name; the ten-year privileged card is used as the closest equivalent, and Chambers puts it at 12 years. No day count is on the government page. Chambers says that renewal looks at more than 183 days in Monaco, the centre of interests, or more time there than anywhere else. Language or civics testing and military service were not confirmed."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "There is no income tax or gains tax, so leaving does not trigger one.",
+   "sourceIds": [
+    "mc-gov-tax",
+    "mc-chambers"
+   ],
+   "confidence": "secondary",
+   "note": "Inferred from the absence of income and gains taxes; neither page mentions an exit charge."
+  },
+  "estateTax": {
+   "applies": true,
+   "summary": "Inheritance and gift tax applies only to assets in Monaco. The rate is 0% between spouses and in direct line, 8% for siblings and up to 16% for unrelated people.",
+   "sourceIds": [
+    "mc-chambers"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "Foreigners can buy on the same terms as residents. Registration tax is 4.75% for an individual buyer and 7.5% for most other ownership structures, plus notary fees of 1.5%.",
+   "sourceIds": [
+    "mc-chambers"
+   ],
+   "confidence": "secondary"
+  },
+  "education": {
+   "universities": [],
+   "schoolFee": {
+    "school": "International School of Monaco",
+    "low": "32700",
+    "high": "36100",
+    "currency": "EUR",
+    "schoolYear": "2026-2027"
+   },
+   "sourceIds": [
+    "mc-ism",
+    "qs-2027"
+   ],
+   "confidence": "secondary",
+   "note": "Fees for years 7 to 13 are from the school's own terms. No Monaco institution was found in the QS 2027 ranking, but the full table was not readable."
+  },
+  "watchOuts": [
+   "Employee social contributions are significant even though there is no income tax.",
+   "A home in Monaco has to be secured before the residence card is issued.",
+   "Naturalisation requires giving up Australian citizenship."
+  ],
+  "pendingChanges": [],
+  "notModelled": [
+   "French nationals taxed under the 1963 convention with France",
+   "Bank deposit expectations above the figure shown",
+   "VAT at the 20% rate on goods, services and new homes",
+   "The change in pension ceilings at each 1 January and 1 October"
+  ],
+  "coupleFiling": "elective"
+ }
+}

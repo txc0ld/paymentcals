@@ -1,0 +1,395 @@
+{
+ "rulePackId": "dest-qa-2026",
+ "jurisdiction": "QA",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "qa-pwc-pit",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Qatar: Taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/qatar/individual/taxes-on-personal-income",
+   "jurisdiction": "QA",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-09-17"
+  },
+  {
+   "sourceId": "qa-pwc-income",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Qatar: Income determination",
+   "url": "https://taxsummaries.pwc.com/qatar/individual/income-determination",
+   "jurisdiction": "QA",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-09-17"
+  },
+  {
+   "sourceId": "qa-pwc-other",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Qatar: Other taxes",
+   "url": "https://taxsummaries.pwc.com/qatar/individual/other-taxes",
+   "jurisdiction": "QA",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-09-17"
+  },
+  {
+   "sourceId": "qa-pwc-res",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Qatar: Residence",
+   "url": "https://taxsummaries.pwc.com/qatar/individual/residence",
+   "jurisdiction": "QA",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-09-17"
+  },
+  {
+   "sourceId": "qa-deloitte-2026",
+   "authority": "Deloitte",
+   "title": "Qatar Highlights 2026",
+   "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-qatarhighlights-2026.pdf",
+   "jurisdiction": "QA",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "notes": "Updated June 2026."
+  },
+  {
+   "sourceId": "qa-kpmg-law",
+   "authority": "KPMG",
+   "title": "Qatar's tax law and regulations (English text)",
+   "url": "https://assets.kpmg.com/content/dam/kpmg/qa/pdf/2024/12/qatars-tax-law-and-regulations_feb1_digital-2024.pdf",
+   "jurisdiction": "QA",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "notes": "KPMG's English text of Law No. 24 of 2018 as amended. The final part of the document was not read."
+  },
+  {
+   "sourceId": "qa-deloitte-rp",
+   "authority": "Deloitte",
+   "title": "Residence permit procedures must be completed within 30 days of entry",
+   "url": "https://www.deloitte.com/middle-east/en/services/tax/perspectives/residence-permit-procedures-must-be-completed-within-30-days-of-entry-into-the-country.html",
+   "jurisdiction": "QA",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2024-02-26"
+  },
+  {
+   "sourceId": "qa-qna-family",
+   "authority": "Qatar News Agency",
+   "title": "MoI announces revised regulations for family visit, residence visas",
+   "url": "https://www.qna.org.qa/en/News-Area/News/2023-12/03/0044-moi-announces-revised-regulations-for-family-visit,-residence-visas",
+   "jurisdiction": "QA",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2023-12-03"
+  },
+  {
+   "sourceId": "qa-pinsent-property",
+   "authority": "Pinsent Masons",
+   "title": "Qatar expands foreign real estate ownership",
+   "url": "https://www.pinsentmasons.com/en-gb/out-law/news/qatar-expands-foreign-real-estate-ownership",
+   "jurisdiction": "QA",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "qa-pr-law",
+   "authority": "Gulf Labour Markets and Migration programme",
+   "title": "Qatar: Law No. 10 of 2018 regarding permanent residence",
+   "url": "https://gulfmigration.grc.net/qatar-law-no-10-of-2018-regarding-permanent-residence/",
+   "jurisdiction": "QA",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "notes": "English abstract of the law."
+  },
+  {
+   "sourceId": "qa-entry-law",
+   "authority": "Gulf Labour Markets and Migration programme",
+   "title": "Law No. 21 of 2015 regulating the entry, exit and residence of expatriates",
+   "url": "https://gulfmigration.grc.net/law-no-21-of-2015-regulating-the-entry-exit-and-residence-of-expatriates/?print=pdf",
+   "jurisdiction": "QA",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "notes": "English summary of the law."
+  },
+  {
+   "sourceId": "qa-nationality-law",
+   "authority": "State of Qatar (English copy hosted by the American University in Cairo)",
+   "title": "Law No. 38 of 2005 on the acquisition of Qatari nationality",
+   "url": "https://www4.aucegypt.edu/CMRS/Files/2.2%20Qatari%20Citizenship%2038%202005_EN.pdf",
+   "jurisdiction": "QA",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "qa-qs-qu",
+   "authority": "QS TopUniversities",
+   "title": "Qatar University profile",
+   "url": "https://www.topuniversities.com/node/293349",
+   "jurisdiction": "QA",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "qa-dc-fees",
+   "authority": "Doha College",
+   "title": "School fees 2026-2027",
+   "url": "https://www.dohacollege.com/fees",
+   "jurisdiction": "QA",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "notes": "The table lists 47 partners. No date is shown on the page."
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "qa",
+  "name": "Qatar",
+  "region": "middle-east",
+  "referencePlace": "Doha",
+  "currency": "QAR",
+  "taxYear": {
+   "label": "2026 (no tax on salaries)",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "territorial",
+   "summary": "Salaries, wages and allowances are not taxed. Business income with a Qatari source is taxed, whatever the person's residence.",
+   "sourceIds": [
+    "qa-pwc-pit",
+    "qa-pwc-income",
+    "qa-deloitte-2026"
+   ],
+   "confidence": "secondary",
+   "note": "The pages confirm a 10% rate for company gains and non-residents' Qatar-source gains. The rate on an individual's business income was not separately confirmed."
+  },
+  "incomeTax": {
+   "layers": [],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "qa-pwc-pit",
+    "qa-deloitte-2026"
+   ],
+   "confidence": "secondary"
+  },
+  "socialContributions": {
+   "items": [],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "qa-pwc-other",
+    "qa-deloitte-2026"
+   ],
+   "confidence": "secondary",
+   "note": "Both summaries describe contributions only for Qatari employees. Neither says in terms that foreign staff are exempt."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "exempt"
+   },
+   "foreignInterest": {
+    "kind": "exempt"
+   },
+   "foreignRent": {
+    "kind": "exempt"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "qa-pwc-pit",
+    "qa-pwc-income",
+    "qa-kpmg-law"
+   ],
+   "confidence": "secondary",
+   "note": "The law exempts individuals' bank interest and gains on securities and real estate held outside a taxable activity. For foreign dividends and rent, no page states an exemption for individuals in terms. The entry relies on PwC's description of a source-based system. The 2022 rules taxing foreign rent, dividends and interest apply to a 'Qatari Project', meaning a business run by a resident."
+  },
+  "creditsForeignTax": false,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "There is no net wealth tax.",
+   "sourceIds": [
+    "qa-pwc-other",
+    "qa-deloitte-2026"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [],
+  "taxResidence": {
+   "summary": "An individual is resident with a permanent home in Qatar, or with more than 183 days of presence in a year.",
+   "dayCount": 183,
+   "sourceIds": [
+    "qa-pwc-res",
+    "qa-deloitte-2026"
+   ],
+   "confidence": "secondary",
+   "note": "The test is more than 183 days, consecutive or not."
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "Australia has no income tax treaty with Qatar, so Australian non-treaty withholding rates apply and no treaty article limits Australian tax on gains deferred at departure.",
+   "sourceIds": [
+    "au-treasury-treaties"
+   ],
+   "confidence": "primary",
+   "note": "Status rests on Qatar not appearing in the Treasury list."
+  },
+  "routes": [
+   {
+    "id": "work-residence-permit",
+    "name": "Employer-sponsored residence permit",
+    "summary": "A work visa and residence permit arranged by the employer. Family permits in the private sector generally need a salary of QAR 10,000 a month, or QAR 6,000 with housing.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "qa-deloitte-rp",
+     "qa-qna-family",
+     "qa-entry-law"
+    ],
+    "confidence": "secondary",
+    "note": "The family salary thresholds are from the state news agency's December 2023 report. Permit fees were not confirmed."
+   },
+   {
+    "id": "property-residence",
+    "name": "Property owner residence permit",
+    "summary": "A residence permit for owners of property in approved areas worth at least QAR 730,000, with 90 days a year spent in Qatar.",
+    "localWork": "conditional",
+    "minimumCapital": {
+     "amount": "730000",
+     "currency": "QAR"
+    },
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "qa-pinsent-property"
+    ],
+    "confidence": "secondary",
+    "note": "At QAR 3,650,000 owners receive benefits similar to permanent residents. Work rights and permit fees were not confirmed."
+   },
+   {
+    "id": "permanent-residence",
+    "name": "Permanent residence permit",
+    "summary": "Open after 20 years of lawful residence to people with adequate income and Arabic, with 100 permits a year.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "discretion",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "qa-pr-law"
+    ],
+    "confidence": "secondary",
+    "note": "Read in an English abstract of the 2018 law. Work rights and fees were not confirmed."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 20,
+   "yearsToCitizenshipMin": 25,
+   "yearsToCitizenshipMax": null,
+   "dualCitizenship": "renounce",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Permanent residence needs 20 years of residence and citizenship needs 25 consecutive years, both with Arabic and annual caps. Holding a second nationality is barred without an Emir's decision.",
+   "sourceIds": [
+    "qa-pr-law",
+    "qa-nationality-law",
+    "qa-entry-law"
+   ],
+   "confidence": "secondary",
+   "note": "Law No. 21 of 2015 limits ordinary permit holders to six months outside Qatar without a return permit. Property permits carry a 90-day yearly stay rule. Later amendments to the nationality law were not checked."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "There is no personal income tax on salaries or private investments, so no exit tax arises on leaving.",
+   "sourceIds": [
+    "qa-pwc-pit"
+   ],
+   "confidence": "secondary",
+   "note": "Follows from the absence of personal income tax; no page addresses an exit tax by name."
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "There are no inheritance, estate or gift taxes.",
+   "sourceIds": [
+    "qa-pwc-other",
+    "qa-deloitte-2026"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "Foreigners may own property in approved areas such as The Pearl, Lusail and West Bay, or hold usufruct rights of up to 99 years.",
+   "sourceIds": [
+    "qa-pinsent-property"
+   ],
+   "confidence": "secondary"
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "Qatar University",
+     "rank": 109,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "Doha College",
+    "low": "70137",
+    "high": "74841",
+    "currency": "QAR",
+    "schoolYear": "2026-2027"
+   },
+   "sourceIds": [
+    "qa-qs-qu",
+    "qa-dc-fees"
+   ],
+   "confidence": "secondary",
+   "note": "Fees are the school's term fees for Years 7 to 13 times three. A yearly capital charge of QAR 5,000 and exam fees are extra."
+  },
+  "watchOuts": [
+   "Without a tax treaty, nothing overrides Australian domestic tax on Australian income or on gains deferred at departure.",
+   "Foreign rent or dividends earned through a business run from Qatar can be taxed there, unlike private holdings.",
+   "The Australian Government's Smartraveller regional alert of 12 August 2026 describes the Middle East security situation as unpredictable."
+  ],
+  "pendingChanges": [],
+  "notModelled": [
+   "Income tax on Qatar-source business income",
+   "Property and lease registration fees",
+   "Residence permit and health cover costs"
+  ],
+  "coupleFiling": "elective"
+ }
+}

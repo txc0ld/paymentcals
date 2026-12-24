@@ -1,0 +1,487 @@
+{
+ "rulePackId": "dest-mu-2026",
+ "jurisdiction": "MU",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "mu-pwc-income",
+   "authority": "PwC",
+   "title": "Mauritius: Individual, Taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/mauritius/individual/taxes-on-personal-income",
+   "jurisdiction": "MU",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:26:37+08:00",
+   "publicationDate": "2026-06-15",
+   "notes": "Predates the Finance Act 2026"
+  },
+  {
+   "sourceId": "mu-kpmg-fa2026",
+   "authority": "KPMG",
+   "title": "Tax Alert Issue 09: Finance Act 2026",
+   "url": "https://assets.kpmg.com/content/dam/kpmgsites/za/pdf/2026/08/Tax%20Alert%20Issue%2009%20-%20Finance%20Act%202026.pdf",
+   "jurisdiction": "MU",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "mu-ey-fa2026",
+   "authority": "EY",
+   "title": "EY Mauritius alert on Finance Act 2026",
+   "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-mu/documents/ey-mu-alert-on-finance-act-2026.pdf",
+   "jurisdiction": "MU",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:26:37+08:00",
+   "publicationDate": "2026-09-17"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income Tax Treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "au-treasury-tiea",
+   "authority": "Australian Treasury",
+   "title": "Tax Information Exchange Agreements",
+   "url": "https://treasury.gov.au/tax-treaties/tax-information-exchange-agreements",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "mu-pwc-other",
+   "authority": "PwC",
+   "title": "Mauritius: Individual, Other taxes",
+   "url": "https://taxsummaries.pwc.com/mauritius/individual/other-taxes",
+   "jurisdiction": "MU",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T05:30:00+08:00",
+   "publicationDate": "2026-06-15"
+  },
+  {
+   "sourceId": "mu-mra-csg",
+   "authority": "Mauritius Revenue Authority",
+   "title": "Contribution Sociale Generalisee (CSG)",
+   "url": "https://www.mra.mu/index.php/business/csg",
+   "jurisdiction": "MU",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "mu-mra-nsf",
+   "authority": "Mauritius Revenue Authority",
+   "title": "NPF / NSF contributions and training levy",
+   "url": "https://www.mra.mu/index.php/employers/npf-nsf-contributions",
+   "jurisdiction": "MU",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T05:30:00+08:00",
+   "notes": "Wage limits from 1 July 2026"
+  },
+  {
+   "sourceId": "mu-deloitte",
+   "authority": "Deloitte",
+   "title": "Mauritius Highlights 2026",
+   "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-mauritiushighlights-2026.pdf",
+   "jurisdiction": "MU",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T05:30:00+08:00",
+   "notes": "Updated January 2026, before the Finance Act 2026"
+  },
+  {
+   "sourceId": "mu-kpmg-budget",
+   "authority": "KPMG",
+   "title": "Mauritius Budget Highlights 2026-27",
+   "url": "https://assets.kpmg.com/content/dam/kpmgsites/za/pdf/2026/06/KPMG%20Mauritius%20Budget%20Highlights%202026%20-%2027.pdf.coredownload.inline.pdf",
+   "jurisdiction": "MU",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "mu-edb-op",
+   "authority": "Economic Development Board Mauritius",
+   "title": "Newsletter July 2026: Occupation Permit",
+   "url": "https://edbmauritius.org/newsletter-july-2026-op",
+   "jurisdiction": "MU",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "mu-fragomen-pr",
+   "authority": "Fragomen",
+   "title": "New conditions for occupation permit and permanent residency",
+   "url": "https://www.fragomen.com/insights/mauritius-new-conditions-for-occupation-permit-young-professional-permit-and-permanent-residency-applications.html",
+   "jurisdiction": "MU",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:30:00+08:00",
+   "publicationDate": "2025-09-12"
+  },
+  {
+   "sourceId": "mu-sovereign",
+   "authority": "Sovereign Group",
+   "title": "Mauritius residency permit update, November 2025",
+   "url": "https://www.sovereigngroup.com/news/mauritius-residency-permit-amendments-benefits-and-qualifying-requirements-update-november-2025/",
+   "jurisdiction": "MU",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:30:00+08:00",
+   "notes": "Corporate services firm. Its MUR 30,000 salary figure was replaced by MUR 50,000 in 2026."
+  },
+  {
+   "sourceId": "mu-mra-premium",
+   "authority": "Mauritius Revenue Authority",
+   "title": "FAQs: Premium Visa",
+   "url": "https://www.mra.mu/download/FAQsPremiumVISA.pdf",
+   "jurisdiction": "MU",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "mu-edb-golden",
+   "authority": "Economic Development Board Mauritius",
+   "title": "Golden Visa Guidelines",
+   "url": "https://edbmauritius.org/wp-content/uploads/2026/08/Golden-Visa-Guidelines.pdf",
+   "jurisdiction": "MU",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "mu-edb-property",
+   "authority": "Economic Development Board Mauritius",
+   "title": "Real estate and hospitality",
+   "url": "https://edbmauritius.org/real-estate-hospitality",
+   "jurisdiction": "MU",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "mu-dha-citizenship",
+   "authority": "Defence and Home Affairs, Mauritius",
+   "title": "Citizenship",
+   "url": "https://dha.govmu.org/Pages/Services/Citizenship.aspx",
+   "jurisdiction": "MU",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "mu-govuk",
+   "authority": "UK Government",
+   "title": "Mauritius: knowledge base profile",
+   "url": "https://www.gov.uk/government/publications/mauritius-knowledge-base-profile/mauritius-knowledge-base-profile",
+   "jurisdiction": "MU",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "mu",
+  "name": "Mauritius",
+  "region": "africa",
+  "referencePlace": "Port Louis",
+  "currency": "MUR",
+  "taxYear": {
+   "label": "2026-27 (1 July 2026 to 30 June 2027)",
+   "startMonth": 7
+  },
+  "taxSystem": {
+   "kind": "remittance",
+   "summary": "Residents are taxed on Mauritius income, and on foreign income only to the extent it is received in Mauritius.",
+   "sourceIds": [
+    "mu-pwc-income",
+    "mu-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Income tax",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "500000",
+       "rate": "0"
+      },
+      {
+       "over": "500000",
+       "upTo": "1000000",
+       "rate": "0.1"
+      },
+      {
+       "over": "1000000",
+       "upTo": "12000000",
+       "rate": "0.2"
+      },
+      {
+       "over": "12000000",
+       "upTo": null,
+       "rate": "0.35"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "mu-kpmg-fa2026",
+    "mu-ey-fa2026"
+   ],
+   "confidence": "secondary",
+   "note": "Finance Act 2026 bands. The 35% band replaces the 15% Fair Share Contribution for individuals from the 2026-27 year and has no end date. The dependant deduction is not in the layers. KPMG examples show MUR 110,000 for one dependant and MUR 190,000 for two."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Social contribution (CSG)",
+     "rate": "0.03",
+     "floor": "0",
+     "ceiling": null
+    },
+    {
+     "name": "National Savings Fund",
+     "rate": "0.01",
+     "floor": "0",
+     "ceiling": "356520"
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "mu-mra-csg",
+    "mu-mra-nsf",
+    "mu-pwc-other",
+    "mu-kpmg-fa2026"
+   ],
+   "confidence": "primary",
+   "note": "The 3% rate applies to the whole basic wage once it is above MUR 50,000 a month, as KPMG examples show (MUR 39,000 on a salary of MUR 1.3 million). At or below MUR 50,000 a month the rate is 1.5%, so the estimate is too high there. The savings fund limit is MUR 29,710 a month times 12. Foreign employees are generally covered, except some who are not tax resident and some in export factories and foreign-funded projects. No page read says the contributions are deductible, so none is assumed."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "remittance"
+   },
+   "foreignInterest": {
+    "kind": "remittance"
+   },
+   "foreignRent": {
+    "kind": "remittance"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "mu-pwc-income",
+    "mu-deloitte"
+   ],
+   "confidence": "secondary",
+   "note": "Foreign income is taxed only when remitted. Deloitte gives a capital gains tax rate of 0%."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "There is no net wealth tax.",
+   "sourceIds": [
+    "mu-pwc-other",
+    "mu-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [],
+  "taxResidence": {
+   "summary": "A person is tax resident if domiciled in Mauritius, after 183 days there in an income year, or after 270 days over that year and the two before it.",
+   "dayCount": 183,
+   "sourceIds": [
+    "mu-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "There is no income tax treaty covering dividends, interest or share gains. A tax information exchange agreement and a separate agreement giving some additional benefits are in force.",
+   "sourceIds": [
+    "au-treasury-treaties",
+    "au-treasury-tiea"
+   ],
+   "confidence": "primary",
+   "note": "The contents of the additional benefits agreement were not read."
+  },
+  "routes": [
+   {
+    "id": "occupation-permit",
+    "name": "Occupation Permit (professional)",
+    "summary": "A combined work and residence permit for a job paying a basic salary of at least MUR 50,000 a month. It can run for up to 10 years, depending on the contract.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": {
+     "amount": "600000",
+     "currency": "MUR"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "mu-edb-op",
+     "mu-sovereign",
+     "mu-fragomen-pr"
+    ],
+    "confidence": "primary",
+    "note": "The salary minimum was read on the government board page and is shown times 12. The 10-year term and the permanent residence test are from professional summaries. Permanent residence needs five years on the permit and a basic salary of MUR 400,000 a month throughout. The current fee was not confirmed."
+   },
+   {
+    "id": "property-residence",
+    "name": "Residence permit through property",
+    "summary": "Residence for buyers of approved resort, development scheme or apartment property worth at least US$375,000. It covers a spouse and children under 24.",
+    "localWork": "yes",
+    "minimumCapital": {
+     "amount": "375000",
+     "currency": "USD"
+    },
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "mu-edb-property"
+    ],
+    "confidence": "primary",
+    "note": "The permit lasts while the property is held. Scheme property owners may work without a separate permit. Whether this also applies to ordinary apartment buyers, and the link to permanent residence, was not confirmed."
+   },
+   {
+    "id": "premium-visa",
+    "name": "Premium Visa",
+    "summary": "A stay of more than six months and up to one year, renewable, for people who work remotely from Mauritius and can show sufficient funds and insurance.",
+    "localWork": "no",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "income",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "mu-mra-premium"
+    ],
+    "confidence": "primary",
+    "note": "The term and tests were read on the tax authority page. A fixed minimum income was not confirmed. The page does not mention local jobs or permanent residence, so both are entered as no without confirmation. Spending in Mauritius on foreign cards does not count as remitted."
+   },
+   {
+    "id": "golden-visa",
+    "name": "Golden Visa",
+    "summary": "A visa of up to two years, renewable, for people who undertake to invest at least US$1 million in Mauritius within 12 months.",
+    "localWork": "conditional",
+    "minimumCapital": {
+     "amount": "1000000",
+     "currency": "USD"
+    },
+    "governmentFees": {
+     "amount": "0",
+     "currency": "USD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "mu-edb-golden"
+    ],
+    "confidence": "primary",
+    "note": "There is no processing fee. Holders who make the investment in a qualifying business may apply for permanent residence. Local work rights were not confirmed."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 5,
+   "yearsToCitizenshipMin": 5,
+   "yearsToCitizenshipMax": 6,
+   "dualCitizenship": "allowed",
+   "languageOrCivicsTest": null,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "A 20-year permanent residence permit is open after five years on a work permit at a high salary. Commonwealth citizens can apply for citizenship after five years of continuous residence.",
+   "sourceIds": [
+    "mu-dha-citizenship",
+    "mu-fragomen-pr",
+    "mu-sovereign",
+    "mu-govuk"
+   ],
+   "confidence": "primary",
+   "note": "Years to citizenship are from the government page. The naturalisation path needs 12 months of continuous residence plus five of the seven years before that. The permanent residence rule (MUR 400,000 basic salary a month for five years) and dual nationality, allowed since 1995, are from secondary pages. One non-official site says naturalised citizens may be asked to give up an earlier nationality. The government page does not list that. Language tests, military service and minimum days were not confirmed."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "There is no exit tax.",
+   "sourceIds": [
+    "mu-deloitte"
+   ],
+   "confidence": "secondary",
+   "note": "Deloitte states this in its section on anti-avoidance rules and does not mention individuals separately."
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "There are no inheritance, estate or gift taxes.",
+   "sourceIds": [
+    "mu-pwc-other",
+    "mu-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "Foreigners can buy in approved schemes, or apartments of at least MUR 6 million in buildings of two or more upper floors with approval. A 10% extra duty, paid by the seller, applies to homes on State land sold to non-citizens.",
+   "sourceIds": [
+    "mu-edb-property",
+    "mu-ey-fa2026",
+    "mu-kpmg-fa2026"
+   ],
+   "confidence": "primary",
+   "note": "The 10% registration duty for non-citizens was repealed from 1 July 2026 and the general 5% rate applies. The extra duty began on 12 August 2026."
+  },
+  "education": {
+   "universities": [],
+   "schoolFee": null,
+   "sourceIds": [],
+   "confidence": "unverified",
+   "note": "No page giving a QS rank for a Mauritian university, or a school's own published secondary fees, was opened."
+  },
+  "watchOuts": [
+   "Foreign income brought into Mauritius becomes taxable, so the result depends on how much is remitted.",
+   "Pay for work performed in Mauritius is Mauritius income even if it is received overseas.",
+   "Permanent residence through a job needs a basic salary of MUR 400,000 a month for five years, well above the work permit minimum."
+  ],
+  "pendingChanges": [
+   {
+    "change": "The CSG is replaced by contributions to a new National Pensions Fund. The announced employee rate is 3% above MUR 50,000 a month, and KPMG reads contributions as capped at a salary of MUR 225,000 a month.",
+    "effective": "1 July 2027",
+    "status": "announced",
+    "sourceIds": [
+     "mu-kpmg-budget"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Lower 1.5% social contribution rate for basic pay up to MUR 50,000 a month",
+   "Dependant and other personal reliefs",
+   "Four-year exemption for foreign employees of solar panel manufacturers",
+   "Foreign employment income of Golden Visa and Premium Visa holders",
+   "Exempt part of termination and pension lump sums"
+  ],
+  "coupleFiling": "elective"
+ }
+}

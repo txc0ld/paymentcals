@@ -1,0 +1,675 @@
+{
+ "rulePackId": "dest-ie-2026",
+ "jurisdiction": "IE",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "ie-dof-book",
+   "authority": "Department of Finance",
+   "title": "Budget 2027: Tax Policy Changes",
+   "url": "https://assets.gov.ie/static/documents/c6792805/20261012_Budget_2027_Tax_Policy_Changes_Book.pdf",
+   "jurisdiction": "IE",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-kpmg-rates",
+   "authority": "KPMG Ireland",
+   "title": "Budget 2027: tax rates and credits",
+   "url": "https://kpmg.com/ie/en/insights/tax/budget-2027/tax-rates-and-credits.html",
+   "jurisdiction": "IE",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-president-2026",
+   "authority": "President of Ireland",
+   "title": "2026 legislation",
+   "url": "https://president.ie/en/the-president/2026-legislation",
+   "jurisdiction": "IE",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "notes": "Finance (No.2) Act 2026, No. 46 of 2026, signed 22 December 2026"
+  },
+  {
+   "sourceId": "ie-dsp-prsi",
+   "authority": "Department of Social Protection",
+   "title": "Advance notice of PRSI changes for January 2027",
+   "url": "https://assets.gov.ie/static/documents/7a9ac225/202610019_Advance_notice_for_January_2027_CON_final_obs.docx_FINAL.pdf",
+   "jurisdiction": "IE",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-rev-deposit",
+   "authority": "Revenue Commissioners",
+   "title": "Foreign deposit income",
+   "url": "https://www.revenue.ie/en/additional-incomes/dirt/foreign-deposit-income.aspx",
+   "jurisdiction": "IE",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-ci-cgt",
+   "authority": "Citizens Information",
+   "title": "Capital Gains Tax",
+   "url": "https://www.citizensinformation.ie/en/money-and-tax/tax/capital-taxes/capital-gains-tax/",
+   "jurisdiction": "IE",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "notes": "Still showed the former 33% rate; used for the annual exemption only"
+  },
+  {
+   "sourceId": "ie-rev-domicile",
+   "authority": "Revenue Commissioners",
+   "title": "Domicile and the domicile levy",
+   "url": "https://www.revenue.ie/en/jobs-and-pensions/tax-residence/what-is-domicile-and-the-domicile-levy.aspx",
+   "jurisdiction": "IE",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-rev-remit",
+   "authority": "Revenue Commissioners",
+   "title": "Tax and Duty Manual Part 05-01-21A: remittance basis",
+   "url": "https://revenue.ie/en/tax-professionals/tdm/income-tax-capital-gains-tax-corporation-tax/part-05/05-01-21a.pdf",
+   "jurisdiction": "IE",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-rev-sarp-cond",
+   "authority": "Revenue Commissioners",
+   "title": "SARP: conditions to qualify",
+   "url": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/income-and-employment/special-assignee-relief-programme/what-are-the-conditions-to-qualify.aspx",
+   "jurisdiction": "IE",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-rev-sarp-calc",
+   "authority": "Revenue Commissioners",
+   "title": "SARP: how relief is calculated",
+   "url": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/income-and-employment/special-assignee-relief-programme/how-do-you-calculate-how-much-relief-is-due.aspx",
+   "jurisdiction": "IE",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-rev-residence",
+   "authority": "Revenue Commissioners",
+   "title": "How to know if you are resident for tax purposes",
+   "url": "https://www.revenue.ie/en/jobs-and-pensions/tax-residence/resident-for-tax-purposes.aspx",
+   "jurisdiction": "IE",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-kpmg-ties",
+   "authority": "KPMG",
+   "title": "Taxation of international executives: Ireland",
+   "url": "https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2023/01/TIES-Ireland.pdf.coredownload.inline.pdf",
+   "jurisdiction": "IE",
+   "domain": "exit",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "notes": "Dated January 2025"
+  },
+  {
+   "sourceId": "ie-treasury-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-ato-dta",
+   "authority": "Australian Taxation Office",
+   "title": "Synthesised text of the MLI and the Australia-Ireland Agreement",
+   "url": "https://www.ato.gov.au/law/view/pdf/mli/ireland_c1.pdf",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-dete-csep",
+   "authority": "Department of Enterprise, Tourism and Employment",
+   "title": "Critical Skills Employment Permit",
+   "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+   "jurisdiction": "IE",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-dete-mar",
+   "authority": "Department of Enterprise, Tourism and Employment",
+   "title": "Minimum annual remuneration thresholds",
+   "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/economic-migration-policy/minimum-annual-remuneration/",
+   "jurisdiction": "IE",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-isd-retire",
+   "authority": "Immigration Service Delivery",
+   "title": "I want to retire to Ireland",
+   "url": "https://www.irishimmigration.ie/coming-to-live-in-ireland/i-want-to-retire-to-ireland/",
+   "jurisdiction": "IE",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-ci-naturalisation",
+   "authority": "Citizens Information",
+   "title": "Becoming an Irish citizen through naturalisation",
+   "url": "https://www.citizensinformation.ie/en/moving-country/irish-citizenship/becoming-an-irish-citizen-through-naturalisation/",
+   "jurisdiction": "IE",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-isd-dual",
+   "authority": "Immigration Service Delivery",
+   "title": "Dual citizenship",
+   "url": "https://www.irishimmigration.ie/how-to-become-a-citizen/dual-citizenship/",
+   "jurisdiction": "IE",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-rev-stamp",
+   "authority": "Revenue Commissioners",
+   "title": "Stamp duty: residential property rates",
+   "url": "https://www.revenue.ie/en/property/stamp-duty/residential-property/rates.aspx",
+   "jurisdiction": "IE",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "publicationDate": "2026-11-25"
+  },
+  {
+   "sourceId": "ie-pwc-wealth",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Net wealth/worth tax rates",
+   "url": "https://taxsummaries.pwc.com/quick-charts/net-wealth-worth-tax-rates",
+   "jurisdiction": "IE",
+   "domain": "wealth",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-qs-2027",
+   "authority": "QS Quacquarelli Symonds",
+   "title": "QS World University Rankings 2027",
+   "url": "https://www.topuniversities.com/qs-top-uni-wur?year=2025",
+   "jurisdiction": "IE",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ie-nais-fees",
+   "authority": "Nord Anglia International School Dublin",
+   "title": "Tuition fees 2026-2027",
+   "url": "https://www.nordangliaeducation.com/nais-dublin/-/media/nais-dublin/admissions/nais-dublin-tuition-fees-2026-2027.pdf?rev=44266da499e44114b77823f73bac8336&hash=11E7F5151AFE7A8041546D420391EF25",
+   "jurisdiction": "IE",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "ie",
+  "name": "Ireland",
+  "region": "europe",
+  "referencePlace": "Dublin",
+  "currency": "EUR",
+  "taxYear": {
+   "label": "2027 (1 January to 31 December 2027), as enacted by Finance (No.2) Act 2026",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "worldwide",
+   "summary": "Residents domiciled in Ireland are taxed on worldwide income. Residents domiciled elsewhere, which can include Australians, are taxed on foreign income and gains only when the money is brought into Ireland.",
+   "sourceIds": [
+    "ie-rev-domicile",
+    "ie-rev-remit"
+   ],
+   "confidence": "primary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Income tax",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "46500",
+       "rate": "0.2"
+      },
+      {
+       "over": "46500",
+       "upTo": null,
+       "rate": "0.4"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "4250"
+    },
+    {
+     "name": "Universal Social Charge",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "12012",
+       "rate": "0.005"
+      },
+      {
+       "over": "12012",
+       "upTo": "30300",
+       "rate": "0.02"
+      },
+      {
+       "over": "30300",
+       "upTo": "70044",
+       "rate": "0.03"
+      },
+      {
+       "over": "70044",
+       "upTo": null,
+       "rate": "0.08"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": [
+    {
+     "name": "Income tax (married, one earner)",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "55500",
+       "rate": "0.2"
+      },
+      {
+       "over": "55500",
+       "upTo": null,
+       "rate": "0.4"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "6375"
+    },
+    {
+     "name": "Universal Social Charge",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "12012",
+       "rate": "0.005"
+      },
+      {
+       "over": "12012",
+       "upTo": "30300",
+       "rate": "0.02"
+      },
+      {
+       "over": "30300",
+       "upTo": "70044",
+       "rate": "0.03"
+      },
+      {
+       "over": "70044",
+       "upTo": null,
+       "rate": "0.08"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "employmentDeduction": null,
+   "sourceIds": [
+    "ie-dof-book",
+    "ie-kpmg-rates",
+    "ie-president-2026"
+   ],
+   "confidence": "primary",
+   "note": "Single credits are the personal (€2,125) and employee (€2,125) credits. IMPORTANT FOR THE ENGINE: coupleLayers is the one-earner schedule (€4,250 + €2,125 credits, €55,500 band, one set of USC bands). With two earners the 20% band grows by up to €37,500 of the second income, to €93,000, and each has an employee credit, which equals separate taxation when both earn at least €46,500. Use the lower of separate and couple results; using coupleLayers alone overtaxes two-earner couples. USC is always individual, and is nil on total income under €13,000. The home carer credit (€2,050) is left out. The figures come from the budget papers; the Act's own text was not read, only its signing."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "PRSI (Class A)",
+     "rate": "0.043875",
+     "floor": "0",
+     "ceiling": null
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "ie-dsp-prsi",
+    "ie-kpmg-rates"
+   ],
+   "confidence": "primary",
+   "note": "Blend for 2027: 4.35% for nine months and 4.5% from 1 October. No PRSI is due in weeks with pay of €352 or less, and a small credit applies up to €424 a week. That PRSI is not deductible was not stated on the pages read. USC sits in the income tax layers."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignInterest": {
+    "kind": "schedule",
+    "brackets": [
+     {
+      "over": "0",
+      "upTo": "46500",
+      "rate": "0.33"
+     },
+     {
+      "over": "46500",
+      "upTo": null,
+      "rate": "0.4"
+     }
+    ],
+    "stackedOnOrdinary": true,
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignRent": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignShareGains": {
+    "kind": "flat",
+    "rate": "0.31",
+    "includedShare": "1",
+    "annualExempt": "1270"
+   },
+   "sourceIds": [
+    "ie-dof-book",
+    "ie-rev-deposit",
+    "ie-ci-cgt",
+    "ie-kpmg-ties"
+   ],
+   "confidence": "primary",
+   "note": "Treatment for a resident who is domiciled in Ireland or brings everything in; see the non-domiciled regime. Interest from deposits outside the EU is taxed at the higher of 33% and the person's marginal rate. Whether USC or PRSI also applies to that interest was not confirmed, so neither is included. PRSI on dividends and rent is not included. The 31% gains rate applies to disposals from 7 October 2026. Offshore funds and ETFs can fall under different rules, with a rate reported as falling from 38% to 35%."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "Ireland has no net wealth tax. A €200,000 yearly levy applies to some Irish-domiciled people with worldwide income over €1 million and Irish property over €5 million.",
+   "sourceIds": [
+    "ie-pwc-wealth",
+    "ie-rev-domicile"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [
+   {
+    "id": "non-domiciled-remittance",
+    "name": "Remittance basis for non-domiciled residents",
+    "years": null,
+    "eligibility": "Resident in Ireland but domiciled elsewhere. Domicile depends on long-term intention: a person keeps the domicile of origin until there is clear evidence of a permanent move.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": {
+      "kind": "remittance"
+     },
+     "foreignInterest": {
+      "kind": "remittance"
+     },
+     "foreignRent": {
+      "kind": "remittance"
+     },
+     "foreignShareGains": {
+      "kind": "remittance"
+     }
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "ie-rev-domicile",
+     "ie-rev-remit"
+    ],
+    "confidence": "primary",
+    "note": "No annual charge was found. Pay for work done in Ireland is always taxed. Income saved before 1 January of the year residence starts is generally not taxed if brought in later. Funds from mixed accounts count as income first."
+   },
+   {
+    "id": "sarp",
+    "name": "Special Assignee Relief Programme (SARP)",
+    "years": 5,
+    "eligibility": "Assigned to Ireland by an employer the person worked for outside Ireland for at least six months, base salary of at least €125,000, and not Irish tax resident in the previous five tax years. Arrivals up to 2030.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": null,
+     "foreignInterest": null,
+     "foreignRent": null,
+     "foreignShareGains": null
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "ie-rev-sarp-cond",
+     "ie-rev-sarp-calc"
+    ],
+    "confidence": "primary",
+    "note": "Relief removes 30% of pay between €125,000 and €1,000,000 from income tax, though not from USC. The schema has no threshold for this, so the exempt share is set to 0 and the benefit is not calculated. It is worth 12% of pay above €125,000."
+   }
+  ],
+  "taxResidence": {
+   "summary": "Residence starts at 183 days in a calendar year, or 280 days over two consecutive years with more than 30 days in each. Any part of a day counts.",
+   "dayCount": 183,
+   "sourceIds": [
+    "ie-rev-residence",
+    "ie-kpmg-ties"
+   ],
+   "confidence": "primary",
+   "note": "Ordinary residence starts after three consecutive resident years. New arrivals can elect to be resident in the first year."
+  },
+  "treatyWithAustralia": {
+   "status": "in_force",
+   "dividendRate": "0.15",
+   "interestRate": "0.1",
+   "summary": "The gains article covers land and land-rich shares and is silent on ordinary share gains of people who have left Australia. Where Ireland taxes income only when remitted, Australia's reduced rates apply only to the remitted part.",
+   "sourceIds": [
+    "ie-treasury-treaties",
+    "ie-ato-dta"
+   ],
+   "confidence": "primary",
+   "note": "Articles 6, 11, 12 and 14 of the 1983 agreement, in force since 21 December 1983. On silence, Australian domestic law would continue to apply to deferred gains; this reading was not confirmed by an official page."
+  },
+  "routes": [
+   {
+    "id": "critical-skills",
+    "name": "Critical Skills Employment Permit",
+    "summary": "Needs a job offer of at least two years paying €40,904 or more in a listed occupation with a relevant degree, or €68,911 in most other jobs. Holders can then move to a Stamp 4 permission without a permit.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "1000",
+     "currency": "EUR"
+    },
+    "minimumAnnualIncome": {
+     "amount": "40904",
+     "currency": "EUR"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "ie-dete-csep",
+     "ie-dete-mar"
+    ],
+    "confidence": "primary",
+    "note": "2026 thresholds; 2027 figures were not on the page. A partner living in Ireland can work. Immigration registration fees are not included."
+   },
+   {
+    "id": "general-employment",
+    "name": "General Employment Permit",
+    "summary": "For jobs outside the critical skills list, with pay of at least €36,605 in most cases.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": {
+     "amount": "36605",
+     "currency": "EUR"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "ie-dete-mar"
+    ],
+    "confidence": "unverified",
+    "note": "Only the 2026 pay threshold was read on an official page. Fee, labour market test, family rules and the route to long-term residence were not confirmed."
+   },
+   {
+    "id": "stamp-0-independent-means",
+    "name": "Stamp 0 (independent means)",
+    "summary": "For financially independent people with income of €50,000 a year each, plus a lump sum comparable to the price of a home. Private medical insurance is required.",
+    "localWork": "no",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": {
+     "amount": "50000",
+     "currency": "EUR"
+    },
+    "basis": "income",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "ie-isd-retire"
+    ],
+    "confidence": "primary",
+    "note": "The income figure is per person. The page does not state the work or permanent residence position; both entries are the cautious reading and are unconfirmed."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 5,
+   "yearsToCitizenshipMin": 5,
+   "yearsToCitizenshipMax": 5,
+   "dualCitizenship": "allowed",
+   "languageOrCivicsTest": null,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Permit holders can apply for long-term residence after 60 months. Citizenship needs five years of qualifying residence in the past nine, including the last year without long absences.",
+   "sourceIds": [
+    "ie-dete-csep",
+    "ie-ci-naturalisation",
+    "ie-isd-dual"
+   ],
+   "confidence": "primary",
+   "note": "Up to 70 days away is allowed in the final year. The citizenship page mentions no language or civics test, but does not say outright that there is none. Spouses of Irish citizens need three years. Military service was not checked."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "There is no general exit tax for individuals. Selling a holding of 5% or over €500,000 in a company while away can be taxed if the person returns within six tax years.",
+   "sourceIds": [
+    "ie-kpmg-ties"
+   ],
+   "confidence": "secondary"
+  },
+  "estateTax": {
+   "applies": true,
+   "summary": "Gifts and inheritances are taxed in the recipient's hands at 33% above a lifetime threshold of €420,000 from a parent, €44,000 from close relatives and €22,000 from others.",
+   "sourceIds": [
+    "ie-dof-book",
+    "ie-kpmg-rates"
+   ],
+   "confidence": "primary",
+   "note": "Thresholds apply from 7 October 2026. When a new resident domiciled elsewhere comes into scope for foreign assets, and the spouse exemption, were not confirmed."
+  },
+  "propertyForForeigners": {
+   "summary": "Stamp duty on homes is 1% up to €1 million, 2% up to €1.5 million and 6% above that.",
+   "sourceIds": [
+    "ie-rev-stamp"
+   ],
+   "confidence": "primary",
+   "note": "No official page stating whether non-residents face limits on buying homes was found, so that point is unconfirmed."
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "Trinity College Dublin",
+     "rank": 75,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "University College Dublin",
+     "rank": 100,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "Nord Anglia International School Dublin",
+    "low": "23131",
+    "high": "25296",
+    "currency": "EUR",
+    "schoolYear": "2026-2027"
+   },
+   "sourceIds": [
+    "ie-qs-2027",
+    "ie-nais-fees"
+   ],
+   "confidence": "secondary",
+   "note": "Grades 6 to 12, before a €1,600 enrolment fee. UCD shares 100th place. State schools were not costed."
+  },
+  "watchOuts": [
+   "Bringing foreign income or gains into Ireland makes them taxable for non-domiciled residents. Keeping savings from before arrival in a separate account affects what counts as income.",
+   "Australian dividends left outside Ireland may lose the 15% treaty cap, because the treaty limits relief to income remitted to Ireland.",
+   "Domicile can change to Ireland with an intention to stay permanently, which ends the remittance basis.",
+   "The top combined rate on salary is about 52% above €70,044: 40% income tax, 8% USC and over 4% PRSI.",
+   "Inheritance tax applies in Ireland at 33%, while Australia has none."
+  ],
+  "pendingChanges": [
+   {
+    "change": "Employee PRSI rises from 4.35% to 4.5%.",
+    "effective": "1 October 2027",
+    "status": "enacted",
+    "sourceIds": [
+     "ie-dsp-prsi",
+     "ie-kpmg-rates"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Two-earner joint band (use separate results)",
+   "Home carer, rent and other tax credits",
+   "SARP relief",
+   "PRSI on dividends, interest and rent",
+   "Special taxation of offshore funds and ETFs",
+   "PRSI weekly exemption and credit",
+   "Pension contributions",
+   "Local property tax"
+  ],
+  "coupleFiling": "elective"
+ }
+}

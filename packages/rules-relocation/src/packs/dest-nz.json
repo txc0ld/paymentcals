@@ -1,0 +1,527 @@
+{
+ "rulePackId": "dest-nz-2026",
+ "jurisdiction": "NZ",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "nz-ird-rates",
+   "authority": "Inland Revenue New Zealand",
+   "title": "Tax rates for individuals",
+   "url": "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/tax-rates-for-individuals",
+   "jurisdiction": "NZ",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "notes": "Page last updated 3 June 2025"
+  },
+  {
+   "sourceId": "nz-ird-acc",
+   "authority": "Inland Revenue New Zealand",
+   "title": "ACC earners' levy rates",
+   "url": "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/acc-clients-and-carers/acc-earners-levy-rates",
+   "jurisdiction": "NZ",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nz-ird-ir461",
+   "authority": "Inland Revenue New Zealand",
+   "title": "Guide to foreign investment funds (IR461)",
+   "url": "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir400---ir499/ir461/ir461.pdf",
+   "jurisdiction": "NZ",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nz-ird-ir292",
+   "authority": "Inland Revenue New Zealand",
+   "title": "New Zealand tax residence (IR292), April 2026",
+   "url": "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir292/ir292-2026-april.pdf?modified=20260409012958",
+   "jurisdiction": "NZ",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nz-kpmg-ties",
+   "authority": "KPMG",
+   "title": "Taxation of international executives: New Zealand",
+   "url": "https://assets.kpmg.com/content/dam/kpmg/xx/pdf/2023/01/TIES-NewZealand.pdf",
+   "jurisdiction": "NZ",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "notes": "Dated February 2024; used only for capital gains, foreign tax credit and departure rules"
+  },
+  {
+   "sourceId": "nz-ey-act-2026",
+   "authority": "EY",
+   "title": "New Zealand enacts changes to ease tax obligations for new migrants and remote workers",
+   "url": "https://taxnews.ey.com/news/2026-0779-new-zealand-enacts-changes-to-support-foreign-investment-in-infrastructure-and-ease-tax-obligations-for-new-migrants-and-remote-workers",
+   "jurisdiction": "NZ",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "publicationDate": "2026-04-01"
+  },
+  {
+   "sourceId": "nz-ey-bill-2026",
+   "authority": "EY",
+   "title": "New Zealand tax bill proposes reforms to reduce tax barriers",
+   "url": "https://taxnews.ey.com/news/2026-2078-new-zealand-tax-bill-proposes-reforms-to-reduce-tax-barriers-for-investment-talent-and-cross-border-business",
+   "jurisdiction": "NZ",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "publicationDate": "2026-09-30"
+  },
+  {
+   "sourceId": "nz-treasury-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nz-ato-dta",
+   "authority": "Australian Taxation Office",
+   "title": "Synthesised text of the MLI and the Australia-New Zealand Convention",
+   "url": "https://www.ato.gov.au/law/view/pdf/mli/newzealand.pdf",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nz-inz-arv",
+   "authority": "Immigration New Zealand",
+   "title": "Australian Resident Visa",
+   "url": "https://www.immigration.govt.nz/visas/australian-resident-visa/",
+   "jurisdiction": "NZ",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nz-inz-prv",
+   "authority": "Immigration New Zealand",
+   "title": "Permanent Resident Visa",
+   "url": "https://www.immigration.govt.nz/visas/permanent-resident-visa/",
+   "jurisdiction": "NZ",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nz-govt-presence",
+   "authority": "New Zealand Government",
+   "title": "Presence in NZ requirements",
+   "url": "https://www.govt.nz/browse/passports-citizenship-and-identity/nz-citizenship/requirements-for-nz-citizenship/presence-requirements/",
+   "jurisdiction": "NZ",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nz-dia-test",
+   "authority": "Department of Internal Affairs",
+   "title": "Citizenship test announcement",
+   "url": "https://www.dia.govt.nz/press.nsf/0/79b76cebec6bf9b3cc258dee007ca685",
+   "jurisdiction": "NZ",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nz-safetravel-dual",
+   "authority": "New Zealand Ministry of Foreign Affairs and Trade",
+   "title": "Dual citizens and permanent residents",
+   "url": "https://www.safetravel.govt.nz/before-you-go/who-is-travelling/dual-citizens-and-permanent-residents",
+   "jurisdiction": "NZ",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nz-linz-home",
+   "authority": "Land Information New Zealand",
+   "title": "Buying residential property to live in",
+   "url": "https://www.linz.govt.nz/guidance/overseas-investment/buying-residential-property-live",
+   "jurisdiction": "NZ",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nz-pwc-iht",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Inheritance and gift tax rates",
+   "url": "https://taxsummaries.pwc.com/quick-charts/inheritance-and-gift-tax-rates",
+   "jurisdiction": "NZ",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nz-pwc-wealth",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Net wealth/worth tax rates",
+   "url": "https://taxsummaries.pwc.com/quick-charts/net-wealth-worth-tax-rates",
+   "jurisdiction": "NZ",
+   "domain": "wealth",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nz-qs-2027",
+   "authority": "QS Quacquarelli Symonds",
+   "title": "QS World University Rankings 2027",
+   "url": "https://www.topuniversities.com/qs-top-uni-wur?year=2025",
+   "jurisdiction": "NZ",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nz-acg-fees",
+   "authority": "ACG Parnell College",
+   "title": "School fees 2027",
+   "url": "https://www.parnellcollege.acgedu.com/admissions/fees",
+   "jurisdiction": "NZ",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "nz",
+  "name": "New Zealand",
+  "region": "asia-pacific",
+  "referencePlace": "Auckland",
+  "currency": "NZD",
+  "taxYear": {
+   "label": "1 April 2026 to 31 March 2027",
+   "startMonth": 4
+  },
+  "taxSystem": {
+   "kind": "worldwide",
+   "summary": "Residents are taxed on worldwide income. New arrivals who have not been New Zealand tax residents in the past 10 years are exempt on most foreign investment income for about four years.",
+   "sourceIds": [
+    "nz-ird-ir292"
+   ],
+   "confidence": "primary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Income tax",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "15600",
+       "rate": "0.105"
+      },
+      {
+       "over": "15600",
+       "upTo": "53500",
+       "rate": "0.175"
+      },
+      {
+       "over": "53500",
+       "upTo": "78100",
+       "rate": "0.3"
+      },
+      {
+       "over": "78100",
+       "upTo": "180000",
+       "rate": "0.33"
+      },
+      {
+       "over": "180000",
+       "upTo": null,
+       "rate": "0.39"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "nz-ird-rates"
+   ],
+   "confidence": "primary",
+   "note": "Rates in force since 1 April 2025. There is no tax-free threshold and no joint filing."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "ACC earners' levy",
+     "rate": "0.0175",
+     "floor": "0",
+     "ceiling": "156641"
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "nz-ird-acc"
+   ],
+   "confidence": "primary",
+   "note": "Levy rate and earnings cap for the year to 31 March 2027. KiwiSaver contributions are savings and are left out. That the levy is not deductible is inferred from the KPMG summary, which lists no deduction for it."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignInterest": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignRent": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "nz-ird-ir461",
+    "nz-ird-ir292",
+    "nz-kpmg-ties"
+   ],
+   "confidence": "primary",
+   "note": "Figures here fit ASX-listed shares of Australian resident companies with a franking account (not stapled): these are outside the FIF rules, so dividends are taxed at ordinary rates and gains held on capital account are not taxed. Other foreign shares costing more than NZ$50,000 in total are taxed on deemed income of 5% of market value at 1 April (fair dividend rate) in place of actual dividends and gains. The schema cannot hold that deemed return, so for a portfolio yielding under 5% this file understates tax on international shares; ordinary rate x 5% x opening value gives the FDR figure. An individual can use the comparative value method in a year when the actual return is lower, with a floor of zero. The treatment of Australian rent as ordinary income rests on the worldwide basis in IR292."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "New Zealand has no annual net wealth tax.",
+   "sourceIds": [
+    "nz-pwc-wealth"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [
+   {
+    "id": "transitional-resident",
+    "name": "Transitional resident exemption",
+    "years": 4,
+    "eligibility": "Not a New Zealand tax resident at any time in the 10 years before arrival, and the exemption not used before. It applies automatically and ends 48 months after the month in which residence is met.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": {
+      "kind": "exempt"
+     },
+     "foreignInterest": {
+      "kind": "exempt"
+     },
+     "foreignRent": {
+      "kind": "exempt"
+     },
+     "foreignShareGains": {
+      "kind": "exempt"
+     }
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "nz-ird-ir292"
+    ],
+    "confidence": "primary",
+    "note": "Covers foreign dividends, interest, rent and FIF income. Pay for work done while living in New Zealand and foreign services income stay taxable. Claiming Working for Families tax credits gives up the exemption."
+   }
+  ],
+  "taxResidence": {
+   "summary": "Residence starts with more than 183 days in New Zealand in any 12-month period, backdated to the first of those days, or with a permanent place of abode there.",
+   "dayCount": 183,
+   "sourceIds": [
+    "nz-ird-ir292"
+   ],
+   "confidence": "primary"
+  },
+  "treatyWithAustralia": {
+   "status": "in_force",
+   "dividendRate": "0.15",
+   "interestRate": "0.1",
+   "summary": "Australia keeps the right to tax gains of anyone who was an Australian resident in the sale year or the six years before it. A person taxed on departure as if assets were sold can elect to have the other country treat them as sold and rebought at market value on that date.",
+   "sourceIds": [
+    "nz-treasury-treaties",
+    "nz-ato-dta"
+   ],
+   "confidence": "primary",
+   "note": "Article 13, paragraphs 6 and 7. The 2009 convention has been in force since 19 March 2010."
+  },
+  "routes": [
+   {
+    "id": "australian-resident-visa",
+    "name": "Australian Resident Visa",
+    "summary": "Granted to Australian citizens on arrival at no cost, with the right to live and work in any job indefinitely. It lapses on departure and is granted afresh on return, unless travel conditions are varied.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "free_movement",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "nz-inz-arv"
+    ],
+    "confidence": "primary",
+    "note": "Good character is required. Australian permanent residents also qualify and need an NZeTA."
+   },
+   {
+    "id": "permanent-resident-visa",
+    "name": "Permanent Resident Visa",
+    "summary": "Open after two years in a row on a resident visa with a shown commitment to New Zealand, for example 184 days there in each of the two years.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "630",
+     "currency": "NZD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "discretion",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "nz-inz-prv"
+    ],
+    "confidence": "primary",
+    "note": "Fee is the published starting fee of NZ$315, counted twice for a couple; whether one application can cover both was not confirmed."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 2,
+   "yearsToCitizenshipMin": 5,
+   "yearsToCitizenshipMax": 5,
+   "dualCitizenship": "allowed",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Australian citizens can stay indefinitely from arrival and can apply for citizenship after living there for at least the last five years. A citizenship test for most adults starts in late 2027.",
+   "sourceIds": [
+    "nz-inz-arv",
+    "nz-inz-prv",
+    "nz-govt-presence",
+    "nz-dia-test",
+    "nz-safetravel-dual"
+   ],
+   "confidence": "primary",
+   "note": "General applicants need 240 days in each year and 1,350 days over five years; the page did not make clear whether those day counts bind Australians. languageOrCivicsTest reflects the test announced for late 2027. Military service was not checked."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "KPMG's guide describes no departure tax for individuals. The newer revenue account method can treat shares as sold in some departures.",
+   "sourceIds": [
+    "nz-kpmg-ties",
+    "nz-ey-act-2026"
+   ],
+   "confidence": "secondary",
+   "note": "The KPMG guide dates from February 2024. The detail of the deemed disposal under the revenue account method was not read."
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "New Zealand has no inheritance, estate or gift tax.",
+   "sourceIds": [
+    "nz-pwc-iht",
+    "nz-kpmg-ties"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "Australian citizens and permanent residents who are ordinarily resident can buy homes without consent. Before that, consent to buy one home to live in may be needed.",
+   "sourceIds": [
+    "nz-linz-home"
+   ],
+   "confidence": "primary",
+   "note": "Ordinarily resident means a residence class visa, 12 months living there, 183 days present in the last 12 months and New Zealand tax residence. The page suggests that citizens need consent only for land that is residential and otherwise sensitive, but does not state the position on ordinary residential land outright."
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "University of Auckland",
+     "rank": 67,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "University of Otago",
+     "rank": 198,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "ACG Parnell College",
+    "low": "31320",
+    "high": "32730",
+    "currency": "NZD",
+    "schoolYear": "2027"
+   },
+   "sourceIds": [
+    "nz-qs-2027",
+    "nz-acg-fees"
+   ],
+   "confidence": "secondary",
+   "note": "Domestic fees for Years 7 to 13; international students pay different fees. The page defines domestic students as New Zealand citizens and permanent residents, so the rate for Australians on a resident visa needs confirming with the school. State schools were not costed."
+  },
+  "watchOuts": [
+   "Shares in non-Australian companies costing over NZ$50,000 in total are taxed on 5% of their opening value each year once the transitional exemption ends, even when nothing is sold.",
+   "Australian ETFs, trusts and stapled securities may fall outside the ASX share exemption. Inland Revenue publishes a checking tool.",
+   "Under the tax treaty, Australia can tax share gains for up to six years after an Australian resident leaves.",
+   "The transitional exemption can be used once only and ends if Working for Families tax credits are claimed.",
+   "The estimate gives no value to Australian franking credits against New Zealand tax."
+  ],
+  "pendingChanges": [
+   {
+    "change": "The FIF cost threshold would rise from NZ$50,000 to NZ$100,000 and the revenue account method would open to all eligible resident individuals.",
+    "effective": "2026-27 income year, backdated to 1 April 2026",
+    "status": "proposed",
+    "sourceIds": [
+     "nz-ey-bill-2026"
+    ]
+   },
+   {
+    "change": "The ACC earners' levy rises to 1.83% on earnings up to NZ$160,244.",
+    "effective": "1 April 2027",
+    "status": "enacted",
+    "sourceIds": [
+     "nz-ird-acc"
+    ]
+   },
+   {
+    "change": "Most adults applying for citizenship by grant will sit a 20-question test.",
+    "effective": "Late 2027, date to be confirmed",
+    "status": "announced",
+    "sourceIds": [
+     "nz-dia-test"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Fair dividend rate income on non-ASX foreign shares",
+   "Revenue account method for unlisted shares held before arrival (70% of gains taxed)",
+   "Working for Families and other tax credits",
+   "KiwiSaver contributions",
+   "Tax on foreign currency gains on deposits and loans",
+   "Council rates"
+  ],
+  "deemedReturn": {
+   "rate": "0.05",
+   "costThreshold": "50000",
+   "appliesTo": "non-australian-shares",
+   "sourceIds": [
+    "nz-ird-ir461"
+   ],
+   "confidence": "primary",
+   "note": "Fair dividend rate method for foreign shares outside the ASX exemption. Applied to the opening value when the holding cost more than NZ$50,000 per person."
+  },
+  "coupleFiling": "elective"
+ }
+}

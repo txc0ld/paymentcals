@@ -1,0 +1,658 @@
+{
+ "rulePackId": "dest-it-2026",
+ "jurisdiction": "IT",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "tsy-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:25:00+08:00",
+   "notes": "The copy read shows no last-updated date."
+  },
+  {
+   "sourceId": "pwc-it-income",
+   "authority": "PwC",
+   "title": "Italy: taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/italy/individual/taxes-on-personal-income",
+   "jurisdiction": "IT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:25:00+08:00",
+   "publicationDate": "2026-07-23"
+  },
+  {
+   "sourceId": "pwc-it-other",
+   "authority": "PwC",
+   "title": "Italy: other taxes",
+   "url": "https://taxsummaries.pwc.com/italy/individual/other-taxes",
+   "jurisdiction": "IT",
+   "domain": "wealth",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "pwc-it-detn",
+   "authority": "PwC",
+   "title": "Italy: income determination",
+   "url": "https://taxsummaries.pwc.com/italy/individual/income-determination",
+   "jurisdiction": "IT",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "pwc-it-ded",
+   "authority": "PwC",
+   "title": "Italy: deductions",
+   "url": "https://taxsummaries.pwc.com/italy/individual/deductions",
+   "jurisdiction": "IT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "pwc-it-res",
+   "authority": "PwC",
+   "title": "Italy: residence",
+   "url": "https://taxsummaries.pwc.com/italy/individual/residence",
+   "jurisdiction": "IT",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "pwc-it-ftc",
+   "authority": "PwC",
+   "title": "Italy: foreign tax relief and tax treaties",
+   "url": "https://taxsummaries.pwc.com/italy/individual/foreign-tax-relief-and-tax-treaties",
+   "jurisdiction": "IT",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "dtt-it",
+   "authority": "Deloitte",
+   "title": "Italy highlights 2026",
+   "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-italyhighlights-2026.pdf",
+   "jurisdiction": "IT",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "lombardia",
+   "authority": "Regione Lombardia",
+   "title": "Addizionale regionale IRPEF",
+   "url": "https://www.regione.lombardia.it/bollo-auto-e-tributi-regionali/red-addizionale-regionale-irpef",
+   "jurisdiction": "IT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:55:00+08:00",
+   "publicationDate": "2026-05-05"
+  },
+  {
+   "sourceId": "milano",
+   "authority": "Comune di Milano",
+   "title": "Municipal additional income tax",
+   "url": "https://www.comune.milano.it/en/aree-tematiche/tributi/addizionale-comunale-irpef",
+   "jurisdiction": "IT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:55:00+08:00",
+   "notes": "The copy read is undated and cites council resolutions of 2013 and 2020."
+  },
+  {
+   "sourceId": "inps-6-2026",
+   "authority": "INPS",
+   "title": "Circolare n. 6 of 30 January 2026 (copy hosted by Ascom Bologna)",
+   "url": "https://ascom.bo.it/wp-content/uploads/2026/02/Allegato-1-CIRCO-23-26_Circolare-INPS-n.-6-del-30-01-2026.pdf",
+   "jurisdiction": "IT",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T05:55:00+08:00",
+   "publicationDate": "2026-01-30"
+  },
+  {
+   "sourceId": "ade-66-2025",
+   "authority": "Agenzia delle Entrate",
+   "title": "Risposta n. 66/2025 (copy hosted by Fisco e Tasse)",
+   "url": "https://www.fiscoetasse.com/files/19757/risposta-66-2025.pdf",
+   "jurisdiction": "IT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "assolombarda",
+   "authority": "Assolombarda",
+   "title": "Regime impatriati",
+   "url": "https://www.assolombarda.it/servizi/fisco/riforma-fiscale/i-redditi-delle-persone-fisiche/regime-impatriati",
+   "jurisdiction": "IT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "ecnews-ftc",
+   "authority": "Euroconference News",
+   "title": "Tax credit on foreign dividends taxed at 26%",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/fisco-internazionale/le-istruzioni-infrangono-il-sogno-del-credito-di-imposta-sui-dividendi-soggetti-al-26/",
+   "jurisdiction": "IT",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T05:55:00+08:00",
+   "notes": "Commentary on the 2020 tax return instructions."
+  },
+  {
+   "sourceId": "it-au-treaty",
+   "authority": "Edizioni Europee",
+   "title": "Law 292/1985, text of the Italy and Australia convention signed 14 December 1982",
+   "url": "https://www.edizionieuropee.it/LAW/HTML/87/zn95_06_076.html",
+   "jurisdiction": "IT",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T05:55:00+08:00",
+   "notes": "Publisher's copy of the ratified Italian text."
+  },
+  {
+   "sourceId": "l500-it",
+   "authority": "The Legal 500",
+   "title": "Italy: private client guide",
+   "url": "https://www.legal500.com/guides/chapter/italy-private-client/?export-pdf",
+   "jurisdiction": "IT",
+   "domain": "exit",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "iba-exit",
+   "authority": "International Bar Association",
+   "title": "Italy's proposed exit tax on individuals",
+   "url": "https://www.ibanet.org/Italy-proposed-exit-tax-on-individuals-capital-gains-from-financial-assets-issues-under-domestic-and-EU-law",
+   "jurisdiction": "IT",
+   "domain": "exit",
+   "retrievedAt": "2026-12-25T05:55:00+08:00",
+   "publicationDate": "2026-12-15"
+  },
+  {
+   "sourceId": "pmi-2027",
+   "authority": "PMI.it",
+   "title": "Manovra 2027",
+   "url": "https://www.pmi.it/economia/mercati/498637/manovra-2027.html",
+   "jurisdiction": "IT",
+   "domain": "exit",
+   "retrievedAt": "2026-12-25T05:55:00+08:00",
+   "publicationDate": "2026-12-23",
+   "notes": "News page, used only for the state of the 2027 budget bill."
+  },
+  {
+   "sourceId": "eu-it-blue",
+   "authority": "European Commission",
+   "title": "Highly qualified worker in Italy",
+   "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/highly-qualified-worker-italy_en",
+   "jurisdiction": "IT",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "arletti",
+   "authority": "Arletti & Partners",
+   "title": "EU Blue Card minimum salary threshold updated",
+   "url": "https://arlettipartners.com/eu-blue-card-minimum-salary-threshold-updated/",
+   "jurisdiction": "IT",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:55:00+08:00",
+   "publicationDate": "2026-06-10"
+  },
+  {
+   "sourceId": "esteri-investor",
+   "authority": "Embassy of Italy in Harare",
+   "title": "Investors visa for Italy",
+   "url": "https://ambharare.esteri.it/it/news/dall_ambasciata/2024/05/investors-visa-for-italy/",
+   "jurisdiction": "IT",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "interno-cit",
+   "authority": "Ministry of the Interior (Prefettura)",
+   "title": "Citizenship by residence",
+   "url": "https://prefettura.interno.gov.it/sites/default/files/98/2023-12/in-_section_2_citizenship_by_residence.pdf",
+   "jurisdiction": "IT",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "esteri-cit",
+   "authority": "Ministry of Foreign Affairs",
+   "title": "Cittadinanza",
+   "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/cittadinanza/",
+   "jurisdiction": "IT",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "polimi-qs",
+   "authority": "Politecnico di Milano",
+   "title": "QS World University Rankings 2027",
+   "url": "https://www.polimi.it/en/the-politecnico/news/news-detail/qs-world-university-rankings-2027-polimi-ranked-87th-in-the-world-and-first-in-italy",
+   "jurisdiction": "IT",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "sole-qs",
+   "authority": "Il Sole 24 Ore",
+   "title": "QS University Rankings, Italia moves up",
+   "url": "https://en.ilsole24ore.com/art/qs-university-rankings-italia-moves-up-polimi-ranks-87th-in-the-world-AILiqAjD",
+   "jurisdiction": "IT",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "it",
+  "name": "Italy",
+  "region": "europe",
+  "referencePlace": "Milan",
+  "currency": "EUR",
+  "taxYear": {
+   "label": "2026",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "worldwide",
+   "summary": "Residents are taxed on worldwide income. National tax applies with regional and municipal surcharges on top.",
+   "sourceIds": [
+    "pwc-it-income",
+    "dtt-it"
+   ],
+   "confidence": "secondary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "National income tax (IRPEF)",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "28000",
+       "rate": "0.23"
+      },
+      {
+       "over": "28000",
+       "upTo": "50000",
+       "rate": "0.33"
+      },
+      {
+       "over": "50000",
+       "upTo": null,
+       "rate": "0.43"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    },
+    {
+     "name": "Lombardy regional surcharge",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "15000",
+       "rate": "0.0123"
+      },
+      {
+       "over": "15000",
+       "upTo": "28000",
+       "rate": "0.0158"
+      },
+      {
+       "over": "28000",
+       "upTo": "50000",
+       "rate": "0.0172"
+      },
+      {
+       "over": "50000",
+       "upTo": null,
+       "rate": "0.0173"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    },
+    {
+     "name": "Milan municipal surcharge",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": null,
+       "rate": "0.008"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "pwc-it-income",
+    "lombardia",
+    "milano"
+   ],
+   "confidence": "secondary",
+   "note": "National brackets are the 2026 rates at PwC. The Lombardy scale and Milan's flat 0.8% were read on the region's and city's own pages. Milan exempts people with taxable income up to EUR 23,000, which is not modelled. The employee tax credit is left out."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "INPS employee contribution",
+     "rate": "0.0919",
+     "floor": "0",
+     "ceiling": "122295"
+    },
+    {
+     "name": "INPS additional contribution",
+     "rate": "0.01",
+     "floor": "56224",
+     "ceiling": "122295"
+    }
+   ],
+   "deductibleFromIncomeTax": true,
+   "sourceIds": [
+    "dtt-it",
+    "inps-6-2026",
+    "pwc-it-ded"
+   ],
+   "confidence": "secondary",
+   "note": "The 9.19% rate is from Deloitte. The EUR 56,224 threshold and EUR 122,295 ceiling are in the INPS circular for 2026, read in a copy hosted elsewhere. The ceiling covers people first insured from 1996. PwC confirms the contributions are fully deductible."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "flat",
+    "rate": "0.26",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignInterest": {
+    "kind": "flat",
+    "rate": "0.26",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignRent": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignShareGains": {
+    "kind": "flat",
+    "rate": "0.26",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "sourceIds": [
+    "dtt-it",
+    "pwc-it-detn",
+    "pwc-it-income",
+    "pwc-it-ftc",
+    "ecnews-ftc"
+   ],
+   "confidence": "secondary",
+   "note": "Deloitte gives 26% for a resident's dividends, interest and financial gains. PwC says rent from property abroad is taxable in Italy with a possible foreign tax credit, and it is entered here at ordinary rates. Government bond interest is taxed at 12.5%. The credit for foreign tax applies to rent, but commentary on the return instructions says it is not given on dividends taxed at 26%."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [
+    {
+     "over": "0",
+     "upTo": null,
+     "rate": "0.002"
+    }
+   ],
+   "allowancePerPerson": "0",
+   "summary": "Residents pay 0.2% a year on financial assets held abroad. Property abroad carries a separate 1.06% annual levy that is not in the estimate.",
+   "sourceIds": [
+    "pwc-it-other",
+    "dtt-it"
+   ],
+   "confidence": "secondary",
+   "note": "These are levies on foreign assets, not a general net wealth tax. The rate is 0.4% in low-tax countries. Foreign bank accounts are generally charged a fixed EUR 34.20 instead of 0.2%. The 1.06% property levy is not due if it comes to under EUR 200."
+  },
+  "regimes": [
+   {
+    "id": "new-resident-flat-tax",
+    "name": "New-resident flat tax on foreign income",
+    "years": 15,
+    "eligibility": "People moving their tax residence to Italy who were not Italian tax residents in at least nine of the previous ten tax years.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": {
+      "kind": "exempt"
+     },
+     "foreignInterest": {
+      "kind": "exempt"
+     },
+     "foreignRent": {
+      "kind": "exempt"
+     },
+     "foreignShareGains": {
+      "kind": "exempt"
+     }
+    },
+    "annualCharge": "300000",
+    "annualChargePerExtraFamilyMember": "50000",
+    "sourceIds": [
+     "pwc-it-income",
+     "l500-it"
+    ],
+    "confidence": "secondary",
+    "note": "PwC gives EUR 300,000 a year, plus EUR 50,000 for each family member, for transfers from 1 January 2026. The 15-year term is from the Legal 500 guide. Gains on qualified (large) shareholdings sold in the first five years stay under ordinary tax."
+   },
+   {
+    "id": "impatriati",
+    "name": "Inbound workers regime (impatriati)",
+    "years": 5,
+    "eligibility": "Highly qualified or specialised workers who were not Italian tax residents in the previous three tax years, work mainly in Italy and commit to staying at least four years.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "0.6",
+    "investment": {
+     "foreignDividends": null,
+     "foreignInterest": null,
+     "foreignRent": null,
+     "foreignShareGains": null
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "pwc-it-detn",
+     "assolombarda",
+     "ade-66-2025"
+    ],
+    "confidence": "secondary",
+    "note": "The 60% exempt share is for a worker who moves with a minor child, as in this family. Without one it is 50%. The benefit applies to up to EUR 600,000 of Italian work income a year. The prior absence rises to six or seven years when working for the same employer or group. Leaving early means repaying the benefit with interest."
+   }
+  ],
+  "taxResidence": {
+   "summary": "A person is resident if present, habitually living, or having their main personal and family ties in Italy for more than 183 days of the year. Part days count.",
+   "dayCount": 183,
+   "sourceIds": [
+    "pwc-it-res",
+    "dtt-it"
+   ],
+   "confidence": "secondary"
+  },
+  "treatyWithAustralia": {
+   "status": "in_force",
+   "dividendRate": "0.15",
+   "interestRate": "0.1",
+   "summary": "The 1982 treaty is in force. It caps Australian tax at 15% on dividends and 10% on interest. It has no clause for share gains of former Australian residents, and no article for income not covered elsewhere.",
+   "sourceIds": [
+    "tsy-treaties",
+    "it-au-treaty"
+   ],
+   "confidence": "secondary",
+   "note": "In-force status (since 5 November 1985) was read on the Treasury list. The caps and Article 13 were read in a publisher's copy of the ratified Italian text, not on a government page. How Australia's deferred share gains are treated is not settled by the text read."
+  },
+  "routes": [
+   {
+    "id": "eu-blue-card",
+    "name": "EU Blue Card",
+    "summary": "A permit for highly qualified workers with an Italian job offer. It sits outside the annual quotas, and family members can join.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "292.46",
+     "currency": "EUR"
+    },
+    "minimumAnnualIncome": {
+     "amount": "36300",
+     "currency": "EUR"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "eu-it-blue",
+     "arletti"
+    ],
+    "confidence": "secondary",
+    "note": "The salary minimum of about EUR 36,300 is from an immigration firm's page of June 2026. Fees are for one applicant: EUR 116 visa, EUR 100 permit and EUR 76.46 in administration costs. The quota-based ordinary work permit was not researched."
+   },
+   {
+    "id": "investor-visa",
+    "name": "Investor visa",
+    "summary": "A visa for people who invest in an innovative start-up, an Italian company, government bonds or a public-interest project.",
+    "localWork": "conditional",
+    "minimumCapital": {
+     "amount": "250000",
+     "currency": "EUR"
+    },
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "esteri-investor"
+    ],
+    "confidence": "primary",
+    "note": "The minimum is EUR 250,000 for innovative start-ups, EUR 500,000 for companies, EUR 1 million for public-interest projects and EUR 2 million for government bonds. Work rights, permit length, fees and the path to permanent residence are not on the page read."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 5,
+   "yearsToCitizenshipMin": 10,
+   "yearsToCitizenshipMax": 10,
+   "dualCitizenship": "allowed",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Long-term residence is available after five years of continuous legal residence. Citizenship takes ten years for non-EU nationals and needs Italian at B1 level.",
+   "sourceIds": [
+    "eu-it-blue",
+    "interno-cit",
+    "esteri-cit"
+   ],
+   "confidence": "primary",
+   "note": "The Foreign Ministry says Italian law recognises holding several citizenships at once, but the page does not address people naturalising in Italy specifically. Military service and the days needed to keep status are not confirmed. The citizenship application costs EUR 250."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "There is no exit tax on individuals in 2026. The 2027 budget bill would add one for some moves to blacklisted countries outside the EEA.",
+   "sourceIds": [
+    "l500-it",
+    "iba-exit",
+    "pmi-2027"
+   ],
+   "confidence": "secondary",
+   "note": "The bill passed the Chamber on 22 December 2026 and was due in the Senate from 28 December. It was not law when checked."
+  },
+  "estateTax": {
+   "applies": true,
+   "summary": "Inheritance and gift tax is 4% for a spouse or children above EUR 1 million each. It is 6% or 8% for other people.",
+   "sourceIds": [
+    "pwc-it-other",
+    "dtt-it"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "Rules on property purchases by Australians have not been confirmed.",
+   "sourceIds": [],
+   "confidence": "unverified",
+   "note": "Italy applies a reciprocity test to non-EU buyers. The Foreign Ministry's note on Australia was found but could not be read, and purchase taxes are not confirmed."
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "Politecnico di Milano",
+     "rank": 87,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "Sapienza University of Rome",
+     "rank": 111,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "University of Bologna",
+     "rank": 123,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": null,
+   "sourceIds": [
+    "polimi-qs",
+    "sole-qs"
+   ],
+   "confidence": "secondary",
+   "note": "School fees are left out. Two Milan international schools were checked and their pages link to fee schedules without showing the figures."
+  },
+  "watchOuts": [
+   "The flat tax for new residents is EUR 300,000 a year for moves from 1 January 2026.",
+   "A home kept in Australia can attract Italy's 1.06% annual levy on foreign property, which is not in the estimate.",
+   "Commentary on the tax return instructions says foreign tax withheld on dividends taxed at 26% is not credited in practice, so tax on those dividends may be understated."
+  ],
+  "pendingChanges": [
+   {
+    "change": "The 33% national bracket would run to EUR 55,000 instead of EUR 50,000, for 2027 only.",
+    "effective": "2027-01-01",
+    "status": "proposed",
+    "sourceIds": [
+     "pmi-2027"
+    ]
+   },
+   {
+    "change": "A 26% exit tax would apply to unrealised financial gains of at least EUR 2 million when a person resident for eight of the last ten years moves to a blacklisted country outside the EEA.",
+    "effective": "2027-01-01",
+    "status": "proposed",
+    "sourceIds": [
+     "pmi-2027",
+     "iba-exit"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Employee tax credit and other credits",
+   "1.06% annual levy on foreign property",
+   "Fixed charge on foreign bank accounts",
+   "Limits on crediting foreign tax against the 26% flat rate",
+   "Milan exemption for taxable income up to EUR 23,000",
+   "EUR 600,000 income limit in the inbound workers regime",
+   "Child benefits"
+  ],
+  "coupleFiling": "elective"
+ }
+}

@@ -1,0 +1,773 @@
+{
+ "rulePackId": "dest-us-fl-2026",
+ "jurisdiction": "US",
+ "subdivision": "FL",
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "irs-2027",
+   "authority": "Internal Revenue Service",
+   "title": "IRS releases tax inflation adjustments for tax year 2027",
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+   "jurisdiction": "US",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "publicationDate": "2026-11-05"
+  },
+  {
+   "sourceId": "irs-rp-26-35",
+   "authority": "Internal Revenue Service",
+   "title": "Revenue Procedure 2026-35 (2027 inflation-adjusted amounts)",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+   "jurisdiction": "US",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-tc751",
+   "authority": "Internal Revenue Service",
+   "title": "Topic no. 751, Social Security and Medicare withholding rates",
+   "url": "https://www.irs.gov/taxtopics/tc751",
+   "jurisdiction": "US",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ssa-cbb",
+   "authority": "Social Security Administration",
+   "title": "Contribution and benefit base",
+   "url": "https://www.ssa.gov/oact/cola/cbb.html",
+   "jurisdiction": "US",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-tc409",
+   "authority": "Internal Revenue Service",
+   "title": "Topic no. 409, Capital gains and losses",
+   "url": "https://www.irs.gov/taxtopics/tc409",
+   "jurisdiction": "US",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-niit",
+   "authority": "Internal Revenue Service",
+   "title": "Questions and answers on the net investment income tax",
+   "url": "https://www.irs.gov/newsroom/questions-and-answers-on-the-net-investment-income-tax",
+   "jurisdiction": "US",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-i8621",
+   "authority": "Internal Revenue Service",
+   "title": "Instructions for Form 8621 (PFIC), Rev. December 2024",
+   "url": "https://www.irs.gov/pub/irs-prior/i8621--2024.pdf",
+   "jurisdiction": "US",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "pwc-us-income",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "United States: Individual, income determination",
+   "url": "https://taxsummaries.pwc.com/united-states/individual/income-determination",
+   "jurisdiction": "US",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "pwc-us-other",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "United States: Individual, other taxes",
+   "url": "https://taxsummaries.pwc.com/united-states/individual/other-taxes",
+   "jurisdiction": "US",
+   "domain": "wealth",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "pwc-us-pit",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "United States: Individual, taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/united-states/individual/taxes-on-personal-income",
+   "jurisdiction": "US",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "notes": "Page last reviewed 4 September 2026."
+  },
+  {
+   "sourceId": "pwc-us-ftc",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "United States: Individual, foreign tax relief and tax treaties",
+   "url": "https://taxsummaries.pwc.com/united-states/individual/foreign-tax-relief-and-tax-treaties",
+   "jurisdiction": "US",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-p519",
+   "authority": "Internal Revenue Service",
+   "title": "Publication 519 (2025), U.S. Tax Guide for Aliens",
+   "url": "https://www.irs.gov/publications/p519",
+   "jurisdiction": "US",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-treaty-1982",
+   "authority": "Internal Revenue Service",
+   "title": "Australia-United States income tax convention (1982)",
+   "url": "https://www.irs.gov/pub/irs-trty/aus.pdf",
+   "jurisdiction": "US",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ust-protocol-2001",
+   "authority": "US Department of the Treasury",
+   "title": "Protocol amending the US-Australia income tax convention (27 September 2001)",
+   "url": "https://home.treasury.gov/system/files/131/Treaty-Australia-Protocol-9-27-2001.pdf",
+   "jurisdiction": "US",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "publicationDate": "2001-09-27"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "The Treasury (Australia)",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "fam-402-9",
+   "authority": "US Department of State",
+   "title": "9 FAM 402.9 Treaty traders, investors and specialty occupations (E visas)",
+   "url": "https://fam.state.gov/fam/09FAM/09FAM040209.html",
+   "jurisdiction": "US",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "dos-visa-fees",
+   "authority": "US Department of State",
+   "title": "Fees for visa services",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html",
+   "jurisdiction": "US",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "dos-eb",
+   "authority": "US Department of State",
+   "title": "Employment-based immigrant visas",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/immigrate/employment-based-immigrant-visas.html",
+   "jurisdiction": "US",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "fr-eb5-2027",
+   "authority": "US Citizenship and Immigration Services, Federal Register",
+   "title": "Adjustment of the EB-5 minimum investment amounts",
+   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
+   "jurisdiction": "US",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "publicationDate": "2026-12-28",
+   "notes": "Read before its scheduled publication date."
+  },
+  {
+   "sourceId": "usa-naturalization",
+   "authority": "USA.gov",
+   "title": "Become a U.S. citizen through naturalization",
+   "url": "https://www.usa.gov/naturalization",
+   "jurisdiction": "US",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "uscis-continuous",
+   "authority": "US Citizenship and Immigration Services",
+   "title": "Policy Manual, Volume 12, Part D, Chapter 3: Continuous residence",
+   "url": "https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-3",
+   "jurisdiction": "US",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "dos-dual",
+   "authority": "US Department of State",
+   "title": "Dual nationality",
+   "url": "https://travel.state.gov/content/travel/en/legal/travel-legal-considerations/Relinquishing-US-Nationality/Dual-Nationality.html",
+   "jurisdiction": "US",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "sss-register",
+   "authority": "Selective Service System",
+   "title": "Who needs to register",
+   "url": "https://www.sss.gov/wp-content/uploads/2026/07/WhoNeedstoRegister.Final.pdf",
+   "jurisdiction": "US",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-i8854",
+   "authority": "Internal Revenue Service",
+   "title": "2026 Instructions for Form 8854 (expatriation)",
+   "url": "https://www.irs.gov/pub/irs-pdf/i8854.pdf",
+   "jurisdiction": "US",
+   "domain": "exit",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-i706",
+   "authority": "Internal Revenue Service",
+   "title": "Instructions for Form 706 (Rev. July 2026)",
+   "url": "https://www.irs.gov/pub/irs-pdf/i706.pdf",
+   "jurisdiction": "US",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-estate-treaties",
+   "authority": "Internal Revenue Service",
+   "title": "Estate and gift tax treaties (international)",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-gift-tax-treaties-international",
+   "jurisdiction": "US",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-firpta",
+   "authority": "Internal Revenue Service",
+   "title": "FIRPTA withholding",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/firpta-withholding",
+   "jurisdiction": "US",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "qs-2027",
+   "authority": "QS Quacquarelli Symonds",
+   "title": "QS World University Rankings 2027",
+   "url": "https://www.topuniversities.com/qs-top-uni-wur?year=2025",
+   "jurisdiction": "US",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "fl-dor-pit",
+   "authority": "Florida Department of Revenue",
+   "title": "Do I have to file a personal income tax return in Florida?",
+   "url": "https://floridarevenue.com/faq/Pages/FAQDetails.aspx?faqid=1466",
+   "jurisdiction": "US",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "tx-hjr38",
+   "authority": "Texas Legislature",
+   "title": "HJR 38 (86th Legislature): Article VIII, section 24-a, individual income tax",
+   "url": "https://capitol.texas.gov/tlodocs/86R/billtext/html/HJ00038F.HTM",
+   "jurisdiction": "US",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ssa-au-agreement",
+   "authority": "Social Security Administration",
+   "title": "Totalization agreement with Australia",
+   "url": "https://www.ssa.gov/international/Agreement_Pamphlets/australia.html",
+   "jurisdiction": "US",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "fl-692-201",
+   "authority": "The Florida Senate",
+   "title": "2026 Florida Statutes, section 692.201 (foreign countries of concern)",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2026/692.201",
+   "jurisdiction": "US",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nbps-fees",
+   "authority": "North Broward Preparatory School",
+   "title": "Tuition and fees",
+   "url": "https://www.nordangliaeducation.com/nbps-florida/admissions/tuition-fees",
+   "jurisdiction": "US",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "us-fl",
+  "name": "United States: Florida or Texas",
+  "region": "americas",
+  "referencePlace": "Miami or Austin",
+  "currency": "USD",
+  "taxYear": {
+   "label": "2027 (federal 2027 figures)",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "worldwide",
+   "summary": "US tax residents are taxed on worldwide income, including Australian dividends, rent and share gains. Florida and Texas add no personal income tax.",
+   "sourceIds": [
+    "irs-p519",
+    "pwc-us-income",
+    "fl-dor-pit",
+    "tx-hjr38"
+   ],
+   "confidence": "secondary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Federal income tax 2027 (single or separate standard deduction)",
+     "allowance": "16600",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "12800",
+       "rate": "0.1"
+      },
+      {
+       "over": "12800",
+       "upTo": "52025",
+       "rate": "0.12"
+      },
+      {
+       "over": "52025",
+       "upTo": "109125",
+       "rate": "0.22"
+      },
+      {
+       "over": "109125",
+       "upTo": "208325",
+       "rate": "0.24"
+      },
+      {
+       "over": "208325",
+       "upTo": "264550",
+       "rate": "0.32"
+      },
+      {
+       "over": "264550",
+       "upTo": "661375",
+       "rate": "0.35"
+      },
+      {
+       "over": "661375",
+       "upTo": null,
+       "rate": "0.37"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": [
+    {
+     "name": "Federal income tax 2027, joint return",
+     "allowance": "33200",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "25600",
+       "rate": "0.1"
+      },
+      {
+       "over": "25600",
+       "upTo": "104050",
+       "rate": "0.12"
+      },
+      {
+       "over": "104050",
+       "upTo": "218250",
+       "rate": "0.22"
+      },
+      {
+       "over": "218250",
+       "upTo": "416650",
+       "rate": "0.24"
+      },
+      {
+       "over": "416650",
+       "upTo": "529100",
+       "rate": "0.32"
+      },
+      {
+       "over": "529100",
+       "upTo": "793650",
+       "rate": "0.35"
+      },
+      {
+       "over": "793650",
+       "upTo": null,
+       "rate": "0.37"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "employmentDeduction": null,
+   "sourceIds": [
+    "irs-2027",
+    "irs-rp-26-35",
+    "fl-dor-pit",
+    "tx-hjr38",
+    "pwc-us-pit"
+   ],
+   "confidence": "primary",
+   "note": "Federal 2027 figures. The single layer uses the US$16,600 standard deduction; the couple layer uses the joint return and US$33,200. Texas's constitution bars a tax on individual net income, read in the 2019 joint resolution that voters later adopted. Itemised deductions are not modelled."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Social Security (OASDI) 2027",
+     "rate": "0.062",
+     "floor": "0",
+     "ceiling": "192300"
+    },
+    {
+     "name": "Medicare",
+     "rate": "0.0145",
+     "floor": "0",
+     "ceiling": null
+    },
+    {
+     "name": "Additional Medicare Tax (single threshold)",
+     "rate": "0.009",
+     "floor": "200000",
+     "ceiling": null
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "irs-tc751",
+    "ssa-cbb",
+    "ssa-au-agreement"
+   ],
+   "confidence": "primary",
+   "note": "Additional Medicare Tax applies above US$200,000 for a single filer and US$250,000 of combined wages on a joint return (US$125,000 filing separately). The single threshold is entered here, so a joint-filing couple with one salary above US$200,000 is overstated by up to US$450. An Australia-US social security agreement lets periods in both systems count towards eligibility."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "schedule",
+    "brackets": [
+     {
+      "over": "0",
+      "upTo": "51050",
+      "rate": "0"
+     },
+     {
+      "over": "51050",
+      "upTo": "183400",
+      "rate": "0.15"
+     },
+     {
+      "over": "183400",
+      "upTo": "563200",
+      "rate": "0.188"
+     },
+     {
+      "over": "563200",
+      "upTo": null,
+      "rate": "0.238"
+     }
+    ],
+    "stackedOnOrdinary": true,
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignInterest": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignRent": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignShareGains": {
+    "kind": "schedule",
+    "brackets": [
+     {
+      "over": "0",
+      "upTo": "51050",
+      "rate": "0"
+     },
+     {
+      "over": "51050",
+      "upTo": "183400",
+      "rate": "0.15"
+     },
+     {
+      "over": "183400",
+      "upTo": "563200",
+      "rate": "0.188"
+     },
+     {
+      "over": "563200",
+      "upTo": null,
+      "rate": "0.238"
+     }
+    ],
+    "stackedOnOrdinary": true,
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "sourceIds": [
+    "irs-rp-26-35",
+    "irs-tc409",
+    "irs-niit",
+    "irs-i8621",
+    "pwc-us-income",
+    "pwc-us-ftc"
+   ],
+   "confidence": "secondary",
+   "note": "Dividends and long-term gains use one schedule of 0%, 15% and 20%. The 3.8% net investment income tax is built into the brackets from US$183,400 of federal taxable income (US$200,000 of income less the standard deduction). Joint-return thresholds are US$102,100 and US$633,600, with the 3.8% tax from US$250,000 of income; the brackets here are for a single filer. Dividends qualify for these rates only if the payer is a qualified foreign corporation and not a PFIC, and holding periods are met; the detailed definition was not confirmed on an IRS page."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "There is no federal net wealth tax. Local property taxes on real estate are separate.",
+   "sourceIds": [
+    "pwc-us-other"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [],
+  "taxResidence": {
+   "summary": "Federal tax residence starts with a green card, or with at least 31 days in the year and 183 weighted days: all days this year, one third of last year's and one sixth of the year before. Neither Florida nor Texas has a personal income tax residence test.",
+   "dayCount": 183,
+   "sourceIds": [
+    "irs-p519",
+    "fl-dor-pit"
+   ],
+   "confidence": "primary"
+  },
+  "treatyWithAustralia": {
+   "status": "in_force",
+   "dividendRate": "0.15",
+   "interestRate": "0.1",
+   "summary": "Australian tax on portfolio dividends is capped at 15% and on interest at 10%. Under Article 13(6), added by the 2001 protocol, a person who elects to defer Australian tax on leaving is taxable on the later sale only in the US while resident there; under Article 13(5), a person taxed on a deemed sale at departure may elect to be treated for US tax as having sold and rebought the asset at that time.",
+   "sourceIds": [
+    "au-treasury-treaties",
+    "irs-treaty-1982",
+    "ust-protocol-2001"
+   ],
+   "confidence": "primary",
+   "note": "The treaty covers federal tax. States may not follow it. The convention's saving clause lets the US tax its citizens as if the treaty did not exist, with listed exceptions."
+  },
+  "routes": [
+   {
+    "id": "e-3",
+    "name": "E-3 specialty occupation visa",
+    "summary": "Australian citizens only, with a US job offer that needs at least a relevant bachelor's degree. Stays are granted for up to two years at a time and can be renewed; a spouse can work in any job.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "630",
+     "currency": "USD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "fam-402-9",
+     "dos-visa-fees"
+    ],
+    "confidence": "primary",
+    "note": "Fee is US$315 each for the main applicant and spouse; children pay the same. Any visa issuance fee and the start date of the US$250 visa integrity fee were not confirmed. The annual cap is 10,500 first-time principal applicants. The employer must pay at least the prevailing wage."
+   },
+   {
+    "id": "employer-green-card",
+    "name": "Employer-sponsored green card (EB-2 or EB-3)",
+    "summary": "Permanent residence through a US employer, usually after a labour market certification and an approved petition. Spouse and unmarried children under 21 can be included.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "690",
+     "currency": "USD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "dos-eb",
+     "dos-visa-fees"
+    ],
+    "confidence": "primary",
+    "note": "Fee is the US$345 immigrant visa application fee for two people. The employer's petition, the immigrant fee charged by USCIS and medical costs are not included. Waiting times depend on the monthly Visa Bulletin."
+   },
+   {
+    "id": "e-2",
+    "name": "E-2 treaty investor visa",
+    "summary": "For Australian citizens who invest a substantial amount in a US business they direct. It is temporary and tied to that business.",
+    "localWork": "conditional",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "630",
+     "currency": "USD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "fam-402-9",
+     "dos-visa-fees"
+    ],
+    "confidence": "primary",
+    "note": "No minimum dollar amount was found in the guidance read. Any visa issuance fee set by country was not confirmed."
+   },
+   {
+    "id": "eb-5",
+    "name": "EB-5 investor green card",
+    "summary": "Permanent residence for an investment of at least US$937,500 in a targeted area or infrastructure project, or US$1,250,000 elsewhere, for petitions filed from 1 January 2027.",
+    "localWork": "yes",
+    "minimumCapital": {
+     "amount": "937500",
+     "currency": "USD"
+    },
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "fr-eb5-2027"
+    ],
+    "confidence": "primary",
+    "note": "Petition fees were not confirmed and are left blank."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": null,
+   "yearsToCitizenshipMin": 5,
+   "yearsToCitizenshipMax": null,
+   "dualCitizenship": "allowed",
+   "languageOrCivicsTest": true,
+   "militaryService": false,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Citizenship generally needs five years as a green card holder (three if married to a US citizen), plus English and civics tests. Time on an E-3 visa does not count, and an absence of a year or more breaks the five-year period.",
+   "sourceIds": [
+    "usa-naturalization",
+    "uscis-continuous",
+    "dos-dual",
+    "sss-register"
+   ],
+   "confidence": "primary",
+   "note": "Years are counted from the green card, not from arrival. Male green card holders aged 18 to 25 must register with Selective Service; registration is recorded here as not being military service. Temporary visa holders are exempt. A separate rule on absences that can end green card status was not confirmed."
+  },
+  "exitTax": {
+   "applies": true,
+   "summary": "Citizens, and green card holders in at least 8 of the last 15 tax years, can face tax on unrealised gains when they give up that status. It applies if net worth is US$2 million or more, average income tax for five years is above US$218,000 (2027), or tax compliance can't be certified; the first US$940,000 of gain is excluded for 2027.",
+   "sourceIds": [
+    "irs-i8854",
+    "irs-rp-26-35"
+   ],
+   "confidence": "primary"
+  },
+  "estateTax": {
+   "applies": true,
+   "summary": "People domiciled in the US are covered on worldwide assets, with federal rates up to 40% above an exclusion of US$15.48 million per person for deaths in 2027. Australia and the US have a separate estate and gift tax treaty.",
+   "sourceIds": [
+    "irs-i706",
+    "irs-rp-26-35",
+    "irs-estate-treaties",
+    "pwc-us-other"
+   ],
+   "confidence": "secondary",
+   "note": "The exclusion and domicile test were read on IRS pages; worldwide scope on the PwC summary. Transfers to a spouse who is not a US citizen have special limits."
+  },
+  "propertyForForeigners": {
+   "summary": "Australians can buy homes in both states; Florida's foreign ownership limits target seven listed countries, not Australia. A buyer generally withholds 15% of the sale price when a foreign person (a non-resident for tax) sells US real estate.",
+   "sourceIds": [
+    "fl-692-201",
+    "irs-firpta"
+   ],
+   "confidence": "primary"
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "University of Texas at Austin",
+     "rank": 72,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "Rice University",
+     "rank": 122,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "Texas A&M University",
+     "rank": 169,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "North Broward Preparatory School (Coconut Creek, Greater Miami)",
+    "low": "43200",
+    "high": "47500",
+    "currency": "USD",
+    "schoolYear": "2027-28"
+   },
+   "sourceIds": [
+    "qs-2027",
+    "nbps-fees"
+   ],
+   "confidence": "secondary",
+   "note": "Ranks come from the publisher's own list; tuition from the school's own page. University rank excludes ties marked with an equals sign."
+  },
+  "watchOuts": [
+   "Australian ETFs, managed funds and many listed investment companies can be passive foreign investment companies (PFICs). Gains and larger distributions can be taxed at the top federal rate plus an interest charge, which this estimate does not include.",
+   "US tax on a share sale is normally worked out from original cost, so growth from before the move can be taxed unless the treaty election for a deemed sale applies.",
+   "The 3.8% net investment income tax can't be reduced by credits for Australian tax.",
+   "How the US taxes an Australian super balance, contributions and earnings is not covered by this estimate.",
+   "In the year of arrival a person is often a dual-status taxpayer, with limits on the standard deduction and joint returns.",
+   "Local property taxes are charged every year on homes and are not in this estimate."
+  ],
+  "pendingChanges": [],
+  "notModelled": [
+   "Itemised deductions, including state and local tax",
+   "Child and dependant credits, which depend on Social Security numbers",
+   "Net investment income tax on interest and rent",
+   "PFIC tax and interest charges",
+   "Alternative minimum tax",
+   "Limits on the foreign tax credit",
+   "Health insurance premiums, which are paid privately or through an employer",
+   "Married filing separately thresholds, which are lower for some rules",
+   "Annual local property tax and home insurance"
+  ],
+  "coupleFiling": "elective"
+ }
+}

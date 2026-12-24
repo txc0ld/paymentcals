@@ -1,0 +1,585 @@
+{
+ "rulePackId": "dest-gr-2026",
+ "jurisdiction": "GR",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "tsy-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:25:00+08:00",
+   "notes": "The copy read shows no last-updated date."
+  },
+  {
+   "sourceId": "pwc-gr-income",
+   "authority": "PwC",
+   "title": "Greece: taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/greece/individual/taxes-on-personal-income",
+   "jurisdiction": "GR",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:25:00+08:00",
+   "publicationDate": "2026-09-08"
+  },
+  {
+   "sourceId": "gr-law-5246",
+   "authority": "AADE (Greek tax authority)",
+   "title": "Extract of Law 5246/2025, Government Gazette A 198/2025",
+   "url": "https://www.aade.gr/sites/default/files/2025-11/%CE%91%CE%A0%CE%9F%CE%A3%CE%A0%CE%91%CE%A3%CE%9C%CE%91%20%CE%A6%CE%95%CE%9A%20%CE%91%20198_2025%20%CE%9D%205246_2025.pdf",
+   "jurisdiction": "GR",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "aade-alt-manual",
+   "authority": "AADE (Greek tax authority)",
+   "title": "Alternative taxation manual, version 3.0",
+   "url": "https://www.aade.gr/sites/default/files/2026-12/Enallaktiki-manual.pdf",
+   "jurisdiction": "GR",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:55:00+08:00",
+   "publicationDate": "2026-12-07"
+  },
+  {
+   "sourceId": "pwc-gr-other",
+   "authority": "PwC",
+   "title": "Greece: other taxes",
+   "url": "https://taxsummaries.pwc.com/greece/individual/other-taxes",
+   "jurisdiction": "GR",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "pwc-gr-detn",
+   "authority": "PwC",
+   "title": "Greece: income determination",
+   "url": "https://taxsummaries.pwc.com/greece/individual/income-determination",
+   "jurisdiction": "GR",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "pwc-gr-ded",
+   "authority": "PwC",
+   "title": "Greece: deductions",
+   "url": "https://taxsummaries.pwc.com/greece/individual/deductions",
+   "jurisdiction": "GR",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "dtt-gr",
+   "authority": "Deloitte",
+   "title": "Greece highlights 2026",
+   "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-greecehighlights-2026.pdf",
+   "jurisdiction": "GR",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "efka-4-2026",
+   "authority": "Forin",
+   "title": "e-EFKA circular 4/2026, insurable earnings ceiling from 1 January 2026",
+   "url": "https://www.forin.gr/articles/article/88879/efka-egk-4-2026",
+   "jurisdiction": "GR",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "eu-gr-blue",
+   "authority": "European Commission",
+   "title": "Highly qualified worker in Greece",
+   "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/highly-qualified-worker-greece_en",
+   "jurisdiction": "GR",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "eu-gr-employed",
+   "authority": "European Commission",
+   "title": "Employed worker in Greece",
+   "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/employed-worker-greece_en",
+   "jurisdiction": "GR",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "iba-gr-gv",
+   "authority": "International Bar Association",
+   "title": "The Greek Golden Visa after the 2024 to 2026 overhaul",
+   "url": "https://www.ibanet.org/the-greek-golden-visa-after-2024-2026-overhaul",
+   "jurisdiction": "GR",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "ypes-cit",
+   "authority": "Greek Ministry of the Interior",
+   "title": "How can I become a Greek citizen",
+   "url": "https://www.ypes.gr/UserFiles/f0ff9297-f516-40ff-a70e-eca84e2ec9b9/HowCanIBecomeAGreekCitizen.pdf",
+   "jurisdiction": "GR",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "aida-gr",
+   "authority": "Asylum Information Database (ECRE)",
+   "title": "Greece: naturalisation",
+   "url": "https://asylumineurope.org/reports/country/greece/content-international-protection/status-and-residence/naturalisation/",
+   "jurisdiction": "GR",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "govgr-military",
+   "authority": "gov.gr",
+   "title": "Postponement of enlistment for naturalised persons",
+   "url": "https://www.gov.gr/en/upourgeia/upourgeio-ethnikes-amunas/ethnikes-amunas/anabole-katataxes-politographethenton",
+   "jurisdiction": "GR",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "elra-gr",
+   "authority": "European Land Registry Association",
+   "title": "Greece: legal restrictions",
+   "url": "https://www.elra.eu/contact-point-contribution/greece/legal-restrictions-5/",
+   "jurisdiction": "GR",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "ntua-qs",
+   "authority": "EULiST",
+   "title": "NTUA ranked first in Greece in QS World University Rankings 2027",
+   "url": "https://eulist.university/2026/06/22/ntua-ranked-first-in-greece-in-qs-world-university-rankings-2027/",
+   "jurisdiction": "GR",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T05:55:00+08:00",
+   "publicationDate": "2026-06-22"
+  },
+  {
+   "sourceId": "gr-reporter-qs",
+   "authority": "Greek Reporter",
+   "title": "Greek universities lose ground",
+   "url": "https://greekreporter.com/2026/06/19/greek-universities-lose-ground-amid-intensifying-global-competition/",
+   "jurisdiction": "GR",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T05:55:00+08:00",
+   "publicationDate": "2026-06-19"
+  },
+  {
+   "sourceId": "acs-fees",
+   "authority": "ACS Athens",
+   "title": "Tuition and fees 2026-2027",
+   "url": "https://www.acs.gr/admissions_financial_tuition_fees/",
+   "jurisdiction": "GR",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "gct-2027",
+   "authority": "Greek City Times",
+   "title": "How Greece's income landscape changes in 2027",
+   "url": "https://greekcitytimes.com/2026/10/15/greece-2027-income-changes/",
+   "jurisdiction": "GR",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T05:55:00+08:00",
+   "publicationDate": "2026-10-15",
+   "notes": "News page, used only for planned changes."
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "gr",
+  "name": "Greece",
+  "region": "europe",
+  "referencePlace": "Athens",
+  "currency": "EUR",
+  "taxYear": {
+   "label": "2026",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "worldwide",
+   "summary": "Residents are taxed on worldwide income. Wages, rent, dividends, interest and gains each have their own rates.",
+   "sourceIds": [
+    "dtt-gr",
+    "pwc-gr-detn"
+   ],
+   "confidence": "secondary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Income tax on employment income (two children)",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "10000",
+       "rate": "0.09"
+      },
+      {
+       "over": "10000",
+       "upTo": "20000",
+       "rate": "0.16"
+      },
+      {
+       "over": "20000",
+       "upTo": "30000",
+       "rate": "0.22"
+      },
+      {
+       "over": "30000",
+       "upTo": "40000",
+       "rate": "0.34"
+      },
+      {
+       "over": "40000",
+       "upTo": "60000",
+       "rate": "0.39"
+      },
+      {
+       "over": "60000",
+       "upTo": null,
+       "rate": "0.44"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "gr-law-5246",
+    "pwc-gr-income",
+    "pwc-gr-ded"
+   ],
+   "confidence": "primary",
+   "note": "This is the 2026 scale for a taxpayer with two dependent children, read in Law 5246/2025. Without children the second and third rates are 20% and 26%. It is applied here to each parent, which the pages read do not spell out. The employee tax reduction is left out: up to EUR 1,120 with two children, less EUR 20 for each EUR 1,000 of pay above EUR 12,000."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "EFKA employee contribution",
+     "rate": "0.1337",
+     "floor": "0",
+     "ceiling": "93143.28"
+    }
+   ],
+   "deductibleFromIncomeTax": true,
+   "sourceIds": [
+    "pwc-gr-other",
+    "efka-4-2026",
+    "pwc-gr-ded",
+    "dtt-gr"
+   ],
+   "confidence": "secondary",
+   "note": "PwC gives 13.37% for employees, while Deloitte gives about 13.77%. The 2026 ceiling is EUR 7,761.94 a month, multiplied here by 12. If the ceiling applies separately to each of 14 salary payments, the annual figure would be EUR 108,667 and contributions on high pay up to about EUR 2,075 higher. That point is not confirmed."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "flat",
+    "rate": "0.05",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignInterest": {
+    "kind": "flat",
+    "rate": "0.15",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignRent": {
+    "kind": "schedule",
+    "brackets": [
+     {
+      "over": "0",
+      "upTo": "12000",
+      "rate": "0.15"
+     },
+     {
+      "over": "12000",
+      "upTo": "24000",
+      "rate": "0.25"
+     },
+     {
+      "over": "24000",
+      "upTo": "36000",
+      "rate": "0.35"
+     },
+     {
+      "over": "36000",
+      "upTo": null,
+      "rate": "0.45"
+     }
+    ],
+    "stackedOnOrdinary": false,
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "pwc-gr-detn",
+    "pwc-gr-income",
+    "dtt-gr"
+   ],
+   "confidence": "secondary",
+   "note": "PwC and Deloitte give 5% on dividends and 15% on interest. Gains on listed shares are exempt when the holding is under 0.5% of the company, and taxed at 15% otherwise. The 2026 rental scale is from PwC. The pages state these rates generally and tax residents on worldwide income, without separate rates for foreign income."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "Greece has no net wealth tax. An annual tax applies to real estate in Greece.",
+   "sourceIds": [
+    "dtt-gr",
+    "pwc-gr-other"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [
+   {
+    "id": "non-dom-5a",
+    "name": "Non-dom flat tax (Article 5A)",
+    "years": 15,
+    "eligibility": "People who were not Greek tax residents in seven of the previous eight years and invest at least EUR 500,000 in Greece within three years.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": {
+      "kind": "exempt"
+     },
+     "foreignInterest": {
+      "kind": "exempt"
+     },
+     "foreignRent": {
+      "kind": "exempt"
+     },
+     "foreignShareGains": {
+      "kind": "exempt"
+     }
+    },
+    "annualCharge": "100000",
+    "annualChargePerExtraFamilyMember": "20000",
+    "sourceIds": [
+     "aade-alt-manual"
+    ],
+    "confidence": "primary",
+    "note": "The tax authority's manual of 7 December 2026 sets EUR 100,000 a year on all foreign income, plus EUR 20,000 for each family member who joins, for up to 15 years. It lists no changes for 2027."
+   },
+   {
+    "id": "article-5c",
+    "name": "Employment income exemption (Article 5C)",
+    "years": 7,
+    "eligibility": "People who were not Greek tax residents in five of the previous six years, move from a country with a tax cooperation agreement, take up work in Greece and commit to staying at least two years.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "0.5",
+    "investment": {
+     "foreignDividends": null,
+     "foreignInterest": null,
+     "foreignRent": null,
+     "foreignShareGains": null
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "aade-alt-manual"
+    ],
+    "confidence": "primary",
+    "note": "The exemption covers 50% of Greek employment or business income for seven tax years. Leaving within two years ends it from the first year. It can be combined with the investor flat tax under conditions."
+   }
+  ],
+  "taxResidence": {
+   "summary": "A person present for more than 183 days in any 12-month period is resident from the first day. A main home or centre of vital interests in Greece can also make a person resident.",
+   "dayCount": 183,
+   "sourceIds": [
+    "dtt-gr"
+   ],
+   "confidence": "secondary"
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "The Treasury list shows only an airline profits agreement with Greece, not a general income tax treaty. No treaty rule limits Australian tax on deferred share gains.",
+   "sourceIds": [
+    "tsy-treaties"
+   ],
+   "confidence": "primary",
+   "note": "The copy read is undated, so a treaty signed recently might not appear. News headlines in 2026 refer to talks between the two governments and were not opened."
+  },
+  "routes": [
+   {
+    "id": "eu-blue-card",
+    "name": "EU Blue Card",
+    "summary": "A two-year renewable permit for highly qualified workers with a contract of at least one year. Family members can join.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "eu-gr-blue"
+    ],
+    "confidence": "primary",
+    "note": "The minimum salary is 1.5 times average gross annual pay in Greece. The euro amount and the fee are not on the page read."
+   },
+   {
+    "id": "employed-worker",
+    "name": "Employment permit",
+    "summary": "A Greek employer applies to hire a non-EU worker in an occupation on the government's approved list, within quota.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "300",
+     "currency": "EUR"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "eu-gr-employed"
+    ],
+    "confidence": "primary",
+    "note": "The first permit lasts two years and renewals up to three. The EUR 300 fee is for one applicant."
+   },
+   {
+    "id": "golden-visa",
+    "name": "Investor permit (golden visa)",
+    "summary": "A five-year renewable permit for buying a single property, with no minimum stay. The minimum depends on the area.",
+    "localWork": "conditional",
+    "minimumCapital": {
+     "amount": "400000",
+     "currency": "EUR"
+    },
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "iba-gr-gv"
+    ],
+    "confidence": "secondary",
+    "note": "The minimum is EUR 800,000 in Attica, Thessaloniki, Mykonos, Santorini and larger islands, and EUR 400,000 elsewhere. It is EUR 250,000 for some conversions and listed buildings. Fees, work rights and the path to permanent residence are not on the page read."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 5,
+   "yearsToCitizenshipMin": 7,
+   "yearsToCitizenshipMax": 7,
+   "dualCitizenship": "unknown",
+   "languageOrCivicsTest": true,
+   "militaryService": true,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Long-term residence is available after five years. Citizenship takes seven years of legal residence and a written exam.",
+   "sourceIds": [
+    "eu-gr-employed",
+    "ypes-cit",
+    "aida-gr",
+    "govgr-military"
+   ],
+   "confidence": "primary",
+   "note": "The exam is described by the Asylum Information Database, a secondary source. A gov.gr page lets naturalised people ask to postpone military service, which implies liability, but ages and exemptions were not read. Dual citizenship is not confirmed. The first application costs EUR 700. For long-term residence, absences must stay under six months in a row and ten months in total over the five years."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "Greece has no exit tax on individuals.",
+   "sourceIds": [
+    "dtt-gr"
+   ],
+   "confidence": "secondary"
+  },
+  "estateTax": {
+   "applies": true,
+   "summary": "A spouse or child has a EUR 150,000 tax-free amount, then pays 1% to 10%. Rates reach 40% for more distant heirs.",
+   "sourceIds": [
+    "pwc-gr-other"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "Non-EU buyers need permission for property in frontier areas, which cover parts of northern Greece and the eastern islands. Transfer tax is 3%.",
+   "sourceIds": [
+    "elra-gr",
+    "pwc-gr-other"
+   ],
+   "confidence": "secondary"
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "National Technical University of Athens",
+     "rank": 378,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "Aristotle University of Thessaloniki",
+     "rank": 502,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "ACS Athens",
+    "low": "13348",
+    "high": "14680",
+    "currency": "EUR",
+    "schoolYear": "2026-27"
+   },
+   "sourceIds": [
+    "ntua-qs",
+    "gr-reporter-qs",
+    "acs-fees"
+   ],
+   "confidence": "secondary",
+   "note": "Tuition for grades 6 to 12 is from the school's own page. With required annual fees the range is EUR 14,898 to EUR 16,348. The University of Athens ranks outside the top 400, but its exact rank was not read."
+  },
+  "watchOuts": [
+   "Without an income tax treaty, Australian domestic withholding rates apply in full.",
+   "The investor flat tax needs at least EUR 500,000 invested in Greece as well as the annual charge."
+  ],
+  "pendingChanges": [
+   {
+    "change": "Employee social contributions are planned to fall by 0.5 percentage points.",
+    "effective": "2027-04-01",
+    "status": "announced",
+    "sourceIds": [
+     "gct-2027"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Employee tax reduction",
+   "Lower rates for people under 31",
+   "Annual tax on Greek real estate",
+   "Deemed income rules",
+   "15% tax on gains from holdings of 0.5% or more",
+   "Separate contribution ceiling on holiday bonus payments"
+  ],
+  "coupleFiling": "elective"
+ }
+}

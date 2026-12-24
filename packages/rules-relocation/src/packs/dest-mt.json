@@ -1,0 +1,659 @@
+{
+ "rulePackId": "dest-mt-2026",
+ "jurisdiction": "MT",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "mt-mtca-2027",
+   "authority": "Malta Tax and Customs Administration",
+   "title": "Tax rates for individuals 2027",
+   "url": "https://mtca.gov.mt/personal-tax/tax-rates/tax-ratesindividuals/2027",
+   "jurisdiction": "MT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:27:00+08:00"
+  },
+  {
+   "sourceId": "mt-mtca-2026-pdf",
+   "authority": "Malta Tax and Customs Administration",
+   "title": "2026 tax rates: who may use each set",
+   "url": "https://mtca.gov.mt/docs/default-source/documents/2026-tax-rates.pdf",
+   "jurisdiction": "MT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:26:00+08:00"
+  },
+  {
+   "sourceId": "mt-pwc-income",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Malta: taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/malta/individual/taxes-on-personal-income",
+   "jurisdiction": "MT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:24:00+08:00",
+   "publicationDate": "2026-09-30"
+  },
+  {
+   "sourceId": "mt-pwc-determination",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Malta: income determination",
+   "url": "https://taxsummaries.pwc.com/malta/individual/income-determination",
+   "jurisdiction": "MT",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:27:00+08:00"
+  },
+  {
+   "sourceId": "mt-pwc-other",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Malta: other taxes",
+   "url": "https://taxsummaries.pwc.com/malta/individual/other-taxes",
+   "jurisdiction": "MT",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:26:00+08:00"
+  },
+  {
+   "sourceId": "mt-pwc-payroll",
+   "authority": "PwC Malta",
+   "title": "Payroll updates 2026",
+   "url": "https://www.pwc.com/mt/en/publications/tax-legal/payroll-updates-2026.html",
+   "jurisdiction": "MT",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:25:00+08:00"
+  },
+  {
+   "sourceId": "mt-kpmg-budget27",
+   "authority": "KPMG Malta",
+   "title": "Malta Budget 2027 highlights",
+   "url": "https://assets.kpmg.com/content/dam/kpmgsites/mt/pdf/2026/10/kpmg-malta-budget-2027-highlights.pdf.coredownload.inline.pdf",
+   "jurisdiction": "MT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:25:00+08:00"
+  },
+  {
+   "sourceId": "mt-mtca-residence",
+   "authority": "Malta Tax and Customs Administration",
+   "title": "Tax residence",
+   "url": "https://mtca.gov.mt/personal-tax/individual/tax-residence",
+   "jurisdiction": "MT",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:28:00+08:00"
+  },
+  {
+   "sourceId": "mt-pwc-itp",
+   "authority": "PwC Malta",
+   "title": "New Individual Tax Programme rules",
+   "url": "https://www.pwc.com/mt/en/publications/tax-legal/new-individual-tax-programme-rules.html",
+   "jurisdiction": "MT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:25:00+08:00"
+  },
+  {
+   "sourceId": "mt-deloitte-itp",
+   "authority": "Deloitte Malta",
+   "title": "Individual Tax Programme Rules, 2026",
+   "url": "https://www.deloitte.com/mt/en/services/tax/perspectives/tax-alerts/2026/individual-tax-programme-rules-2026.html",
+   "jurisdiction": "MT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:26:00+08:00",
+   "notes": "Cites Legal Notice 195 of 2026, published 14 July 2026."
+  },
+  {
+   "sourceId": "mt-forvis-itp",
+   "authority": "Forvis Mazars Malta",
+   "title": "Malta's new Individual Tax Programme Rules",
+   "url": "https://www.forvismazars.com/mt/en/insights/latest-news/malta-s-new-individual-tax-programme-rules",
+   "jurisdiction": "MT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:29:00+08:00"
+  },
+  {
+   "sourceId": "mt-forvis-hsi",
+   "authority": "Forvis Mazars Malta",
+   "title": "Tax treatment of highly skilled individuals",
+   "url": "https://www.forvismazars.com/mt/en/insights/tax-vat-news/tax-treatment-of-highly-skilled-individuals",
+   "jurisdiction": "MT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:33:00+08:00"
+  },
+  {
+   "sourceId": "mt-kpmg-nomad",
+   "authority": "KPMG Malta",
+   "title": "The Nomad Residence Permit",
+   "url": "https://kpmg.com/mt/en/services/tax/private-client-services/the-nomad-residence-permit.html",
+   "jurisdiction": "MT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:33:00+08:00"
+  },
+  {
+   "sourceId": "mt-nomad-faq",
+   "authority": "Residency Malta Agency",
+   "title": "Nomad Residence Permit FAQs",
+   "url": "https://nomad.residencymalta.gov.mt/new-faqs",
+   "jurisdiction": "MT",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:29:00+08:00"
+  },
+  {
+   "sourceId": "mt-mprp",
+   "authority": "Residency Malta Agency",
+   "title": "Malta Permanent Residence Programme brochure",
+   "url": "https://residencymalta.gov.mt/wp-content/uploads/2026/08/MPRP-Brochure-English.pdf",
+   "jurisdiction": "MT",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:29:00+08:00"
+  },
+  {
+   "sourceId": "mt-identita-kei",
+   "authority": "Identità",
+   "title": "Highly qualified worker FAQs: Key Employee and Specialist Employee initiatives",
+   "url": "https://identita.gov.mt/wp-content/uploads/2025/09/FAQs-Highly-Qualified-1.pdf",
+   "jurisdiction": "MT",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:29:00+08:00"
+  },
+  {
+   "sourceId": "mt-identita-single",
+   "authority": "Identità",
+   "title": "Single permit application",
+   "url": "https://identita.gov.mt/expatriates-unit-main-page/noneu-nationals/employment-related-permits/single-permit/single-permit-application/",
+   "jurisdiction": "MT",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:29:00+08:00"
+  },
+  {
+   "sourceId": "mt-identita-ltr",
+   "authority": "Identità",
+   "title": "Long-term residence",
+   "url": "https://identita.gov.mt/expatriates-unit-main-page/noneu-nationals/non-employment-permits/long-term-residence/",
+   "jurisdiction": "MT",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:31:00+08:00"
+  },
+  {
+   "sourceId": "mt-komunita",
+   "authority": "Community Malta Agency",
+   "title": "Acquisition of citizenship",
+   "url": "https://komunita.gov.mt/en/services/acquisition-of-citizenship/",
+   "jurisdiction": "MT",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:31:00+08:00"
+  },
+  {
+   "sourceId": "mt-aip",
+   "authority": "Malta Tax and Customs Administration",
+   "title": "Acquisition of immovable property by non-residents: FAQ",
+   "url": "https://mtca.gov.mt/personal-tax/property-taxes/acquisition-of-immovable-property-in-malta-by-non-residents/acquisition-of-immovable-property---faq",
+   "jurisdiction": "MT",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:32:00+08:00"
+  },
+  {
+   "sourceId": "mt-treasury",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:32:00+08:00"
+  },
+  {
+   "sourceId": "mt-treaty",
+   "authority": "Australian Taxation Office",
+   "title": "Synthesised text of the MLI and the Australia Malta agreement",
+   "url": "https://www.ato.gov.au/law/view/pdf/mli/malta_c1.pdf",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:32:00+08:00"
+  },
+  {
+   "sourceId": "mt-chambers",
+   "authority": "Chambers and Partners",
+   "title": "Private Wealth 2026: Malta",
+   "url": "https://chambers.com/practice-guides/guides/private-wealth-2026/malta/law-and-practice",
+   "jurisdiction": "MT",
+   "domain": "exit",
+   "retrievedAt": "2026-12-25T05:14:00+08:00"
+  },
+  {
+   "sourceId": "mt-um-qs",
+   "authority": "University of Malta",
+   "title": "University of Malta in the QS World University Rankings 2027",
+   "url": "https://www.um.edu.mt/newspoint/academia/2026/universityofmaltacontinuesupwardtrajectoryinqsworlduniversityrankings2027.html",
+   "jurisdiction": "MT",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:32:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "mt",
+  "name": "Malta",
+  "region": "europe",
+  "referencePlace": "Sliema",
+  "currency": "EUR",
+  "taxYear": {
+   "label": "2027 (rates published by the tax authority; social security uses 2026 figures)",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "remittance",
+   "summary": "A resident who isn't domiciled in Malta is taxed on Maltese income and on foreign income brought into Malta. Foreign capital gains are outside the tax even when brought in.",
+   "sourceIds": [
+    "mt-mtca-residence",
+    "mt-pwc-income",
+    "mt-pwc-determination",
+    "mt-chambers"
+   ],
+   "confidence": "secondary",
+   "note": "The tax authority page confirms the remittance basis. The capital gains point is read from PwC. A couple with at least EUR 35,000 of foreign income not fully brought in pays at least EUR 5,000 a year in tax, with Maltese tax already paid counting towards it."
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Income tax, single rates (separate computation)",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "12000",
+       "rate": "0"
+      },
+      {
+       "over": "12000",
+       "upTo": "16000",
+       "rate": "0.15"
+      },
+      {
+       "over": "16000",
+       "upTo": "60000",
+       "rate": "0.25"
+      },
+      {
+       "over": "60000",
+       "upTo": null,
+       "rate": "0.35"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": [
+    {
+     "name": "Income tax, married rates (joint computation)",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "15000",
+       "rate": "0"
+      },
+      {
+       "over": "15000",
+       "upTo": "23000",
+       "rate": "0.15"
+      },
+      {
+       "over": "23000",
+       "upTo": "60000",
+       "rate": "0.25"
+      },
+      {
+       "over": "60000",
+       "upTo": null,
+       "rate": "0.35"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "employmentDeduction": null,
+   "sourceIds": [
+    "mt-mtca-2027",
+    "mt-mtca-2026-pdf",
+    "mt-pwc-income"
+   ],
+   "confidence": "primary",
+   "note": "Married couples may choose joint or separate computation, so the lower result applies. The wider bands for couples and parents with children need an EU or EEA national spouse or a long-term resident of Malta, so they are not used here. That nationality condition is read from the 2026 rate notice."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Class 1 social security",
+     "rate": "0.10",
+     "floor": "0",
+     "ceiling": "29084"
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "mt-pwc-other",
+    "mt-pwc-payroll",
+    "mt-kpmg-budget27"
+   ],
+   "confidence": "secondary",
+   "note": "2026 weekly cap of EUR 55.93, reached at pay of EUR 29,084 a year. The 2027 cap was not published; KPMG reports the rate itself does not change. Not being deductible from income tax was not separately confirmed."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "remittance"
+   },
+   "foreignInterest": {
+    "kind": "remittance"
+   },
+   "foreignRent": {
+    "kind": "remittance"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "mt-mtca-residence",
+    "mt-pwc-income",
+    "mt-pwc-determination"
+   ],
+   "confidence": "secondary",
+   "note": "Assumes a non-domiciled resident. PwC states the treatment of foreign dividends and gains directly; interest and rent follow the general remittance rule."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "Malta has no annual tax on net wealth.",
+   "sourceIds": [
+    "mt-pwc-other"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [
+   {
+    "id": "individual-tax-programme",
+    "name": "Individual Tax Programme, Global Resident status",
+    "years": null,
+    "eligibility": "Nationals of countries outside the EU, EEA and Switzerland who are not long-term residents, with a home bought for at least EUR 700,000 or rented for at least EUR 14,000 a year.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": {
+      "kind": "exempt"
+     },
+     "foreignInterest": {
+      "kind": "exempt"
+     },
+     "foreignRent": {
+      "kind": "exempt"
+     },
+     "foreignShareGains": null
+    },
+    "annualCharge": "35000",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "mt-pwc-itp",
+     "mt-deloitte-itp",
+     "mt-forvis-itp",
+     "mt-pwc-income"
+    ],
+    "confidence": "secondary",
+    "note": "Starts 1 January 2027. The real rule is 15% on foreign income brought into Malta with a minimum of EUR 35,000 a year. It is modelled as the minimum alone, which holds until about EUR 233,000 a year is brought in. Status runs five years and can be renewed. The text of Legal Notice 195 of 2026 could not be read."
+   },
+   {
+    "id": "highly-skilled-15",
+    "name": "Highly Skilled Individuals flat rate",
+    "years": 5,
+    "eligibility": "People not domiciled in Malta in an eligible senior or specialist role with a qualifying employer and base pay of at least EUR 65,000 a year.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": "0.15",
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": null,
+     "foreignInterest": null,
+     "foreignRent": null,
+     "foreignShareGains": null
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "mt-forvis-hsi",
+     "mt-pwc-income"
+    ],
+    "confidence": "secondary",
+    "note": "Can be extended twice, to 15 years in total. No deductions or credits apply to the flat-rated pay."
+   },
+   {
+    "id": "nomad-10",
+    "name": "Nomad Residence Permit tax rate",
+    "years": 4,
+    "eligibility": "Holders of the Nomad Residence Permit, on pay from authorised remote work for employers or clients outside Malta.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": "0.10",
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": null,
+     "foreignInterest": null,
+     "foreignRent": null,
+     "foreignShareGains": null
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "mt-kpmg-nomad",
+     "mt-nomad-faq"
+    ],
+    "confidence": "secondary",
+    "note": "Authorised work income is generally exempt for the first 12 months, which is not modelled. The four years is the longest total stay under the permit."
+   }
+  ],
+  "taxResidence": {
+   "summary": "More than 183 days in Malta in a year makes a person resident for that year. Someone who arrives to settle is resident from the day of arrival.",
+   "dayCount": 183,
+   "sourceIds": [
+    "mt-mtca-residence"
+   ],
+   "confidence": "primary"
+  },
+  "treatyWithAustralia": {
+   "status": "in_force",
+   "dividendRate": "0.15",
+   "interestRate": "0.15",
+   "summary": "The treaty has been in force since 1985 and caps Australian tax on dividends and interest at 15%. Where Malta taxes only the amount brought in, relief in Australia covers only that amount. The text read has no rule on gains deferred by a departing resident.",
+   "sourceIds": [
+    "mt-treasury",
+    "mt-treaty"
+   ],
+   "confidence": "primary",
+   "note": "Australia's own 10% rate on interest is lower than the treaty cap, so the lower domestic rate would apply."
+  },
+  "routes": [
+   {
+    "id": "key-employee",
+    "name": "Work permit under the Key Employee Initiative",
+    "summary": "A fast-track work and residence permit for managerial or specialist jobs. The employer applies.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "600",
+     "currency": "EUR"
+    },
+    "minimumAnnualIncome": {
+     "amount": "45000",
+     "currency": "EUR"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "mt-identita-kei",
+     "mt-identita-single",
+     "mt-identita-ltr"
+    ],
+    "confidence": "primary",
+    "note": "The fee is for one worker; family fees were not confirmed. To bring family at once the worker needs EUR 50,000 a year for one dependant and EUR 6,000 for each other, and children must attend private school."
+   },
+   {
+    "id": "global-resident",
+    "name": "Global Resident status",
+    "summary": "Residence tied to a special tax status and a qualifying home. It suits households living on income from outside Malta.",
+    "localWork": "conditional",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "8500",
+     "currency": "EUR"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "income",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "mt-pwc-itp",
+     "mt-forvis-itp"
+    ],
+    "confidence": "secondary",
+    "note": "Rent of EUR 14,000 a year is enough, so no capital is shown. Buying needs EUR 700,000. Rules on local work and on moving to long-term residence were not confirmed."
+   },
+   {
+    "id": "permanent-residence-programme",
+    "name": "Malta Permanent Residence Programme",
+    "summary": "Permanent residence from approval in return for fees, a contribution, a donation and a qualifying home.",
+    "localWork": "conditional",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "99000",
+     "currency": "EUR"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "mt-mprp"
+    ],
+    "confidence": "primary",
+    "note": "Fees are EUR 60,000 administration, EUR 37,000 contribution and EUR 2,000 donation, before EUR 500 a card. The home is rented for EUR 14,000 a year or bought for EUR 375,000. Applicants must show assets of EUR 500,000 including EUR 150,000 in financial assets, or EUR 650,000 including EUR 75,000. Right to work was not confirmed."
+   },
+   {
+    "id": "nomad-permit",
+    "name": "Nomad Residence Permit",
+    "summary": "A one-year permit for remote work for employers or clients outside Malta, renewable to four years in total.",
+    "localWork": "no",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "800",
+     "currency": "EUR"
+    },
+    "minimumAnnualIncome": {
+     "amount": "42000",
+     "currency": "EUR"
+    },
+    "basis": "income",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "mt-nomad-faq"
+    ],
+    "confidence": "primary",
+    "note": "Fees are EUR 300 to apply and EUR 100 for the card, for each of two adults."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 5,
+   "yearsToCitizenshipMin": 5,
+   "yearsToCitizenshipMax": null,
+   "dualCitizenship": "allowed",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Long-term residence is available after five years of continuous legal residence. Citizenship needs the last 12 months plus four of the six years before that, and is at the minister's discretion.",
+   "sourceIds": [
+    "mt-identita-ltr",
+    "mt-komunita"
+   ],
+   "confidence": "primary",
+   "note": "Applicants for citizenship need adequate Maltese or English. Long-term residence also has integration measures. Military service was not checked."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "Malta does not tax individuals on leaving.",
+   "sourceIds": [
+    "mt-chambers"
+   ],
+   "confidence": "secondary"
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "Malta has no inheritance, estate or gift tax. Duty of 5% applies to inherited Maltese property, with lower rates for some homes, and 2% to Maltese company shares.",
+   "sourceIds": [
+    "mt-pwc-other"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "Non-residents generally need a permit and may buy one property, priced at least EUR 174,274 for a flat or maisonette and EUR 300,619 for other property. Designated special areas are outside the one-property limit.",
+   "sourceIds": [
+    "mt-aip"
+   ],
+   "confidence": "primary",
+   "note": "Minimum prices come from a 2024 legal notice and are updated each year, so the current figure may be higher."
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "University of Malta",
+     "rank": 696,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": null,
+   "sourceIds": [
+    "mt-um-qs"
+   ],
+   "confidence": "secondary",
+   "note": "The rank is from the university's own news page. Verdala International School's 2026-27 fees are only in a file that could not be read."
+  },
+  "watchOuts": [
+   "A non-domiciled couple with EUR 35,000 or more of foreign income kept outside Malta pays at least EUR 5,000 a year in tax.",
+   "The wider tax bands for families with children need an EU or EEA national spouse or long-term residence in Malta.",
+   "Bringing foreign income into Malta makes it taxable, so spending needs funded from abroad affect the tax.",
+   "Treaty relief from Australian tax covers only income that Malta taxes when it is brought in."
+  ],
+  "pendingChanges": [
+   {
+    "change": "The Individual Tax Programme replaces the Global Residence Programme and three related schemes, with the main minimum tax rising from EUR 15,000 to EUR 35,000 a year. Applications made by 31 December 2026 keep the earlier terms until 31 December 2031.",
+    "effective": "2027-01-01",
+    "status": "enacted",
+    "sourceIds": [
+     "mt-pwc-itp",
+     "mt-deloitte-itp"
+    ]
+   },
+   {
+    "change": "A further widening of the tax bands for families with children is planned for 2028, and separate returns for spouses are to become the default.",
+    "effective": "2028",
+    "status": "announced",
+    "sourceIds": [
+     "mt-kpmg-budget27"
+    ]
+   }
+  ],
+  "notModelled": [
+   "EUR 5,000 minimum tax for non-domiciled residents",
+   "Child tax bands for EU families and long-term residents",
+   "First-year exemption for nomad permit holders",
+   "Tax credits, allowances and school fee deductions",
+   "Final withholding rates on Maltese rent, interest and property sales"
+  ],
+  "coupleFiling": "elective"
+ }
+}

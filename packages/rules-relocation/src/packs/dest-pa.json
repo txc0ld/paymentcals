@@ -1,0 +1,503 @@
+{
+ "rulePackId": "dest-pa-2026",
+ "jurisdiction": "PA",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "pa-pwc-income",
+   "authority": "PwC",
+   "title": "Panama: Individual, Taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/panama/individual/taxes-on-personal-income",
+   "jurisdiction": "PA",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:26:37+08:00",
+   "publicationDate": "2026-08-04"
+  },
+  {
+   "sourceId": "pa-pwc-other",
+   "authority": "PwC",
+   "title": "Panama: Individual, Other taxes",
+   "url": "https://taxsummaries.pwc.com/panama/individual/other-taxes",
+   "jurisdiction": "PA",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "pa-pwc-residence",
+   "authority": "PwC",
+   "title": "Panama: Individual, Residence",
+   "url": "https://taxsummaries.pwc.com/panama/individual/residence",
+   "jurisdiction": "PA",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "pa-pwc-deductions",
+   "authority": "PwC",
+   "title": "Panama: Individual, Deductions",
+   "url": "https://taxsummaries.pwc.com/panama/individual/deductions",
+   "jurisdiction": "PA",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "pa-issa",
+   "authority": "International Social Security Association",
+   "title": "Panama country profile",
+   "url": "https://www.issa.int/sites/default/files/documents/2026-09/Panama.pdf",
+   "jurisdiction": "PA",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:26:37+08:00",
+   "notes": "Position as of 1 July 2025"
+  },
+  {
+   "sourceId": "pa-ley-526",
+   "authority": "Gaceta Oficial de Panama",
+   "title": "Ley 526 of 28 May 2026 (foreign passive income of multinational group entities)",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/05/30534_B/102942.pdf",
+   "jurisdiction": "PA",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:26:37+08:00",
+   "publicationDate": "2026-05-28"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income Tax Treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "au-treasury-tiea",
+   "authority": "Australian Treasury",
+   "title": "Tax Information Exchange Agreements",
+   "url": "https://treasury.gov.au/tax-treaties/tax-information-exchange-agreements",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "pa-deloitte",
+   "authority": "Deloitte",
+   "title": "Panama Highlights 2026",
+   "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-panamahighlights-2026.pdf",
+   "jurisdiction": "PA",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "pa-pwc-db",
+   "authority": "PwC",
+   "title": "Doing Business in Panama 2026",
+   "url": "https://www.pwc.com/ia/es/publicaciones/assets/doing-business/Doing-Business-2026/PANAMA-DB-ENG25.pdf",
+   "jurisdiction": "PA",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "pa-snm-paises",
+   "authority": "Servicio Nacional de Migracion",
+   "title": "Residence for nationals of specific countries: requirements",
+   "url": "https://www.migracion.gob.pa/wp-content/uploads/02-PAISES-ESPECIFICOS.pdf",
+   "jurisdiction": "PA",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "pa-decreto-226",
+   "authority": "Embassy of Panama (United States)",
+   "title": "Executive Decree 226 of 20 July 2021",
+   "url": "https://static1.squarespace.com/static/5ab93a9a0dbda396c09c62b0/t/60ff2c2023eed66c2753eee5/1627335712176/Decreto+226+de+20+de+Julio+de+2021.pdf",
+   "jurisdiction": "PA",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:30:00+08:00",
+   "publicationDate": "2021-07-20",
+   "notes": "File reached from the embassy website"
+  },
+  {
+   "sourceId": "pa-snm-jubilado",
+   "authority": "Servicio Nacional de Migracion",
+   "title": "Retiree and pensioner residence: requirements",
+   "url": "https://www.migracion.gob.pa/wp-content/uploads/02-JUBILADO-PENSIONADO.pdf",
+   "jurisdiction": "PA",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "pa-imi-decree17",
+   "authority": "IMI Daily",
+   "title": "Panama raises investor visa property minimum",
+   "url": "https://www.imidaily.com/program-updates/panama-raises-investor-visa-property-minimum-to-us500000-with-a-us300000-carve-out/",
+   "jurisdiction": "PA",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:30:00+08:00",
+   "notes": "Trade news summary of Executive Decree 17 of 8 September 2026. The decree text itself could not be read."
+  },
+  {
+   "sourceId": "pa-estrella-decree17",
+   "authority": "La Estrella de Panama",
+   "title": "Panama modifies the qualified investor regime",
+   "url": "https://www.laestrella.com.pa/economia/panama-modifica-regimen-de-inversionista-calificado-para-atraer-mas-inversion-en-bienes-raices-FP25914221",
+   "jurisdiction": "PA",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:30:00+08:00",
+   "notes": "Newspaper report, used to cross-check the amounts"
+  },
+  {
+   "sourceId": "pa-constitution",
+   "authority": "Justia Panama",
+   "title": "Constitution of Panama, Title II",
+   "url": "https://panama.justia.com/federales/constitucion-politica-de-la-republica-de-panama/titulo-ii/",
+   "jurisdiction": "PA",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "pa-irb-pr",
+   "authority": "Immigration and Refugee Board of Canada (via ecoi.net)",
+   "title": "Panama: permanent residence",
+   "url": "https://www.ecoi.net/en/document/2021334.html",
+   "jurisdiction": "PA",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:30:00+08:00",
+   "notes": "Dated September 2019"
+  },
+  {
+   "sourceId": "pa-isp",
+   "authority": "International School of Panama",
+   "title": "Tuition school year 26-27",
+   "url": "https://isp.edu.pa/tuition-amp-fees/tuition-sy-26-27/",
+   "jurisdiction": "PA",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T06:20:00+08:00"
+  },
+  {
+   "sourceId": "pa-estrella-qs",
+   "authority": "La Estrella de Panama",
+   "title": "UTP in the QS World University Rankings 2027",
+   "url": "https://www.laestrella.com.pa/panama/nacional/utp-unica-universidad-de-panama-en-el-ranking-mundial-qs-2027-AB23888019",
+   "jurisdiction": "PA",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T06:20:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "pa",
+  "name": "Panama",
+  "region": "americas",
+  "referencePlace": "Panama City",
+  "currency": "USD",
+  "taxYear": {
+   "label": "2026",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "territorial",
+   "summary": "Individuals are taxed on Panama-source income only. Income earned outside Panama falls outside personal income tax.",
+   "sourceIds": [
+    "pa-pwc-income",
+    "pa-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Income tax",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "11000",
+       "rate": "0"
+      },
+      {
+       "over": "11000",
+       "upTo": "50000",
+       "rate": "0.15"
+      },
+      {
+       "over": "50000",
+       "upTo": null,
+       "rate": "0.25"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "pa-pwc-income",
+    "pa-pwc-deductions",
+    "pa-deloitte"
+   ],
+   "confidence": "secondary",
+   "note": "No local income taxes. A USD 800 exemption for a married person is not in the layers."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Social security (CSS)",
+     "rate": "0.0975",
+     "floor": "0",
+     "ceiling": null
+    },
+    {
+     "name": "Educational insurance",
+     "rate": "0.0125",
+     "floor": "0",
+     "ceiling": null
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "pa-pwc-other",
+    "pa-issa",
+    "pa-deloitte"
+   ],
+   "confidence": "secondary",
+   "note": "The PwC and Deloitte lists of personal deductions do not include employee social security or educational insurance, so no deduction is assumed. No page states outright that they are not deductible. The 13th-month payment has a lower pension rate (7.25% instead of 9.25%), not modelled."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "exempt"
+   },
+   "foreignInterest": {
+    "kind": "exempt"
+   },
+   "foreignRent": {
+    "kind": "exempt"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "pa-pwc-income",
+    "pa-deloitte"
+   ],
+   "confidence": "secondary",
+   "note": "Follows from the territorial rule that only Panama-source income is taxed. The pages do not list each type of foreign investment income separately. Gains on Panama securities are taxed at 10%."
+  },
+  "creditsForeignTax": false,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "There is no net wealth tax.",
+   "sourceIds": [
+    "pa-pwc-other",
+    "pa-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [],
+  "taxResidence": {
+   "summary": "A person is tax resident after more than 183 days in Panama in the current or previous calendar year, or by holding permanent residence.",
+   "dayCount": 183,
+   "sourceIds": [
+    "pa-deloitte",
+    "pa-pwc-residence"
+   ],
+   "confidence": "secondary",
+   "note": "The centre of family and economic interests can also count. Residence does not bring foreign income into tax."
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "There is no income tax treaty between Australia and Panama, and Panama is not on the Treasury list of tax information exchange agreements.",
+   "sourceIds": [
+    "au-treasury-treaties",
+    "au-treasury-tiea"
+   ],
+   "confidence": "primary"
+  },
+  "routes": [
+   {
+    "id": "friendly-nations-work",
+    "name": "Friendly Nations residence, local job",
+    "summary": "A two-year provisional residence permit for nationals of listed countries, including Australia, who have a job in Panama. Permanent residence can be requested after that.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "1050",
+     "currency": "USD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "pa-snm-paises",
+     "pa-decreto-226"
+    ],
+    "confidence": "primary",
+    "note": "Needs an employer letter and a work permit application to the labour ministry. The fee is US$250 plus US$800 for one applicant. The amount for a spouse or child was not read."
+   },
+   {
+    "id": "friendly-nations-capital",
+    "name": "Friendly Nations residence, property or deposit",
+    "summary": "The same two-year provisional permit, based on Panama property worth at least US$200,000 or a three-year bank deposit of US$200,000.",
+    "localWork": "conditional",
+    "minimumCapital": {
+     "amount": "200000",
+     "currency": "USD"
+    },
+    "governmentFees": {
+     "amount": "1050",
+     "currency": "USD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "pa-snm-paises",
+     "pa-decreto-226"
+    ],
+    "confidence": "primary",
+    "note": "The property can be financed by a local bank. The fee is for one applicant. Working in Panama needs a separate work permit."
+   },
+   {
+    "id": "qualified-investor",
+    "name": "Qualified investor permanent residence",
+    "summary": "Permanent residence for an investment held for five years. The minimum is US$300,000 for new property bought from a developer and US$500,000 for resale property or securities.",
+    "localWork": "conditional",
+    "minimumCapital": {
+     "amount": "300000",
+     "currency": "USD"
+    },
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "pa-imi-decree17",
+     "pa-estrella-decree17"
+    ],
+    "confidence": "secondary",
+    "note": "Amounts are from press summaries of Executive Decree 17 of 8 September 2026. The decree text was not readable. Deposits need US$500,000 at a state bank or US$750,000 at a private bank. Government fees and work rights were not confirmed."
+   },
+   {
+    "id": "pensionado",
+    "name": "Retiree or pensioner residence",
+    "summary": "Residence without an end date for people with a lifetime pension of at least US$1,000 a month. Each dependant adds US$250 a month.",
+    "localWork": "conditional",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": {
+     "amount": "12000",
+     "currency": "USD"
+    },
+    "basis": "income",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "pa-snm-jubilado"
+    ],
+    "confidence": "primary",
+    "note": "Income is US$1,000 a month times 12, for one person. It falls to US$750 a month with Panama property worth over US$100,000. The pension must be for life. Fees and work rights were not on the page."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 2,
+   "yearsToCitizenshipMin": 5,
+   "yearsToCitizenshipMax": 5,
+   "dualCitizenship": "renounce",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Friendly Nations residents can request permanent residence after two years. Naturalisation takes five years of continuous residence, or three with a Panamanian spouse or child.",
+   "sourceIds": [
+    "pa-snm-paises",
+    "pa-constitution",
+    "pa-irb-pr"
+   ],
+   "confidence": "primary",
+   "note": "The Constitution asks applicants to renounce their earlier nationality and to show Spanish and basic civics knowledge. Whether the five years run from the provisional or the permanent permit was not confirmed. Permanent residence can be lost after more than two years outside Panama. Military service was not checked."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "There is no exit tax.",
+   "sourceIds": [
+    "pa-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "There are no inheritance, estate or gift taxes.",
+   "sourceIds": [
+    "pa-pwc-other",
+    "pa-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "A main home is free of annual property tax up to US$120,000 of value, then taxed at 0.5% to US$700,000 and 0.7% above. Other property is taxed at up to 1%, and a 2% transfer tax applies on sale.",
+   "sourceIds": [
+    "pa-pwc-db",
+    "pa-deloitte"
+   ],
+   "confidence": "secondary",
+   "note": "Limits on foreign ownership, such as land near borders, were not confirmed."
+  },
+  "education": {
+   "universities": [],
+   "schoolFee": {
+    "school": "International School of Panama",
+    "low": "17092",
+    "high": "19328",
+    "currency": "USD",
+    "schoolYear": "2026-2027"
+   },
+   "sourceIds": [
+    "pa-isp",
+    "pa-estrella-qs"
+   ],
+   "confidence": "secondary",
+   "note": "Fees are the school's own annual tuition for grades 6 to 12. The only ranked local university, Universidad Tecnologica de Panama, sits in the open 1401+ band of the QS World University Rankings 2027, so no exact rank is listed."
+  },
+  "watchOuts": [
+   "Work done in Panama is Panama-source income, even where the employer is overseas; the territorial rule covers income earned outside Panama.",
+   "Employee social contributions total 11% of pay with no upper limit.",
+   "The Constitution asks people who become Panamanian by naturalisation to renounce their earlier nationality.",
+   "Permanent residence can be lost after more than two years outside Panama."
+  ],
+  "pendingChanges": [
+   {
+    "change": "Foreign passive income of multinational group entities without enough substance in Panama is taxed at 15%. The law is directed at entities in those groups, not at individuals.",
+    "effective": "Fiscal year 2027",
+    "status": "enacted",
+    "sourceIds": [
+     "pa-ley-526"
+    ]
+   }
+  ],
+  "notModelled": [
+   "USD 800 exemption for a married person",
+   "Deductions for mortgage interest, medical, education and retirement contributions",
+   "Separate tax rates on representation allowances",
+   "Lower pension rate on the 13th-month payment",
+   "Property and transfer taxes"
+  ],
+  "coupleFiling": "elective"
+ }
+}

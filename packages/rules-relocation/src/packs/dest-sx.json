@@ -1,0 +1,529 @@
+{
+ "rulePackId": "dest-sx-2026",
+ "jurisdiction": "SX",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "sx-income-table-2026",
+   "authority": "Government of Sint Maarten",
+   "title": "AB 2026, no. 11, Bijlage I: Tabel inkomstenbelasting 2026",
+   "url": "https://www.sintmaartengov.org/Documents/Income%20Tax%20Forms/AB%202026,%20no.%2011%20Bijlage%20I%20TABEL%20INKOMSTENBELASTING%202026.pdf",
+   "jurisdiction": "SX",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "sx-wage-table-2026",
+   "authority": "Government of Sint Maarten",
+   "title": "AB 2026, no. 11, Bijlage II: Tabel loonbelasting 2026",
+   "url": "https://www.sintmaartengov.org/Documents/Official%20Publications/AB%202026,%20no.%2011%20Bijlage%20II%20TABEL%20LOONBELASTING%202026.pdf",
+   "jurisdiction": "SX",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:26:37+08:00",
+   "notes": "First 100,000 characters read"
+  },
+  {
+   "sourceId": "sx-income-tax-law",
+   "authority": "Overheid.nl, Lokale regelgeving",
+   "title": "Landsverordening op de inkomstenbelasting (Sint Maarten)",
+   "url": "https://lokaleregelgeving.overheid.nl/CVDR697503",
+   "jurisdiction": "SX",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:26:37+08:00",
+   "notes": "Text version dated 18 January 2023"
+  },
+  {
+   "sourceId": "sx-deloitte-2026",
+   "authority": "Deloitte",
+   "title": "Sint Maarten Highlights 2026",
+   "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-sintmaartenhighlights-2026.pdf",
+   "jurisdiction": "SX",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "sx-celery-2026",
+   "authority": "Celery Payroll",
+   "title": "Taxes and social premiums 2026",
+   "url": "https://www.celerypayroll.com/en/?p=23993",
+   "jurisdiction": "SX",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:26:37+08:00",
+   "notes": "Payroll software provider; used for the 2026 AOV/AWW ceiling"
+  },
+  {
+   "sourceId": "sx-szv-2023",
+   "authority": "SZV (copy hosted by Celery Payroll)",
+   "title": "SZV Wage Limits Premium 2023",
+   "url": "https://www.celerypayroll.com/wp-content/uploads/2024/04/SZV-Wage-Limits-Premium_2023.pdf",
+   "jurisdiction": "SX",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "sx-herald-zv",
+   "authority": "The Daily Herald",
+   "title": "ZV Threshold Increase: Legal Insights",
+   "url": "https://thedailyherald.sx/supplements/weekender/zv-threshold-increase-legal-insights",
+   "jurisdiction": "SX",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:26:37+08:00",
+   "publicationDate": "2022-08-05"
+  },
+  {
+   "sourceId": "sx-melo",
+   "authority": "Advokatfirmaet Melo",
+   "title": "Tax in St. Maarten",
+   "url": "https://melo.no/en/om-advokatfirmaet-melo/kompetanse/skatt/skatt-i-ulike-land/skatt-pa-sint-maarten",
+   "jurisdiction": "SX",
+   "domain": "wealth",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "sx-permit-list-2025",
+   "authority": "Government of Sint Maarten",
+   "title": "Approved requirement list 2025 (residence permits)",
+   "url": "https://www.sintmaartengov.org/Ministries/Departments/Documents/Approved%20requirement%20list%202025.%20FINAL.pdf",
+   "jurisdiction": "SX",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "sx-investor-permit",
+   "authority": "Government of Sint Maarten",
+   "title": "First Time Investor Permit",
+   "url": "https://www.sintmaartengov.org/services/Pages/First-Time-Investor-Permit.aspx",
+   "jurisdiction": "SX",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "sx-employee-permit",
+   "authority": "Government of Sint Maarten",
+   "title": "First Time Employee Permit",
+   "url": "https://www.sintmaartengov.org/services/pages/First-Time-Employee-Permit.aspx",
+   "jurisdiction": "SX",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "sx-employment-permit",
+   "authority": "Government of Sint Maarten",
+   "title": "Employment Permit (New)",
+   "url": "https://www.sintmaartengov.org/services/pages/Employment-Permit-New.aspx",
+   "jurisdiction": "SX",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "sx-natex-2026",
+   "authority": "Government of Sint Maarten",
+   "title": "Information booklet NATEX (version 2026)",
+   "url": "https://www.sintmaartengov.org/Ministries/Departments/Brochures%20and%20Forms/Information%20booklet%20NATEX%20%28version%202026%29.pdf",
+   "jurisdiction": "SX",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "sx-ind-caribbean",
+   "authority": "Immigration and Naturalisation Service (Netherlands)",
+   "title": "Becoming a Dutch national in the Caribbean part of the Kingdom",
+   "url": "https://ind.nl/en/dutch-citizenship/becoming-a-dutch-national-in-the-caribbean-part-of-the-kingdom",
+   "jurisdiction": "NL",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "sx-inheritance-law",
+   "authority": "Overheid.nl, Lokale regelgeving",
+   "title": "Successiebelastingverordening (Sint Maarten)",
+   "url": "https://lokaleregelgeving.overheid.nl/CVDR448833",
+   "jurisdiction": "SX",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "sx-abolish-2026",
+   "authority": "Government of Sint Maarten",
+   "title": "Minister of Finance pushes to abolish inheritance and land taxes",
+   "url": "https://www.sintmaartengov.org/news/Pages/Honorable-Minister-of-Finance-Ms-Marinka-Gumbs-Pushes-to-Abolish-Inheritance-and-Land-taxes.aspx",
+   "jurisdiction": "SX",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T04:26:37+08:00",
+   "publicationDate": "2026-02-12"
+  },
+  {
+   "sourceId": "sx-implementation-2026",
+   "authority": "Senate of the Netherlands (published copy)",
+   "title": "Implementation agenda, Sint Maarten",
+   "url": "https://www.eerstekamer.nl/overig/20261204/implementation_agenda_and/document3/f=/vn3ak79lb6qn_opgemaakt.pdf",
+   "jurisdiction": "SX",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:26:37+08:00",
+   "notes": "First 100,000 characters read"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income Tax Treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  },
+  {
+   "sourceId": "au-treasury-tiea",
+   "authority": "Australian Treasury",
+   "title": "Tax Information Exchange Agreements",
+   "url": "https://treasury.gov.au/tax-treaties/tax-information-exchange-agreements",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:26:37+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "sx",
+  "name": "Sint Maarten",
+  "region": "americas",
+  "referencePlace": "Philipsburg",
+  "currency": "XCG",
+  "taxYear": {
+   "label": "2026",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "worldwide",
+   "summary": "Residents are taxed on worldwide income. Non-residents are taxed on Sint Maarten income only.",
+   "sourceIds": [
+    "sx-deloitte-2026"
+   ],
+   "confidence": "secondary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Income tax",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "36576",
+       "rate": "0.125"
+      },
+      {
+       "over": "36576",
+       "upTo": "54864",
+       "rate": "0.2"
+      },
+      {
+       "over": "54864",
+       "upTo": "76200",
+       "rate": "0.2625"
+      },
+      {
+       "over": "76200",
+       "upTo": "114297",
+       "rate": "0.3375"
+      },
+      {
+       "over": "114297",
+       "upTo": "161540",
+       "rate": "0.4"
+      },
+      {
+       "over": "161540",
+       "upTo": null,
+       "rate": "0.475"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "2381"
+    }
+   ],
+   "coupleLayers": null,
+   "employmentDeduction": {
+    "rate": "0",
+    "minimum": "500",
+    "maximum": "500"
+   },
+   "sourceIds": [
+    "sx-income-table-2026",
+    "sx-wage-table-2026"
+   ],
+   "confidence": "primary",
+   "note": "Rates include the surtax. The credit is the basic allowance of XCG 2,381. The flat XCG 500 work-cost deduction is 12 times the XCG 41.67 in the official wage example. No tax is levied at taxable income of XCG 27,281.28 or less, which the layers do not show."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Old age and survivors insurance (AOV/AWW)",
+     "rate": "0.065",
+     "floor": "0",
+     "ceiling": "132824.35"
+    },
+    {
+     "name": "Sickness insurance (ZV)",
+     "rate": "0.042",
+     "floor": "0",
+     "ceiling": "120000"
+    }
+   ],
+   "deductibleFromIncomeTax": true,
+   "sourceIds": [
+    "sx-wage-table-2026",
+    "sx-celery-2026",
+    "sx-szv-2023",
+    "sx-herald-zv",
+    "sx-income-tax-law"
+   ],
+   "confidence": "secondary",
+   "note": "ZV figures date from 2022 and 2023 and were not confirmed for 2026. ZV is compulsory only for pay under XCG 120,000; above that no premium is due, but the estimate charges it up to the ceiling, overstating it by up to XCG 5,040. AOV/AWW is deductible; the ZV deduction was not confirmed."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignInterest": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignRent": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "sx-income-tax-law",
+    "sx-deloitte-2026"
+   ],
+   "confidence": "secondary",
+   "note": "Gains on private share holdings are exempt, except holdings of 5% or more. The law text read is the version of 18 January 2023."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "There is no net wealth tax.",
+   "sourceIds": [
+    "sx-melo"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [
+   {
+    "id": "pensionado",
+    "name": "Pensionado regime",
+    "years": null,
+    "eligibility": "Aged 50 or over when registering, after living elsewhere for the previous 60 months. Requires an owner-occupied home that cost at least XCG 450,000 and no local work income.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": {
+      "kind": "flat",
+      "rate": "0.1",
+      "includedShare": "1",
+      "annualExempt": "0"
+     },
+     "foreignInterest": {
+      "kind": "flat",
+      "rate": "0.1",
+      "includedShare": "1",
+      "annualExempt": "0"
+     },
+     "foreignRent": {
+      "kind": "flat",
+      "rate": "0.1",
+      "includedShare": "1",
+      "annualExempt": "0"
+     },
+     "foreignShareGains": null
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "sx-income-tax-law",
+     "sx-deloitte-2026"
+    ],
+    "confidence": "primary",
+    "note": "The 10% rate covers foreign income. From a later year a person may instead pay ordinary rates on a deemed XCG 500,000 of foreign income, not modelled. Coverage of foreign rent was taken from the general wording. Amounts in the law are in guilders, carried over one for one. Law text version of 18 January 2023."
+   }
+  ],
+  "taxResidence": {
+   "summary": "Residence depends on where a person's life is centred. An absence of under a year generally does not end it.",
+   "dayCount": null,
+   "sourceIds": [
+    "sx-income-tax-law",
+    "sx-deloitte-2026"
+   ],
+   "confidence": "primary"
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "There is no income tax treaty with Sint Maarten. The Treasury list has the Netherlands only. A tax information exchange agreement with the former Netherlands Antilles has been in force since 2008.",
+   "sourceIds": [
+    "au-treasury-treaties",
+    "au-treasury-tiea"
+   ],
+   "confidence": "primary",
+   "note": "Sint Maarten is not named on either page. That the 2008 agreement still covers it after the Antilles were dissolved was not confirmed."
+  },
+  "routes": [
+   {
+    "id": "employee",
+    "name": "Employment and residence permit",
+    "summary": "The employer applies for an employment permit, which costs XCG 1,600 for non-management roles or XCG 3,000 for supervisory and management roles. A first residence application is decided while the person is abroad.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "sx-employment-permit",
+     "sx-employee-permit",
+     "sx-permit-list-2025"
+    ],
+    "confidence": "primary",
+    "note": "The residence permit fee is blank on the official page, so total fees are left empty. Permanent residence can be requested after five years of uninterrupted legal residence."
+   },
+   {
+    "id": "investor",
+    "name": "Investor residence permit",
+    "summary": "Requires an investment or property purchase of XCG 900,000 in Sint Maarten, completed within 12 months.",
+    "localWork": "conditional",
+    "minimumCapital": {
+     "amount": "900000",
+     "currency": "XCG"
+    },
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "sx-permit-list-2025",
+     "sx-investor-permit"
+    ],
+    "confidence": "primary",
+    "note": "The 2025 requirement list gives XCG 900,000. A separate government service page still shows a contribution of 50,000 guilders to a crime fund, and which applies was not resolved. Work rights and fees were not confirmed."
+   },
+   {
+    "id": "pensioner-rentier",
+    "name": "Pensioner or rentier residence permit",
+    "summary": "For people living on a pension or other means, shown by a pension letter and bank statements. No minimum amount is published in the requirement list.",
+    "localWork": "no",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "income",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "sx-permit-list-2025"
+    ],
+    "confidence": "primary",
+    "note": "That local work is not allowed was inferred from the category and not stated on the page. Fees were not confirmed."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 5,
+   "yearsToCitizenshipMin": null,
+   "yearsToCitizenshipMax": null,
+   "dualCitizenship": "renounce",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Permanent residence can be requested after five years of uninterrupted legal residence. Naturalisation leads to Dutch nationality, needs a society test plus English and Dutch at A2 level, and involves declaring that the other nationality will be given up.",
+   "sourceIds": [
+    "sx-permit-list-2025",
+    "sx-natex-2026",
+    "sx-ind-caribbean"
+   ],
+   "confidence": "primary",
+   "note": "Not confirmed: the years of residence needed for naturalisation, exceptions to giving up another nationality, military service and minimum presence."
+  },
+  "exitTax": {
+   "applies": true,
+   "summary": "Leaving is treated as a sale of holdings of 5% or more in a company. It does not apply to someone who leaves within eight years of settling and has lived there no more than ten of the last 25 years.",
+   "sourceIds": [
+    "sx-income-tax-law"
+   ],
+   "confidence": "primary",
+   "note": "Portfolio holdings under 5% are not affected. Law text version of 18 January 2023."
+  },
+  "estateTax": {
+   "applies": true,
+   "summary": "The law taxes inheritances and gifts from residents, at 2% to 6% for a spouse or descendants. The government says it is not enforced in practice and has proposed abolishing it.",
+   "sourceIds": [
+    "sx-inheritance-law",
+    "sx-abolish-2026"
+   ],
+   "confidence": "primary"
+  },
+  "propertyForForeigners": {
+   "summary": "The buyer pays a 4% transfer tax. A 0.3% annual land tax is in the law but is not enforced in practice, and its repeal is proposed.",
+   "sourceIds": [
+    "sx-deloitte-2026",
+    "sx-abolish-2026"
+   ],
+   "confidence": "secondary",
+   "note": "Any limits on foreign ownership were not confirmed."
+  },
+  "education": {
+   "universities": [],
+   "schoolFee": null,
+   "sourceIds": [],
+   "confidence": "unverified",
+   "note": "The shared page-fetch budget ran out before a page on this could be opened. University ranks were not confirmed, and no school's own fee page was read."
+  },
+  "watchOuts": [
+   "Sickness insurance is compulsory only for employees paid under XCG 120,000 a year. People paid more fall outside it.",
+   "The 10% pensionado rate is limited to people aged 50 or over with no local work income.",
+   "Residents are taxed on foreign dividends, interest and rent at rates of up to 47.5%."
+  ],
+  "pendingChanges": [
+   {
+    "change": "Repeal of the inheritance and land taxes, which are not enforced in practice.",
+    "effective": "Not set; parliament had not decided at the last report read",
+    "status": "proposed",
+    "sourceIds": [
+     "sx-abolish-2026",
+     "sx-implementation-2026"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Nil tax at taxable income of XCG 27,281.28 or less",
+   "Sole-earner, child and older-person allowances",
+   "Exempt payments under the expatriate rules",
+   "The end of sickness insurance premiums above the pay limit",
+   "Shifting investment income between spouses",
+   "Deductions for mortgage interest, annuities and medical costs",
+   "The deemed-income option for pensionados"
+  ],
+  "coupleFiling": "elective"
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@paymentcalcs/engine-relocation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@paymentcalcs/calculation-core": "workspace:*",
+    "@paymentcalcs/rules-au": "workspace:*",
+    "@paymentcalcs/rules-relocation": "workspace:*",
+    "zod": "4.4.3"
+  }
+}

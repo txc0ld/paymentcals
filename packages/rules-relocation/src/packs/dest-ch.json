@@ -1,0 +1,804 @@
+{
+ "rulePackId": "dest-ch-2026",
+ "jurisdiction": "CH",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "pwc-ch-income",
+   "authority": "PwC",
+   "title": "Switzerland: taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/switzerland/individual/taxes-on-personal-income",
+   "jurisdiction": "CH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:25:00+08:00",
+   "publicationDate": "2026-07-01"
+  },
+  {
+   "sourceId": "pwc-ch-other",
+   "authority": "PwC",
+   "title": "Switzerland: other taxes",
+   "url": "https://taxsummaries.pwc.com/switzerland/individual/other-taxes",
+   "jurisdiction": "CH",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:25:00+08:00"
+  },
+  {
+   "sourceId": "pwc-ch-det",
+   "authority": "PwC",
+   "title": "Switzerland: income determination",
+   "url": "https://taxsummaries.pwc.com/switzerland/individual/income-determination",
+   "jurisdiction": "CH",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:25:00+08:00"
+  },
+  {
+   "sourceId": "pwc-ch-res",
+   "authority": "PwC",
+   "title": "Switzerland: residence",
+   "url": "https://taxsummaries.pwc.com/switzerland/individual/residence",
+   "jurisdiction": "CH",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:25:00+08:00"
+  },
+  {
+   "sourceId": "estv-58c-2026",
+   "authority": "Swiss Federal Tax Administration",
+   "title": "Form 58c: direct federal tax tariffs 2026",
+   "url": "https://www.estv.admin.ch/dam/de/sd-web/gnde9CmEsalK/dbst-tairfe-58c-2026-dfi.pdf",
+   "jurisdiction": "CH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:25:00+08:00",
+   "publicationDate": "2026-01-06"
+  },
+  {
+   "sourceId": "estv-2027",
+   "authority": "Swiss Federal Tax Administration",
+   "title": "Circular: direct federal tax tariffs and deductions, tax year 2027",
+   "url": "https://www.estv.admin.ch/dam/de/sd-web/sqbIsYvx0tZg/2-220-D-2026-de.pdf",
+   "jurisdiction": "CH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:25:00+08:00",
+   "publicationDate": "2026-09-22"
+  },
+  {
+   "sourceId": "estv-individual",
+   "authority": "Swiss Federal Tax Administration",
+   "title": "Effects of individual taxation",
+   "url": "https://www.estv.admin.ch/de/auswirkungen-individualbesteuerung",
+   "jurisdiction": "CH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:25:00+08:00",
+   "notes": "Copy read predates the vote of 8 March 2026."
+  },
+  {
+   "sourceId": "zg-kb-2025",
+   "authority": "Swiss Federal Tax Administration",
+   "title": "Zug cantonal tax parameters, tax period 2025",
+   "url": "https://www.estv2.admin.ch/stp/kb/zg-de.pdf",
+   "jurisdiction": "CH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:25:00+08:00"
+  },
+  {
+   "sourceId": "zg-guide-2025",
+   "authority": "Canton of Zug tax administration",
+   "title": "Guide to the 2025 tax return",
+   "url": "https://cdn.zg.ch/dam/jcr:17c572af-908f-43a5-96b0-0fd25983f924/Wegleitung_2025_StKtZug_A4_20251119.pdf",
+   "jurisdiction": "CH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:25:00+08:00"
+  },
+  {
+   "sourceId": "zg-single",
+   "authority": "Canton of Zug tax administration",
+   "title": "Basic tariff 2001 to 2026",
+   "url": "https://cdn.zg.ch/dam/jcr:96c7eef4-eb2f-4f8a-a4c4-dad209249598/Grundtarif%202001%20bis%202026.pdf",
+   "jurisdiction": "CH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:25:00+08:00"
+  },
+  {
+   "sourceId": "zg-married",
+   "authority": "Canton of Zug tax administration",
+   "title": "Multi-person tariff 2001 to 2026",
+   "url": "https://cdn.zg.ch/dam/jcr:88fe7bb7-e1c0-4cf5-bf67-b2ccc633caae/Mehrpersonentarif%202001%20bis%202026.pdf",
+   "jurisdiction": "CH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:25:00+08:00"
+  },
+  {
+   "sourceId": "zg-multipliers",
+   "authority": "Canton of Zug tax administration",
+   "title": "Tax multipliers for individuals 2026",
+   "url": "https://cdn.zg.ch/dam/jcr:24fb8832-3383-4718-9a48-9461bc7501fc/Steuerf%C3%BCsse%202026_effektiv%2021.1.26.pdf",
+   "jurisdiction": "CH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:25:00+08:00",
+   "publicationDate": "2026-01-21"
+  },
+  {
+   "sourceId": "zg-vote",
+   "authority": "Canton of Zug",
+   "title": "Tax law amendment approved",
+   "url": "https://zg.ch/de/news/2025/November/steuergesetzaenderung-mehrwert-fuer-alle-angenommen",
+   "jurisdiction": "CH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:25:00+08:00",
+   "publicationDate": "2025-11-30"
+  },
+  {
+   "sourceId": "kpmg-ch-social",
+   "authority": "KPMG Switzerland",
+   "title": "Social security factsheet 2027",
+   "url": "https://assets.kpmg.com/content/dam/kpmgsites/ch/pdf/aps-social-security-factsheet-2027-de.pdf.coredownload.inline.pdf",
+   "jurisdiction": "CH",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:25:00+08:00"
+  },
+  {
+   "sourceId": "kpmg-ch-lump",
+   "authority": "KPMG Switzerland",
+   "title": "Lump-sum taxation",
+   "url": "https://kpmg.com/ch/en/insights/taxes/lump-sum-taxation.html",
+   "jurisdiction": "CH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:25:00+08:00"
+  },
+  {
+   "sourceId": "sem-faq",
+   "authority": "Swiss State Secretariat for Migration",
+   "title": "Non-EU/EFTA nationals: work questions",
+   "url": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html",
+   "jurisdiction": "CH",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:25:00+08:00"
+  },
+  {
+   "sourceId": "sem-quota-2027",
+   "authority": "Swiss State Secretariat for Migration",
+   "title": "Third-country quotas for 2027",
+   "url": "https://www.sem.admin.ch/en/newnsb/dvHGtzzJ-yR0",
+   "jurisdiction": "CH",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:25:00+08:00",
+   "publicationDate": "2026-11-25"
+  },
+  {
+   "sourceId": "tsy-ch-treaty",
+   "authority": "Australian Treasury",
+   "title": "Convention between Australia and Switzerland (2013), text",
+   "url": "https://treasury.gov.au/sites/default/files/2019-03/SwissDTA.pdf",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:25:00+08:00"
+  },
+  {
+   "sourceId": "tsy-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:25:00+08:00",
+   "notes": "The copy read shows no last-updated date."
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "ch",
+  "name": "Switzerland",
+  "region": "europe",
+  "referencePlace": "Zug",
+  "currency": "CHF",
+  "taxYear": {
+   "label": "2026",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "worldwide",
+   "summary": "Residents are taxed on worldwide income and wealth by the federation, the canton and the municipality. Foreign real estate is left out of the base and only affects the rate.",
+   "sourceIds": [
+    "pwc-ch-res",
+    "pwc-ch-det",
+    "pwc-ch-other"
+   ],
+   "confidence": "secondary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Federal income tax",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "15200",
+       "rate": "0"
+      },
+      {
+       "over": "15200",
+       "upTo": "33200",
+       "rate": "0.0077"
+      },
+      {
+       "over": "33200",
+       "upTo": "43500",
+       "rate": "0.0088"
+      },
+      {
+       "over": "43500",
+       "upTo": "58000",
+       "rate": "0.0264"
+      },
+      {
+       "over": "58000",
+       "upTo": "76200",
+       "rate": "0.0297"
+      },
+      {
+       "over": "76200",
+       "upTo": "82100",
+       "rate": "0.0594"
+      },
+      {
+       "over": "82100",
+       "upTo": "108900",
+       "rate": "0.066"
+      },
+      {
+       "over": "108900",
+       "upTo": "141500",
+       "rate": "0.088"
+      },
+      {
+       "over": "141500",
+       "upTo": "185100",
+       "rate": "0.11"
+      },
+      {
+       "over": "185100",
+       "upTo": "793900",
+       "rate": "0.132"
+      },
+      {
+       "over": "793900",
+       "upTo": null,
+       "rate": "0.115"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    },
+    {
+     "name": "Zug cantonal and municipal income tax",
+     "allowance": "12000",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "1100",
+       "rate": "0.005"
+      },
+      {
+       "over": "1100",
+       "upTo": "3300",
+       "rate": "0.01"
+      },
+      {
+       "over": "3300",
+       "upTo": "6100",
+       "rate": "0.02"
+      },
+      {
+       "over": "6100",
+       "upTo": "10100",
+       "rate": "0.03"
+      },
+      {
+       "over": "10100",
+       "upTo": "15300",
+       "rate": "0.0325"
+      },
+      {
+       "over": "15300",
+       "upTo": "21100",
+       "rate": "0.035"
+      },
+      {
+       "over": "21100",
+       "upTo": "26900",
+       "rate": "0.04"
+      },
+      {
+       "over": "26900",
+       "upTo": "34900",
+       "rate": "0.045"
+      },
+      {
+       "over": "34900",
+       "upTo": "59700",
+       "rate": "0.055"
+      },
+      {
+       "over": "59700",
+       "upTo": "74700",
+       "rate": "0.065"
+      },
+      {
+       "over": "74700",
+       "upTo": "94800",
+       "rate": "0.08"
+      },
+      {
+       "over": "94800",
+       "upTo": "120100",
+       "rate": "0.1"
+      },
+      {
+       "over": "120100",
+       "upTo": "149900",
+       "rate": "0.09"
+      },
+      {
+       "over": "149900",
+       "upTo": null,
+       "rate": "0.08"
+      }
+     ],
+     "multiplier": "1.3",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": [
+    {
+     "name": "Federal income tax (married)",
+     "allowance": "2800",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "29700",
+       "rate": "0"
+      },
+      {
+       "over": "29700",
+       "upTo": "53400",
+       "rate": "0.01"
+      },
+      {
+       "over": "53400",
+       "upTo": "61300",
+       "rate": "0.02"
+      },
+      {
+       "over": "61300",
+       "upTo": "79100",
+       "rate": "0.03"
+      },
+      {
+       "over": "79100",
+       "upTo": "94900",
+       "rate": "0.04"
+      },
+      {
+       "over": "94900",
+       "upTo": "108700",
+       "rate": "0.05"
+      },
+      {
+       "over": "108700",
+       "upTo": "120600",
+       "rate": "0.06"
+      },
+      {
+       "over": "120600",
+       "upTo": "130500",
+       "rate": "0.07"
+      },
+      {
+       "over": "130500",
+       "upTo": "138400",
+       "rate": "0.08"
+      },
+      {
+       "over": "138400",
+       "upTo": "144300",
+       "rate": "0.09"
+      },
+      {
+       "over": "144300",
+       "upTo": "148300",
+       "rate": "0.1"
+      },
+      {
+       "over": "148300",
+       "upTo": "150400",
+       "rate": "0.11"
+      },
+      {
+       "over": "150400",
+       "upTo": "152400",
+       "rate": "0.12"
+      },
+      {
+       "over": "152400",
+       "upTo": "941300",
+       "rate": "0.13"
+      },
+      {
+       "over": "941300",
+       "upTo": null,
+       "rate": "0.115"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    },
+    {
+     "name": "Zug cantonal and municipal income tax (married)",
+     "allowance": "24000",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "2200",
+       "rate": "0.005"
+      },
+      {
+       "over": "2200",
+       "upTo": "6600",
+       "rate": "0.01"
+      },
+      {
+       "over": "6600",
+       "upTo": "12200",
+       "rate": "0.02"
+      },
+      {
+       "over": "12200",
+       "upTo": "20200",
+       "rate": "0.03"
+      },
+      {
+       "over": "20200",
+       "upTo": "30600",
+       "rate": "0.0325"
+      },
+      {
+       "over": "30600",
+       "upTo": "42200",
+       "rate": "0.035"
+      },
+      {
+       "over": "42200",
+       "upTo": "53800",
+       "rate": "0.04"
+      },
+      {
+       "over": "53800",
+       "upTo": "69800",
+       "rate": "0.045"
+      },
+      {
+       "over": "69800",
+       "upTo": "119400",
+       "rate": "0.055"
+      },
+      {
+       "over": "119400",
+       "upTo": "149400",
+       "rate": "0.065"
+      },
+      {
+       "over": "149400",
+       "upTo": "189600",
+       "rate": "0.08"
+      },
+      {
+       "over": "189600",
+       "upTo": "240200",
+       "rate": "0.1"
+      },
+      {
+       "over": "240200",
+       "upTo": "299800",
+       "rate": "0.09"
+      },
+      {
+       "over": "299800",
+       "upTo": null,
+       "rate": "0.08"
+      }
+     ],
+     "multiplier": "1.3",
+     "credit": "0"
+    }
+   ],
+   "employmentDeduction": null,
+   "sourceIds": [
+    "estv-58c-2026",
+    "pwc-ch-income",
+    "zg-single",
+    "zg-married",
+    "zg-multipliers",
+    "zg-kb-2025",
+    "zg-guide-2025"
+   ],
+   "confidence": "primary",
+   "note": "Multiplier is 78% canton plus 52% city of Zug for 2026, church tax excluded. The personal deductions (12,000 and 24,000) and the 2,800 federal married deduction were read in 2025 documents; the Zug income tax index is unchanged for 2026. The federal married steps at 29,700, 138,400 and 150,400 come from PwC and reconcile with the official base amounts. Geneva has its own tariff and multipliers, which were not read, so these layers do not describe Geneva."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "AHV/IV/EO (old age, disability, income compensation)",
+     "rate": "0.053",
+     "floor": "0",
+     "ceiling": null
+    },
+    {
+     "name": "ALV (unemployment)",
+     "rate": "0.011",
+     "floor": "0",
+     "ceiling": "148200"
+    }
+   ],
+   "deductibleFromIncomeTax": true,
+   "sourceIds": [
+    "kpmg-ch-social",
+    "pwc-ch-other",
+    "zg-guide-2025"
+   ],
+   "confidence": "secondary",
+   "note": "The rates and the 148,200 ceiling were read at KPMG and PwC and are the same for 2026 and 2027. Occupational pension and non-occupational accident premiums are extra and vary by plan."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignInterest": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignRent": {
+    "kind": "exempt"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "pwc-ch-det",
+    "pwc-ch-res",
+    "tsy-ch-treaty"
+   ],
+   "confidence": "secondary",
+   "note": "Foreign rent is exempt but raises the rate on other income, which is not modelled. Share gains are exempt for private investors, not professional dealers. The treatment of interest is inferred from worldwide taxation. Article 22 of the treaty gives credit for Australian withholding tax."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [
+    {
+     "over": "0",
+     "upTo": "254000",
+     "rate": "0.0005525"
+    },
+    {
+     "over": "254000",
+     "upTo": "508000",
+     "rate": "0.001105"
+    },
+    {
+     "over": "508000",
+     "upTo": "762000",
+     "rate": "0.0016575"
+    },
+    {
+     "over": "762000",
+     "upTo": null,
+     "rate": "0.00221"
+    }
+   ],
+   "allowancePerPerson": "204000",
+   "summary": "Zug taxes net wealth each year at up to about 0.22% including the city multiplier, after an allowance of CHF 204,000 per person. Foreign real estate is outside the base.",
+   "sourceIds": [
+    "zg-single",
+    "zg-multipliers",
+    "zg-kb-2025",
+    "zg-guide-2025",
+    "pwc-ch-other"
+   ],
+   "confidence": "primary",
+   "note": "Rates are the 2026 tariff of 0.0425% to 0.17% multiplied by 1.3. Allowances are the 2025 amounts; a couple gets 408,000 and each minor child adds 102,000. Geneva differs: PwC gives a deduction of 82,200 per adult, basic rates from 0.149% to 0.383% and a supplement from 0.00956% to 0.1475% (2025)."
+  },
+  "regimes": [
+   {
+    "id": "lump-sum",
+    "name": "Lump-sum (expenditure-based) taxation",
+    "years": null,
+    "eligibility": "Foreign nationals moving to Switzerland for the first time, or after ten years away, with no paid work in Switzerland. Both spouses must meet the conditions.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": {
+      "kind": "exempt"
+     },
+     "foreignInterest": {
+      "kind": "exempt"
+     },
+     "foreignRent": {
+      "kind": "exempt"
+     },
+     "foreignShareGains": {
+      "kind": "exempt"
+     }
+    },
+    "annualCharge": "83269",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "kpmg-ch-lump",
+     "estv-58c-2026",
+     "zg-married",
+     "zg-multipliers"
+    ],
+    "confidence": "unverified",
+    "note": "KPMG gives a federal minimum base of CHF 434,700 and a floor of seven times annual rent. The charge shown is calculated here from federal and Zug tax for a couple on that base. Not confirmed: the cantonal minimum base in Zug and Geneva, whether Zug sets a higher floor, and the wealth tax component."
+   }
+  ],
+  "taxResidence": {
+   "summary": "Residence starts with a stay of 30 consecutive days with paid work, or 90 consecutive days without it, or on settling in the country.",
+   "dayCount": 90,
+   "sourceIds": [
+    "pwc-ch-res"
+   ],
+   "confidence": "secondary",
+   "note": "The count is 30 days when working in Switzerland."
+  },
+  "treatyWithAustralia": {
+   "status": "in_force",
+   "dividendRate": "0.15",
+   "interestRate": "0.1",
+   "summary": "The 2013 treaty caps Australian tax at 15% on portfolio dividends and 10% on interest. General share gains are taxable only where the seller lives, but Australia keeps the right to tax movable property gains of anyone who was an Australian resident in the year of sale or the four years before it.",
+   "sourceIds": [
+    "tsy-ch-treaty",
+    "tsy-treaties"
+   ],
+   "confidence": "primary",
+   "note": "In force since 14 October 2014. The reservation is in the Protocol to Article 13, so elected (deferred) share gains sold within that period remain within Australian taxing rights."
+  },
+  "routes": [
+   {
+    "id": "work-b",
+    "name": "Residence permit B through a job",
+    "summary": "An employer applies for a qualified worker, showing that no local or EU/EFTA candidate was available. Permits depend on an annual quota.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "sem-faq",
+     "sem-quota-2027"
+    ],
+    "confidence": "primary",
+    "note": "The 2027 quota is 4,500 B permits for third-country workers. The path to a settlement permit and the fees were not confirmed."
+   },
+   {
+    "id": "work-l",
+    "name": "Short-stay permit L through a job",
+    "summary": "A short-term permit under the same employer and quota tests. Changing jobs is allowed only in limited cases.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "sem-faq",
+     "sem-quota-2027"
+    ],
+    "confidence": "primary",
+    "note": "The 2027 quota is 4,000 L permits. The path to longer residence and the fees were not confirmed."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": null,
+   "yearsToCitizenshipMin": null,
+   "yearsToCitizenshipMax": null,
+   "dualCitizenship": "unknown",
+   "languageOrCivicsTest": null,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Settlement and citizenship rules have not been confirmed.",
+   "sourceIds": [],
+   "confidence": "unverified",
+   "note": "Years to permanent residence and citizenship, dual citizenship, tests, military service and presence days are not confirmed. No page confirming this was opened (the shared page-reading budget ran out)."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "No general exit tax on private shares is recorded here, but this has not been confirmed.",
+   "sourceIds": [],
+   "confidence": "unverified",
+   "note": "Absence of an exit tax for individuals is not confirmed. No page confirming this was opened (the shared page-reading budget ran out)."
+  },
+  "estateTax": {
+   "applies": true,
+   "summary": "Inheritance and gift taxes are cantonal. Spouses are exempt everywhere and most cantons also exempt direct descendants.",
+   "sourceIds": [
+    "pwc-ch-other"
+   ],
+   "confidence": "secondary",
+   "note": "Zug's own exemptions were not read."
+  },
+  "propertyForForeigners": {
+   "summary": "Rules on property purchases by foreign nationals have not been confirmed.",
+   "sourceIds": [],
+   "confidence": "unverified",
+   "note": "The federal restrictions on foreign buyers are not confirmed. No page confirming this was opened (the shared page-reading budget ran out)."
+  },
+  "education": {
+   "universities": [],
+   "schoolFee": null,
+   "sourceIds": [],
+   "confidence": "unverified",
+   "note": "University ranks and school fees are not confirmed. No page confirming this was opened (the shared page-reading budget ran out)."
+  },
+  "watchOuts": [
+   "Australia can still tax share gains made within four years after the year of last Australian residence.",
+   "Occupational pension contributions reduce take-home pay and are not in the estimate.",
+   "Gross pay above CHF 120,000 leads to a full tax return on top of tax withheld by the employer."
+  ],
+  "pendingChanges": [
+   {
+    "change": "Federal tax brackets rise slightly for inflation, for example the single threshold moves from CHF 15,200 to CHF 15,300.",
+    "effective": "1 January 2027",
+    "status": "enacted",
+    "sourceIds": [
+     "estv-2027"
+    ]
+   },
+   {
+    "change": "The Zug cantonal multiplier of 78% is temporary and applies for 2026 to 2029.",
+    "effective": "2030",
+    "status": "enacted",
+    "sourceIds": [
+     "zg-vote"
+    ]
+   },
+   {
+    "change": "Separate federal taxation of spouses was passed by parliament and put to a vote on 8 March 2026. The page read predates the vote, so the outcome and start date are not confirmed here.",
+    "effective": "Not confirmed",
+    "status": "announced",
+    "sourceIds": [
+     "estv-individual"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Federal credit of CHF 263 per child and Zug child deductions",
+   "Insurance, commuting, childcare and two-earner deductions",
+   "Church tax",
+   "Occupational pension, accident and health insurance premiums",
+   "Rate effect of foreign real estate",
+   "The flat work-expense deduction (3% of net pay, between CHF 2,000 and CHF 4,000)"
+  ],
+  "coupleFiling": "mandatory"
+ }
+}
