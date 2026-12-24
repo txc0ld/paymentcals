@@ -18,10 +18,12 @@ const nextConfig: NextConfig = {
     "@paymentcalcs/engine-debt",
     "@paymentcalcs/engine-loans",
     "@paymentcalcs/engine-mortgage-ledger",
+    "@paymentcalcs/engine-relocation",
     "@paymentcalcs/engine-savings",
     "@paymentcalcs/financial-solvers",
     "@paymentcalcs/rule-schema",
     "@paymentcalcs/rules-au",
+    "@paymentcalcs/rules-relocation",
     "@paymentcalcs/scenario-schema",
   ],
   // Canonical-host consolidation: every non-canonical production host

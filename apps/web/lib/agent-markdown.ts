@@ -1,5 +1,5 @@
 import { calculatorRegistry, routePath, type RegistryEntry } from "@paymentcalcs/calculator-registry";
-import { allAuRulePacks } from "@paymentcalcs/rules-au";
+import { allRulePacks } from "./all-rule-packs";
 import { calculatorFaqs } from "./calculator-faqs";
 import { calculatorEngineNote } from "./engine-notes";
 import { latestRuleRetrievalDate } from "./rule-freshness";
@@ -94,7 +94,7 @@ function absoluteLinks(markdown: string): string {
 
 function calculatorMarkdown(entry: RegistryEntry): string[] {
   const notes = engineNotesFor(entry);
-  const packs = allAuRulePacks.filter((pack) => entry.rulePackDependencies.includes(pack.domain));
+  const packs = allRulePacks.filter((pack) => entry.rulePackDependencies.includes(pack.domain));
   const latestRetrieval = latestRuleRetrievalDate(entry.id);
   const faqs = calculatorFaqs(entry.id);
   return [
@@ -135,7 +135,7 @@ function calculatorMarkdown(entry: RegistryEntry): string[] {
 
 function methodologyMarkdown(entry: RegistryEntry): string[] {
   const notes = engineNotesFor(entry);
-  const packs = allAuRulePacks.filter((pack) => entry.rulePackDependencies.includes(pack.domain));
+  const packs = allRulePacks.filter((pack) => entry.rulePackDependencies.includes(pack.domain));
   return [
     ...heading(`How the ${entry.displayName} works · ${SITE_NAME}`),
     `This page documents how the [${entry.displayName}](${SITE_URL}${routePath(entry)}) produces its figures: the engines and formulas it runs, the rule packs it reads statutory values from, the official documents those packs cite, and how the engines are verified.`,
@@ -178,7 +178,7 @@ function sourcesMarkdown(): string[] {
     ...heading(`Sources and rule packs · ${SITE_NAME}`),
     "Every statutory value on this site comes from one of these versioned rule packs. Each records the official document it was prepared from: authority, title, URL, retrieval date and content hash.",
   ];
-  for (const pack of allAuRulePacks) {
+  for (const pack of allRulePacks) {
     lines.push("", `## ${pack.rulePackId}`, "", `Status: ${pack.status} · v${pack.rulesVersion} · effective from ${pack.effectiveFrom}`);
     for (const source of pack.sources) {
       lines.push(`- ${source.authority}: [${source.title}](${source.url}) (retrieved ${source.retrievedAt.slice(0, 10)})`);

@@ -1,8 +1,8 @@
-import {
-  type CrossCountryRules,
-  type DestinationRules,
-  type NewcomerRegime,
-  type ResidencyRoute,
+import type {
+  CrossCountryRules,
+  DestinationRules,
+  NewcomerRegime,
+  ResidencyRoute,
 } from "@paymentcalcs/rules-relocation";
 import {
   nonResidentTax,

@@ -71,6 +71,9 @@ importers:
       '@paymentcalcs/engine-property':
         specifier: workspace:*
         version: link:../../packages/engine-property
+      '@paymentcalcs/engine-relocation':
+        specifier: workspace:*
+        version: link:../../packages/engine-relocation
       '@paymentcalcs/engine-savings':
         specifier: workspace:*
         version: link:../../packages/engine-savings
@@ -83,6 +86,9 @@ importers:
       '@paymentcalcs/rules-au':
         specifier: workspace:*
         version: link:../../packages/rules-au
+      '@paymentcalcs/rules-relocation':
+        specifier: workspace:*
+        version: link:../../packages/rules-relocation
       '@paymentcalcs/scenario-schema':
         specifier: workspace:*
         version: link:../../packages/scenario-schema

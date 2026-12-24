@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { calculatorRegistry } from "@paymentcalcs/calculator-registry";
-import { allAuRulePacks } from "@paymentcalcs/rules-au";
+import { allRulePacks } from "../../lib/all-rule-packs";
 
 export const metadata: Metadata = {
   title: "Changelog",
@@ -8,8 +8,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/changelog" },
 };
 
-const ACTIVE_PACKS = allAuRulePacks.filter((pack) => pack.status === "active").length;
-const REVIEW_PACKS = allAuRulePacks.length - ACTIVE_PACKS;
+const ACTIVE_PACKS = allRulePacks.filter((pack) => pack.status === "active").length;
+const REVIEW_PACKS = allRulePacks.length - ACTIVE_PACKS;
 
 /**
  * Release record, newest first. Dates are the day each change shipped to
