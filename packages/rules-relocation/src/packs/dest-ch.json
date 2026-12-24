@@ -187,6 +187,79 @@
    "domain": "treaty",
    "retrievedAt": "2026-12-25T04:25:00+08:00",
    "notes": "The copy read shows no last-updated date."
+  },
+  {
+   "sourceId": "ch-sem-ordinary",
+   "authority": "State Secretariat for Migration",
+   "title": "Ordinary naturalisation",
+   "url": "https://www.sem.admin.ch/sem/en/home/integration-einbuergerung/schweizer-werden/ordentlich.html",
+   "jurisdiction": "CH",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:50:00+08:00"
+  },
+  {
+   "sourceId": "ch-chch-naturalisation",
+   "authority": "Swiss Confederation, cantons and communes",
+   "title": "Naturalisation in Switzerland",
+   "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/naturalisation/",
+   "jurisdiction": "CH",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:50:00+08:00"
+  },
+  {
+   "sourceId": "ch-zh-settlement",
+   "authority": "Canton of Zurich",
+   "title": "Niederlassungsbewilligung",
+   "url": "https://www.zh.ch/de/migration-integration/niederlassungsbewilligung.html",
+   "jurisdiction": "CH",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T06:50:00+08:00"
+  },
+  {
+   "sourceId": "ch-eda-military",
+   "authority": "Federal Department of Foreign Affairs",
+   "title": "Compulsory military service",
+   "url": "https://www.schweiz-kanada.eda.admin.ch/en/compulsory-military-service",
+   "jurisdiction": "CH",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:50:00+08:00"
+  },
+  {
+   "sourceId": "ch-bj-lex-koller",
+   "authority": "Federal Office of Justice",
+   "title": "Questions and answers on buying real estate from abroad",
+   "url": "https://www.bj.admin.ch/en/questions-and-answers",
+   "jurisdiction": "CH",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T06:50:00+08:00"
+  },
+  {
+   "sourceId": "ch-bj-revision",
+   "authority": "Federal Office of Justice",
+   "title": "Revision Lex Koller",
+   "url": "https://www.bj.admin.ch/de/revision-lex-koller",
+   "jurisdiction": "CH",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T06:50:00+08:00"
+  },
+  {
+   "sourceId": "ch-iszl-fees",
+   "authority": "International School of Zug and Luzern",
+   "title": "Tuition and registration fees 2026/27",
+   "url": "https://www.iszl.ch/wp-content/uploads/2026/03/ISZL-EnrolForm-2026-7.pdf",
+   "jurisdiction": "CH",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T06:50:00+08:00"
+  },
+  {
+   "sourceId": "ch-qs-2027",
+   "authority": "Swissinfo, reporting QS",
+   "title": "Switzerland remains a stronghold of top universities",
+   "url": "https://www.swissinfo.ch/eng/various/switzerland-remains-a-stronghold-of-top-universities/91609992",
+   "jurisdiction": "CH",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T06:50:00+08:00",
+   "publicationDate": "2026-06-18"
   }
  ],
  "review": {
@@ -537,7 +610,7 @@
     "zg-guide-2025"
    ],
    "confidence": "primary",
-   "note": "Multiplier is 78% canton plus 52% city of Zug for 2026, church tax excluded. The personal deductions (12,000 and 24,000) and the 2,800 federal married deduction were read in 2025 documents; the Zug income tax index is unchanged for 2026. The federal married steps at 29,700, 138,400 and 150,400 come from PwC and reconcile with the official base amounts. Geneva has its own tariff and multipliers, which were not read, so these layers do not describe Geneva."
+   "note": "Multiplier is 78% canton plus 52% city of Zug for 2026, church tax excluded. The personal deductions (12,000 and 24,000) and the 2,800 federal married deduction were read in 2025 documents; the Zug income tax index is unchanged for 2026. The federal married steps at 29,700, 138,400 and 150,400 come from PwC and reconcile with the official base amounts. Geneva has its own tariff and multipliers, which were not read, so the figures here do not describe Geneva."
   },
   "socialContributions": {
    "items": [
@@ -719,24 +792,29 @@
    }
   ],
   "settlement": {
-   "yearsToPermanentResidence": null,
-   "yearsToCitizenshipMin": null,
+   "yearsToPermanentResidence": 10,
+   "yearsToCitizenshipMin": 10,
    "yearsToCitizenshipMax": null,
-   "dualCitizenship": "unknown",
-   "languageOrCivicsTest": null,
-   "militaryService": null,
+   "dualCitizenship": "allowed",
+   "languageOrCivicsTest": true,
+   "militaryService": true,
    "daysPerYearToKeepStatus": null,
-   "summary": "Settlement and citizenship rules have not been confirmed.",
-   "sourceIds": [],
-   "confidence": "unverified",
-   "note": "Years to permanent residence and citizenship, dual citizenship, tests, military service and presence days are not confirmed. No page confirming this was opened (the shared page-reading budget ran out)."
+   "summary": "A settlement permit normally takes 10 years, or five for nationals of countries with a settlement agreement. Ordinary citizenship needs 10 years in Switzerland and a settlement permit.",
+   "sourceIds": [
+    "ch-sem-ordinary",
+    "ch-chch-naturalisation",
+    "ch-zh-settlement",
+    "ch-eda-military"
+   ],
+   "confidence": "primary",
+   "note": "The settlement permit rules were read on the Canton of Zurich's page, which does not name Australia or any other agreement country. Cantons and communes add their own two to five year minimum before citizenship. Military service applies to Swiss men, with special rules for naturalised and dual citizens. Rules on losing a permit while abroad were not checked."
   },
   "exitTax": {
    "applies": false,
    "summary": "No general exit tax on private shares is recorded here, but this has not been confirmed.",
    "sourceIds": [],
    "confidence": "unverified",
-   "note": "Absence of an exit tax for individuals is not confirmed. No page confirming this was opened (the shared page-reading budget ran out)."
+   "note": "No page confirming that individuals face no exit tax was opened."
   },
   "estateTax": {
    "applies": true,
@@ -748,17 +826,45 @@
    "note": "Zug's own exemptions were not read."
   },
   "propertyForForeigners": {
-   "summary": "Rules on property purchases by foreign nationals have not been confirmed.",
-   "sourceIds": [],
-   "confidence": "unverified",
-   "note": "The federal restrictions on foreign buyers are not confirmed. No page confirming this was opened (the shared page-reading budget ran out)."
+   "summary": "A resident who is not an EU or EFTA national can usually buy a main home in their own name without a permit. Other homes generally need one.",
+   "sourceIds": [
+    "ch-bj-lex-koller",
+    "ch-bj-revision"
+   ],
+   "confidence": "primary",
+   "note": "The federal guidance is general information and says the canton decides each case. A proposal to require permits for home purchases by nationals from outside the EU and EFTA was open for comment until 15 July 2026 and is not law."
   },
   "education": {
-   "universities": [],
-   "schoolFee": null,
-   "sourceIds": [],
-   "confidence": "unverified",
-   "note": "University ranks and school fees are not confirmed. No page confirming this was opened (the shared page-reading budget ran out)."
+   "universities": [
+    {
+     "name": "ETH Zurich",
+     "rank": 8,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "EPFL",
+     "rank": 22,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "University of Zurich",
+     "rank": 98,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "International School of Zug and Luzern",
+    "low": "36700",
+    "high": "39700",
+    "currency": "CHF",
+    "schoolYear": "2026/27"
+   },
+   "sourceIds": [
+    "ch-qs-2027",
+    "ch-iszl-fees"
+   ],
+   "confidence": "secondary",
+   "note": "Fees cover Grades 6 to 12 and leave out a one-off CHF 5,000 registration fee for each child. Ranks come from a news report of the QS release of 18 June 2026."
   },
   "watchOuts": [
    "Australia can still tax share gains made within four years after the year of last Australian residence.",
@@ -788,6 +894,14 @@
     "status": "announced",
     "sourceIds": [
      "estv-individual"
+    ]
+   },
+   {
+    "change": "A federal proposal would require permits for home purchases by nationals from outside the EU and EFTA.",
+    "effective": "Not confirmed",
+    "status": "proposed",
+    "sourceIds": [
+     "ch-bj-revision"
     ]
    }
   ],

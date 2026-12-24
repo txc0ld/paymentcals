@@ -414,7 +414,7 @@
      "gb-fig"
     ],
     "confidence": "primary",
-    "note": "A claim removes the income tax personal allowance and the £3,000 capital gains exemption for that year. The schema cannot show this: it costs about £2,514 a year for a basic-rate taxpayer and £5,028 for a higher-rate taxpayer, and nothing for income of £125,140 or more. Foreign earnings are not covered, though separate overseas workday relief may apply."
+    "note": "A claim removes the income tax personal allowance and the £3,000 capital gains exemption for that year. The estimate leaves this out: it costs about £2,514 a year for a basic-rate taxpayer and £5,028 for a higher-rate taxpayer, and nothing for income of £125,140 or more. Foreign earnings are not covered, though separate overseas workday relief may apply."
    }
   ],
   "taxResidence": {
@@ -523,7 +523,7 @@
     "gb-dual"
    ],
    "confidence": "primary",
-   "note": "yearsToPermanentResidence uses the five-year track. English and Life in the UK tests apply for citizenship. More than two years away can end settled status. Military service was not checked."
+   "note": "Years to settlement use the five-year track. English and Life in the UK tests apply for citizenship. More than two years away can end settled status. Military service was not checked."
   },
   "exitTax": {
    "applies": false,
@@ -588,7 +588,7 @@
   },
   "watchOuts": [
    "A claim under the four-year foreign income and gains regime costs the personal allowance and the capital gains exemption for that year.",
-   "After four years, gains on shares brought from Australia become taxable in the UK. The files checked did not show any reset of cost to market value on arrival.",
+   "After four years, gains on shares brought from Australia become taxable in the UK. The pages read did not show any reset of cost to market value on arrival.",
    "Income between £100,000 and £125,140 is taxed at an effective 60% as the personal allowance is withdrawn.",
    "Settlement rules for Skilled Workers change on 27 January 2027.",
    "After 10 years of residence, inheritance tax reaches assets held in Australia."

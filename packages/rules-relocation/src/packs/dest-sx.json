@@ -264,7 +264,7 @@
     "sx-wage-table-2026"
    ],
    "confidence": "primary",
-   "note": "Rates include the surtax. The credit is the basic allowance of XCG 2,381. The flat XCG 500 work-cost deduction is 12 times the XCG 41.67 in the official wage example. No tax is levied at taxable income of XCG 27,281.28 or less, which the layers do not show."
+   "note": "Rates include the surtax. The credit is the basic allowance of XCG 2,381. The flat XCG 500 work-cost deduction is 12 times the XCG 41.67 in the official wage example. No tax is levied at taxable income of XCG 27,281.28 or less, which the estimate does not show."
   },
   "socialContributions": {
    "items": [
@@ -497,7 +497,7 @@
    "schoolFee": null,
    "sourceIds": [],
    "confidence": "unverified",
-   "note": "The shared page-fetch budget ran out before a page on this could be opened. University ranks were not confirmed, and no school's own fee page was read."
+   "note": "University ranks were not confirmed, and no school's own fee page was read."
   },
   "watchOuts": [
    "Sickness insurance is compulsory only for employees paid under XCG 120,000 a year. People paid more fall outside it.",

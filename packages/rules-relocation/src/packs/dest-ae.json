@@ -187,7 +187,7 @@
     "ae-pwc-other"
    ],
    "confidence": "secondary",
-   "note": "Nationals of countries outside the GCC are not subject to social security. Employees do pay compulsory unemployment insurance of AED 5 a month, or AED 10 a month where basic salary is above AED 16,000. It is a flat fee, so it is listed in notModelled."
+   "note": "Nationals of countries outside the GCC are not subject to social security. Employees do pay compulsory unemployment insurance of AED 5 a month, or AED 10 a month where basic salary is above AED 16,000. It is a flat fee, so it is left out of the estimate."
   },
   "investment": {
    "foreignDividends": {

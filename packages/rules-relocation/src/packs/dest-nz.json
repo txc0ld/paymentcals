@@ -295,7 +295,7 @@
     "nz-kpmg-ties"
    ],
    "confidence": "primary",
-   "note": "Figures here fit ASX-listed shares of Australian resident companies with a franking account (not stapled): these are outside the FIF rules, so dividends are taxed at ordinary rates and gains held on capital account are not taxed. Other foreign shares costing more than NZ$50,000 in total are taxed on deemed income of 5% of market value at 1 April (fair dividend rate) in place of actual dividends and gains. The schema cannot hold that deemed return, so for a portfolio yielding under 5% this file understates tax on international shares; ordinary rate x 5% x opening value gives the FDR figure. An individual can use the comparative value method in a year when the actual return is lower, with a floor of zero. The treatment of Australian rent as ordinary income rests on the worldwide basis in IR292."
+   "note": "Figures here fit ASX-listed shares of Australian resident companies with a franking account (not stapled): these are outside the FIF rules, so dividends are taxed at ordinary rates and gains held on capital account are not taxed. Other foreign shares costing more than NZ$50,000 in total are taxed on deemed income of 5% of market value at 1 April (fair dividend rate) in place of actual dividends and gains. The estimate applies that assumed return to shares outside Australia. An individual can use the comparative value method in a year when the actual return is lower, with a floor of zero. The treatment of Australian rent as ordinary income rests on the worldwide basis in IR292."
   },
   "creditsForeignTax": true,
   "wealthTax": {
@@ -415,7 +415,7 @@
     "nz-safetravel-dual"
    ],
    "confidence": "primary",
-   "note": "General applicants need 240 days in each year and 1,350 days over five years; the page did not make clear whether those day counts bind Australians. languageOrCivicsTest reflects the test announced for late 2027. Military service was not checked."
+   "note": "General applicants need 240 days in each year and 1,350 days over five years; the page did not make clear whether those day counts bind Australians. The citizenship test shown is the one announced for late 2027. Military service was not checked."
   },
   "exitTax": {
    "applies": false,
@@ -505,7 +505,7 @@
    }
   ],
   "notModelled": [
-   "Fair dividend rate income on non-ASX foreign shares",
+   "Choice of the comparative value method in years when shares return under 5%",
    "Revenue account method for unlisted shares held before arrival (70% of gains taxed)",
    "Working for Families and other tax credits",
    "KiwiSaver contributions",

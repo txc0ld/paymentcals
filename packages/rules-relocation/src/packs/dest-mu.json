@@ -244,7 +244,7 @@
     "mu-ey-fa2026"
    ],
    "confidence": "secondary",
-   "note": "Finance Act 2026 bands. The 35% band replaces the 15% Fair Share Contribution for individuals from the 2026-27 year and has no end date. The dependant deduction is not in the layers. KPMG examples show MUR 110,000 for one dependant and MUR 190,000 for two."
+   "note": "Finance Act 2026 bands. The 35% band replaces the 15% Fair Share Contribution for individuals from the 2026-27 year and has no end date. The deduction for dependants is not in the estimate. KPMG examples show MUR 110,000 for one dependant and MUR 190,000 for two."
   },
   "socialContributions": {
    "items": [
@@ -381,7 +381,7 @@
      "mu-mra-premium"
     ],
     "confidence": "primary",
-    "note": "The term and tests were read on the tax authority page. A fixed minimum income was not confirmed. The page does not mention local jobs or permanent residence, so both are entered as no without confirmation. Spending in Mauritius on foreign cards does not count as remitted."
+    "note": "The term and tests were read on the tax authority page. A fixed minimum income was not confirmed. The page does not mention local jobs or permanent residence, so both are assumed not to apply, without confirmation. Spending in Mauritius on foreign cards does not count as remitted."
    },
    {
     "id": "golden-visa",

@@ -441,7 +441,7 @@
     "pwc-us-pit"
    ],
    "confidence": "primary",
-   "note": "Federal 2027 figures. The single layer uses the US$16,600 standard deduction; the couple layer uses the joint return and US$33,200. Texas's constitution bars a tax on individual net income, read in the 2019 joint resolution that voters later adopted. Itemised deductions are not modelled."
+   "note": "Federal 2027 figures. Single filers use the US$16,600 standard deduction, and couples use the joint return and US$33,200. Texas's constitution bars a tax on individual net income, read in the 2019 joint resolution that voters later adopted. Itemised deductions are not modelled."
   },
   "socialContributions": {
    "items": [

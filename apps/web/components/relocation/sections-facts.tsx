@@ -388,10 +388,11 @@ export function LawSection({ data }: { data: MainPayload }) {
 
 /** Section 9. */
 export function MethodSection({ data }: { data: MainPayload }) {
+  const once = (sources: SourceRecordV1[]) => sources.filter((source, index) => sources.findIndex((entry) => entry.url === source.url) === index);
   const groups: Array<[string, SourceRecordV1[]]> = [
-    ["Australian rules", data.australianSources],
-    [`Rules in ${data.destination.name}`, data.destinationSources],
-    ["Exchange rates, prices, schools and citizenship", data.crossCountrySources],
+    ["Australian rules", once(data.australianSources)],
+    [`Rules in ${data.destination.name}`, once(data.destinationSources)],
+    ["Exchange rates, prices, schools and citizenship", once(data.crossCountrySources)],
   ];
   return (
     <>
@@ -423,7 +424,7 @@ export function MethodSection({ data }: { data: MainPayload }) {
           <Fold key={title} title={title} badge={`${sources.length}`}>
             <ul className="grid gap-2">
               {sources.map((source) => (
-                <li key={`${source.sourceId}-${source.url}`} className="text-[13px] leading-5 text-ink-2">
+                <li key={source.url} className="text-[13px] leading-5 text-ink-2">
                   <a href={source.url} target="_blank" rel="noopener noreferrer" className={`break-words ${textLink}`}>
                     {source.authority}, {source.title}
                   </a>

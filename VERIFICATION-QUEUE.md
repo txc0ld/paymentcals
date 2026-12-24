@@ -152,3 +152,80 @@ verbatim). Sources archived with sha256: ato/sbito.2026-08-21.html + sbito-mytax
 
 - [ ] **au-sbito**: confirm 2021-22-onwards row — $5m aggregated turnover, 16% rate, $1,000 maximum — and the method (offset = rate × proportion of basic income tax liability attributable to net small business income; NSBI ≥ taxable ⇒ rate × basic liability; loss ⇒ zero) against the archived page
 - [ ] Confirm the engine's treatment: non-refundable after LITO and SAPTO; eligibility (incl. turnover) self-assessed via checkbox with an on-surface note
+
+## Update 2026-12-25 (D-030): leaving Australia calculator (AU-PAY-017), 34 new packs, all `in_review`
+
+Until these packs are set to `active` the production page shows "Rules unavailable". Local
+development and Vercel previews show results behind the draft banner (D-006).
+
+Sources were read page by page on 2026-12-24 and 2026-12-25 and each pack records the URL and
+retrieval time. **No snapshots or content hashes were archived for these packs**, because the
+build environment could read pages but not save them. Archive them before activation if the
+usual standard is to hold.
+
+`primary` means the government, regulator or provider page itself was read. `secondary` means
+a professional summary (mostly PwC Worldwide Tax Summaries) or a news report. `unverified`
+means nothing confirming it was read; the page labels it that way.
+
+**`au-departure-tax`** (22 sources: ATO, Treasury Laws and F2026L01736, treaties, Revenue NSW)
+
+- [ ] Capital gains rules from 1 July 2027 (indexation, 30% minimum tax, value at 1 July 2027) against the Act and F2026L01736. Read from the explanatory material and official examples; the enacted resident-day formula, LCR 2026/D11 and the 30 November Treasury draft were not read
+- [ ] Resident and foreign resident brackets for 2027-28, and the part-year tax-free threshold of $15,832 in the worked example
+- [ ] Section 104-165 choice, main residence rule for foreign residents, and foreign resident capital gains withholding of 15%
+- [ ] Treaty limits on taxing deferred shares: United Kingdom and United States none, New Zealand 6 years, Switzerland 4 years
+- [ ] NSW land tax and the foreign owner surcharge
+
+**`relocation-cross-country`** (44 sources: exchange rates, price levels, PISA, visa-free access, citizenship by country)
+
+- [ ] Exchange rates and their date
+- [ ] Dual citizenship rules for Israel and Sweden (unverified)
+- [ ] Permission to reuse UN and OECD figures commercially. The licences were not confirmed
+- [ ] Monaco has no published living cost or rent, so its result leaves housing abroad out and says so
+
+**Destination packs** (one per place)
+
+- [ ] `dest-ad-2026` Andorra, 15 sources. Unverified: exitTax. Secondary: wealthTax, routes[1] (Residence without lucrative activity), routes[2] (Residence for self-employed work), settlement, estateTax, propertyForForeigners, education.
+- [ ] `dest-ae-2026` United Arab Emirates, 14 sources. Secondary: socialContributions, wealthTax, taxResidence, exitTax, estateTax, propertyForForeigners, education.
+- [ ] `dest-bh-2026` Bahrain, 18 sources. Secondary: taxSystem, incomeTax, socialContributions, investment, wealthTax, taxResidence, routes[2] (Golden Residency through property), exitTax, estateTax, propertyForForeigners, education.
+- [ ] `dest-bm-2026` Bermuda, 21 sources. Unverified: routes[2] (Residential Certificate for property owners). Secondary: taxSystem, incomeTax, socialContributions, investment, wealthTax, taxResidence, exitTax, estateTax, propertyForForeigners, education.
+- [ ] `dest-bs-2026` The Bahamas, 17 sources. Unverified: routes[1] (Annual residence permit). Secondary: taxSystem, incomeTax, socialContributions, investment, wealthTax, taxResidence, exitTax, estateTax, propertyForForeigners, education.
+- [ ] `dest-ch-2026` Switzerland, 27 sources. Unverified: regimes[0] (Lump-sum (expenditure-based) taxation), exitTax. Secondary: taxSystem, socialContributions, investment, taxResidence, estateTax, education.
+- [ ] `dest-cy-2026` Cyprus, 22 sources. Secondary: taxSystem, incomeTax, socialContributions, investment, wealthTax, regimes[0] (50% exemption for first employment in Cyprus), taxResidence, routes[1] (EU Blue Card), routes[3] (Digital nomad visa), settlement, exitTax, estateTax, propertyForForeigners, education.
+- [ ] `dest-es-2026` Spain, 28 sources. Secondary: taxSystem, socialContributions, investment, wealthTax, taxResidence, routes[1] (International remote work visa), routes[2] (Non-lucrative residence visa), estateTax, propertyForForeigners, education.
+- [ ] `dest-gb-2026` United Kingdom, 24 sources. Unverified: routes[2] (Global Talent visa). Secondary: wealthTax, education.
+- [ ] `dest-gr-2026` Greece, 20 sources. Secondary: taxSystem, socialContributions, investment, wealthTax, taxResidence, routes[2] (Investor permit (golden visa)), exitTax, estateTax, propertyForForeigners, education.
+- [ ] `dest-hk-2026` Hong Kong, 21 sources. Unverified: wealthTax. Secondary: taxResidence.
+- [ ] `dest-ie-2026` Ireland, 23 sources. Unverified: routes[1] (General Employment Permit). Secondary: wealthTax, exitTax, education.
+- [ ] `dest-im-2026` Isle of Man, 22 sources. Unverified: routes[1] (Isle of Man, UK or Channel Islands ancestry), exitTax. Secondary: wealthTax, taxResidence, propertyForForeigners.
+- [ ] `dest-it-2026` Italy, 25 sources. Unverified: propertyForForeigners. Secondary: taxSystem, incomeTax, socialContributions, investment, wealthTax, regimes[0] (New-resident flat tax on foreign income), regimes[1] (Inbound workers regime (impatriati)), taxResidence, treatyWithAustralia, routes[0] (EU Blue Card), exitTax, estateTax, education.
+- [ ] `dest-jp-2026` Japan, 26 sources. Secondary: incomeTax, socialContributions, investment, wealthTax, settlement, estateTax, education.
+- [ ] `dest-ky-2026` Cayman Islands, 16 sources. Secondary: taxSystem, incomeTax, investment, wealthTax, taxResidence, routes[0] (Work permit), routes[1] (Residency Certificate for Persons of Independent Means), routes[2] (Certificate of Permanent Residence for Persons of Independent Means), routes[3] (Certificate of Direct Investment), settlement, exitTax, estateTax, education.
+- [ ] `dest-mc-2026` Monaco, 13 sources. Secondary: taxResidence, routes[0] (Employment with a Monaco work permit and residence card), routes[1] (Residence with sufficient resources), exitTax, estateTax, propertyForForeigners, education.
+- [ ] `dest-mt-2026` Malta, 24 sources. Secondary: taxSystem, socialContributions, investment, wealthTax, regimes[0] (Individual Tax Programme, Global Resident status), regimes[1] (Highly Skilled Individuals flat rate), regimes[2] (Nomad Residence Permit tax rate), routes[1] (Global Resident status), exitTax, estateTax, education.
+- [ ] `dest-mu-2026` Mauritius, 18 sources. Unverified: education. Secondary: taxSystem, incomeTax, investment, wealthTax, taxResidence, exitTax, estateTax.
+- [ ] `dest-my-2026` Malaysia, 21 sources. Secondary: taxSystem, incomeTax, investment, wealthTax, taxResidence, exitTax, estateTax, propertyForForeigners, education.
+- [ ] `dest-nz-2026` New Zealand, 19 sources. Secondary: wealthTax, exitTax, estateTax, education.
+- [ ] `dest-pa-2026` Panama, 19 sources. Secondary: taxSystem, incomeTax, socialContributions, investment, wealthTax, taxResidence, routes[2] (Qualified investor permanent residence), exitTax, estateTax, propertyForForeigners, education.
+- [ ] `dest-pt-2026` Portugal, 30 sources. Unverified: routes[2] (Residence visa for people living on their own income (D7)). Secondary: taxSystem, socialContributions, investment, wealthTax, taxResidence, routes[1] (Residence visa for remote work (D8)), estateTax, education.
+- [ ] `dest-qa-2026` Qatar, 15 sources. Secondary: taxSystem, incomeTax, socialContributions, investment, wealthTax, taxResidence, routes[0] (Employer-sponsored residence permit), routes[1] (Property owner residence permit), routes[2] (Permanent residence permit), settlement, exitTax, estateTax, propertyForForeigners, education.
+- [ ] `dest-sa-2026` Saudi Arabia, 17 sources. Secondary: taxSystem, incomeTax, socialContributions, investment, wealthTax, routes[0] (Employer-sponsored work permit and iqama), routes[1] (Premium Residency: Special Talent), routes[2] (Premium Residency: Real Estate Owner), routes[3] (Premium Residency: Unlimited Duration), settlement, exitTax, estateTax, propertyForForeigners, education.
+- [ ] `dest-sg-2026` Singapore, 24 sources. Unverified: wealthTax.
+- [ ] `dest-sx-2026` Sint Maarten, 19 sources. Unverified: education. Secondary: taxSystem, socialContributions, investment, wealthTax, propertyForForeigners.
+- [ ] `dest-th-2026` Thailand, 19 sources. Secondary: taxSystem, incomeTax, socialContributions, investment, wealthTax, regimes[1] (Long-Term Resident visa: wealthy or remote-work categories), taxResidence, exitTax, estateTax, education.
+- [ ] `dest-us-ca-2026` United States: California, 34 sources. Secondary: taxSystem, investment, wealthTax, estateTax, education.
+- [ ] `dest-us-fl-2026` United States: Florida or Texas, 33 sources. Secondary: taxSystem, investment, wealthTax, estateTax, education.
+- [ ] `dest-us-ny-2026` United States: New York City, 33 sources. Secondary: taxSystem, investment, wealthTax, estateTax, education.
+- [ ] `dest-uy-2026` Uruguay, 20 sources. Unverified: exitTax, propertyForForeigners, education. Secondary: taxSystem, incomeTax, socialContributions, taxResidence, estateTax.
+
+**Known dates to revisit**
+
+- [ ] Bermuda payroll tax rates run to 31 March 2027
+- [ ] Italy's 2027 budget was not final when read
+- [ ] UK settlement rules change for applications from 27 January 2027
+- [ ] Switzerland: outcome and start date of separate taxation of spouses, and the proposed home purchase permits
+- [ ] New Zealand citizenship test announced for late 2027
+
+**Copy for counsel**
+
+- [ ] ASIC instrument 2026/41 relief does not cover super projections, so super is explained and never calculated. Confirm the rest of the page (a long-horizon projection with stated assumptions) sits inside the relief or needs none
+- [ ] The page uses the standard disclosure unchanged; confirm it is enough for exit tax and migration content

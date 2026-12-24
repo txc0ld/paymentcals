@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useId, useMemo, useState } from "react";
 import { ToggleField } from "@paymentcalcs/calculation-ui";
 import { CRITERIA, WEIGHT_PRESETS, rankPlaces, type Criterion, type StrategyId, type Weights } from "@paymentcalcs/engine-relocation";
 import type { CompareRow, LeadersPayload, MainPayload, ScenarioPayload } from "../../lib/relocation/protocol";
@@ -19,10 +19,11 @@ import { DataTable, DivergingBars, Note, Signed, Stat, StatGrid, SubHeading, qui
 type Change = (change: Partial<FormState>) => void;
 
 function ConcessionToggle({ state, onChange }: { state: FormState; onChange: Change }) {
+  const id = useId();
   return (
     <div className="max-w-xl">
       <ToggleField
-        id="la-compare-concessions"
+        id={id}
         label="Use newcomer concessions in comparisons"
         description="Gives each country its lowest-tax concession. Each has conditions, so few people qualify for all of them."
         checked={state.compareConcessions}

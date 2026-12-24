@@ -381,14 +381,14 @@
      }
     },
     "annualCharge": "220000",
-    "annualChargePerExtraFamilyMember": "0",
+    "annualChargePerExtraFamilyMember": "220000",
     "sourceIds": [
      "im-gn51",
      "im-rates",
      "im-infopack"
     ],
     "confidence": "primary",
-    "note": "Modelled as a fixed £220,000 a year that replaces all income tax, because the full cap is payable even when normal tax would be lower. National Insurance still applies. A jointly assessed couple pays £440,000, which this structure does not add; children bring no extra charge. The cap is worthwhile only at income above roughly £1 million a person."
+    "note": "Modelled as a fixed £220,000 a year that replaces all income tax, because the full cap is payable even when normal tax would be lower. National Insurance still applies. A jointly assessed couple pays £440,000, so a second adult adds £220,000 here. Children add nothing. The cap is worthwhile only at income above roughly £1 million a person."
    },
    {
     "id": "key-employee",
@@ -552,7 +552,7 @@
   ],
   "pendingChanges": [],
   "notModelled": [
-   "Second £220,000 of the cap for a jointly assessed couple",
+   "A cap election by only one adult in a couple assessed separately",
    "Allowance reduction in the arrival year",
    "Loan interest, pension and nursing relief",
    "Domestic rates",

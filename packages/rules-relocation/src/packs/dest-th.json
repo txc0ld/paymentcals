@@ -406,7 +406,7 @@
     "au-treasury-treaties"
    ],
    "confidence": "primary",
-   "note": "Null for dividends means there is no cap: the 15% and 20% limits apply only to companies holding at least 25%. Australia's domestic interest withholding rate of 10% is lower than the 25% cap, so the domestic rate decides the result. Article 13 leaves capital gains law untouched except for land and land-rich companies. Thailand credits Australian tax under Article 24."
+   "note": "There is no cap on dividends here: the 15% and 20% limits apply only to companies holding at least 25%. Australia's domestic interest withholding rate of 10% is lower than the 25% cap, so the domestic rate decides the result. Article 13 leaves capital gains law untouched except for land and land-rich companies. Thailand credits Australian tax under Article 24."
   },
   "routes": [
    {

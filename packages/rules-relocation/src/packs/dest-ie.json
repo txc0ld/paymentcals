@@ -354,7 +354,7 @@
     "ie-president-2026"
    ],
    "confidence": "primary",
-   "note": "Single credits are the personal (€2,125) and employee (€2,125) credits. IMPORTANT FOR THE ENGINE: coupleLayers is the one-earner schedule (€4,250 + €2,125 credits, €55,500 band, one set of USC bands). With two earners the 20% band grows by up to €37,500 of the second income, to €93,000, and each has an employee credit, which equals separate taxation when both earn at least €46,500. Use the lower of separate and couple results; using coupleLayers alone overtaxes two-earner couples. USC is always individual, and is nil on total income under €13,000. The home carer credit (€2,050) is left out. The figures come from the budget papers; the Act's own text was not read, only its signing."
+   "note": "Single credits are the personal (€2,125) and employee (€2,125) credits. Couples are assessed on the lower of the one-earner schedule and separate taxation, which can overstate tax by up to €1,800 a year where the second income is under €46,500. USC is always individual, and is nil on total income under €13,000. The home carer credit (€2,050) is left out. The figures come from the budget papers; the Act's own text was not read, only its signing."
   },
   "socialContributions": {
    "items": [
@@ -371,7 +371,7 @@
     "ie-kpmg-rates"
    ],
    "confidence": "primary",
-   "note": "Blend for 2027: 4.35% for nine months and 4.5% from 1 October. No PRSI is due in weeks with pay of €352 or less, and a small credit applies up to €424 a week. That PRSI is not deductible was not stated on the pages read. USC sits in the income tax layers."
+   "note": "Blend for 2027: 4.35% for nine months and 4.5% from 1 October. No PRSI is due in weeks with pay of €352 or less, and a small credit applies up to €424 a week. That PRSI is not deductible was not stated on the pages read. The Universal Social Charge is counted with income tax."
   },
   "investment": {
    "foreignDividends": {
@@ -481,7 +481,7 @@
      "ie-rev-sarp-calc"
     ],
     "confidence": "primary",
-    "note": "Relief removes 30% of pay between €125,000 and €1,000,000 from income tax, though not from USC. The schema has no threshold for this, so the exempt share is set to 0 and the benefit is not calculated. It is worth 12% of pay above €125,000."
+    "note": "Relief removes 30% of pay between €125,000 and €1,000,000 from income tax, though not from USC. The estimate does not calculate it, so choosing it makes no difference. It is worth 12% of pay above €125,000."
    }
   ],
   "taxResidence": {
@@ -661,7 +661,7 @@
    }
   ],
   "notModelled": [
-   "Two-earner joint band (use separate results)",
+   "Wider 20% tax band for a couple whose second income is under €46,500",
    "Home carer, rent and other tax credits",
    "SARP relief",
    "PRSI on dividends, interest and rent",

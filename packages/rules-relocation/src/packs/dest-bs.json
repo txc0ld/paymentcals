@@ -293,7 +293,7 @@
      "bs-pwc-issues"
     ],
     "confidence": "primary",
-    "note": "The top fee band also carries a 5% levy. Who pays the fee is not stated on the page, so it is not entered as a household cost."
+    "note": "The top fee band also carries a 5% levy. Who pays the fee is not stated on the page, so it is not counted as a household cost."
    },
    {
     "id": "annual-residence",
