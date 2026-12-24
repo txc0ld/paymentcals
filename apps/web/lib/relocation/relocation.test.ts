@@ -1,9 +1,10 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { allRelocationPacks } from "@paymentcalcs/rules-relocation";
 import * as copy from "./copy";
 import { InputInvalid, RulesUnavailable, runJob } from "./compute";
-import type { JobKind, JobRequest } from "./protocol";
+import type { JobKind, JobRequest, JobResponse } from "./protocol";
 import { changesFromProfile, currentStrategy, parseState, profileState, stateFromChanges, withStrategy, STRATEGY_IDS } from "./state";
+import { RelocationClient } from "./use-job";
 
 const AS_OF = "2026-12";
 
@@ -69,6 +70,28 @@ describe("jobs", () => {
     expect(rows.map((row) => row.code).sort()).toEqual(main.destinations.map((entry) => entry.code).sort());
     expect(rows.find((row) => row.code === "sg")?.net).toBe(main.result.net);
   }, 30_000);
+});
+
+describe("worker client", () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  it("finishes the job on the page when the worker cannot load", async () => {
+    class BrokenWorker {
+      onerror: (() => void) | null = null;
+      postMessage(): void {
+        setTimeout(() => this.onerror?.(), 0);
+      }
+      terminate(): void {}
+    }
+    vi.stubGlobal("Worker", BrokenWorker);
+    const client = new RelocationClient();
+    const job = { kind: "main", state: profileState("investor"), asOf: AS_OF } as const;
+    const answer = () => new Promise<JobResponse>((done) => client.run(job, done));
+    const [first, second] = [await answer(), await answer()];
+    // Drafts are off in tests, so an answer from the page reports missing rules.
+    for (const response of [first, second]) expect(response).toMatchObject({ kind: "main", ok: false, reason: "rules" });
+    client.stop();
+  });
 });
 
 describe("copy", () => {

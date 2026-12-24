@@ -12,26 +12,41 @@ type Listener = (response: JobResponse) => void;
 export class RelocationClient {
   private worker: Worker | null = null;
   private nextId = 0;
+  private workerFailed = false;
   private readonly listeners = new Map<number, Listener>();
+  private readonly waiting = new Map<number, JobRequest>();
   private readonly latest = new Map<JobKind, number>();
 
   start(): void {
-    if (this.worker || typeof Worker === "undefined") return;
+    if (this.worker || this.workerFailed || typeof Worker === "undefined") return;
     try {
       this.worker = new Worker(new URL("../../workers/relocation.worker.ts", import.meta.url));
       this.worker.onmessage = (event: MessageEvent<JobResponse>) => {
+        this.waiting.delete(event.data.id);
         this.listeners.get(event.data.id)?.(event.data);
         this.listeners.delete(event.data.id);
       };
+      this.worker.onerror = () => this.leaveWorker();
     } catch {
       this.worker = null;
     }
+  }
+
+  /** The worker did not load or crashed: finish its unanswered jobs on the page. */
+  private leaveWorker(): void {
+    this.worker?.terminate();
+    this.worker = null;
+    this.workerFailed = true;
+    const unanswered = [...this.waiting.values()].filter((request) => this.listeners.has(request.id));
+    this.waiting.clear();
+    for (const request of unanswered) void this.runHere(request);
   }
 
   stop(): void {
     this.worker?.terminate();
     this.worker = null;
     this.listeners.clear();
+    this.waiting.clear();
   }
 
   run(job: Omit<JobRequest, "id" | "protocol" | "allowDraftRules">, listener: Listener): () => void {
@@ -41,10 +56,13 @@ export class RelocationClient {
     const request: JobRequest = { ...job, id, protocol: "pc-relocation-v1", allowDraftRules };
     this.latest.set(job.kind, id);
     this.listeners.set(id, listener);
-    if (this.worker) this.worker.postMessage(request);
-    else void this.runHere(request);
+    if (this.worker) {
+      this.waiting.set(id, request);
+      this.worker.postMessage(request);
+    } else void this.runHere(request);
     return () => {
       this.listeners.delete(id);
+      this.waiting.delete(id);
     };
   }
 
