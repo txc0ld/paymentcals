@@ -29,7 +29,7 @@ Packs: `au-income-tax-2024-25` / `-2025-26` / `-2026-27` (in_review)
 
 - [ ] Resident brackets FY2024-25 & FY2025-26: nil to $18,200 · 16% to $45,000 · 30% to $135,000 · 37% to $190,000 · 45% over
 - [ ] Resident brackets FY2026-27: second bracket 15% (other bounds unchanged)
-- [ ] Foreign resident FY2024-25/2025-26: 30% to $135,000 · 37% to $190,000 · 45% over — **FY2026-27 foreign brackets NOT authored (null): confirm and fill**
+- [ ] Foreign resident FY2024-25/2025-26: 30% to $135,000 · 37% to $190,000 · 45% over — **FY2026-27 authored 2026-12-25, see D-031 below**
 - [ ] Working holiday maker FY2026-27: 15%/$45k · 30%/$135k · 37%/$190k · 45% — **FY2024-25/2025-26 WHM null: confirm and fill**
 - [ ] LITO ($700 max, taper 5c over $37,500, $325 then 1.5c over $45,000, cut-out $66,667) — page is undated "current"; confirm applies to each FY pack
 
@@ -152,3 +152,23 @@ verbatim). Sources archived with sha256: ato/sbito.2026-08-21.html + sbito-mytax
 
 - [ ] **au-sbito**: confirm 2021-22-onwards row — $5m aggregated turnover, 16% rate, $1,000 maximum — and the method (offset = rate × proportion of basic income tax liability attributable to net small business income; NSBI ≥ taxable ⇒ rate × basic liability; loss ⇒ zero) against the archived page
 - [ ] Confirm the engine's treatment: non-refundable after LITO and SAPTO; eligibility (incl. turnover) self-assessed via checkbox with an on-surface note
+
+## Update 2026-12-25 (D-031): December rates check — two packs awaiting activation
+
+Archived as browser captures (PNG) because the pages could not be saved as HTML; each
+`contentHash` covers the PNG. Files in `compliance-archive/sources/ato/`.
+
+- [ ] **au-sapto-2026-27** v0.1.0 ([ATO new tax cuts page](https://www.ato.gov.au/about-ato/new-legislation/in-detail/individuals/personal-income-tax-new-tax-cuts-for-every-australian-taxpayer), updated 13 May 2026): single $2,230 / $36,034 / $53,874; couple-each $1,602 / $31,847 / $44,663; illness-separated $2,040 / $34,767 / $51,087
+- [ ] **au-income-tax-2026-27** v0.2.0 ([ATO foreign resident rates](https://www.ato.gov.au/tax-rates-and-codes/tax-rates-foreign-residents), updated 19 November 2026): foreign residents 30% to $135,000 · 37% to $190,000 · 45% over. All other values are identical to v0.1.0
+- [ ] **au-sapto** v0.1.1: confirm the end date 2026-06-30. Values and approval record are unchanged from v0.1.0
+
+To activate either pack: set `status` to `active` and fill `review.approvedBy` and
+`review.approvedAt`, then run `node packages/rules-au/scripts/generate-integrity-manifest.mjs`.
+For `au-income-tax-2026-27`, also set v0.1.0 to `superseded` in the same commit; the
+governance test fails while both are active.
+
+Not refreshed, still showing the older figures:
+
+- [ ] `au-cpi-quarterly` and `au-wpi-quarterly`: add the September 2026 quarter once the ABS site is back (it says 4 January 2027)
+- [ ] `au-lender-rates`: replace the July 2026 rates from RBA table F5
+- [ ] Medicare low-income thresholds FY2026-27: still unpublished when checked

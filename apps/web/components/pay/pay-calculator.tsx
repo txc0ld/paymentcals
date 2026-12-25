@@ -601,6 +601,10 @@ export function PayCalculator({ variant }: { variant: PayVariant }) {
   /** The SAPTO pack resolved for the selected year; null = claim not runnable. */
   const saptoAvailable =
     resolution !== "pending" && resolution.ok && resolution.resolution.sapto !== null;
+  const saptoFinancialYear =
+    resolution !== "pending" && resolution.ok
+      ? (resolution.resolution.sapto?.pack.rules.financialYear ?? null)
+      : null;
   /** Claimed but unresolvable: the offset is never estimated, only declared missing. */
   const saptoUnavailable =
     state.saptoEligible && resolution !== "pending" && resolution.ok && !saptoAvailable;
@@ -766,7 +770,13 @@ export function PayCalculator({ variant }: { variant: PayVariant }) {
     return "Link copied";
   }
 
-  const draft = resolution !== "pending" && resolution.ok && resolution.draft;
+  // SAPTO is optional, so its draft status only counts once the offset is claimed.
+  const saptoDraft =
+    saptoClaimed &&
+    resolution !== "pending" &&
+    resolution.ok &&
+    resolution.resolution.sapto?.manifestRef.status !== "active";
+  const draft = (resolution !== "pending" && resolution.ok && resolution.draft) || saptoDraft;
   const output = result?.output;
   const compareOutput =
     compareResult && (compareResult.status === "success" || compareResult.status === "success_with_warnings")
@@ -823,7 +833,7 @@ export function PayCalculator({ variant }: { variant: PayVariant }) {
                 resolution === "pending"
                   ? { label: "Resolving rules", tone: "neutral" }
                   : resolution.ok
-                    ? resolution.draft
+                    ? draft
                       ? { label: "Draft rules — not verified", tone: "draft" }
                       : { label: "Current", tone: "neutral" }
                     : { label: "Rules unavailable", tone: "warn" },
@@ -1123,9 +1133,11 @@ export function PayCalculator({ variant }: { variant: PayVariant }) {
                         />
                       )
                     ) : null}
-                    <p className="text-[12px] leading-5 text-ink-3">
-                      Thresholds are the latest published by the ATO (2025&ndash;26).
-                    </p>
+                    {saptoFinancialYear ? (
+                      <p className="text-[12px] leading-5 text-ink-3">
+                        Uses the ATO thresholds for {saptoFinancialYear}.
+                      </p>
+                    ) : null}
                   </FieldGroup>
                   {soleTrader ? (
                     <FieldGroup legend="Small business income tax offset">

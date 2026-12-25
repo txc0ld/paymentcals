@@ -31,7 +31,7 @@ export default function SourcesPage() {
        * pack's content spreads down the middle of a tall row. */}
       <ul className="rule-grid mt-12 md:grid-cols-2">
         {allAuRulePacks.map((pack) => (
-          <li key={pack.rulePackId} className="grid content-start gap-4 bg-surface p-6 md:p-8">
+          <li key={`${pack.rulePackId}@${pack.rulesVersion}`} className="grid content-start gap-4 bg-surface p-6 md:p-8">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <span className="font-mono text-[14px] text-ink">{pack.rulePackId}</span>
               <span className="border border-hairline px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.14em] text-ink-2">

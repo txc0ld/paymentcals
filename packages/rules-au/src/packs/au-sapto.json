@@ -4,10 +4,10 @@
   "subdivision": null,
   "domain": "sapto",
   "effectiveFrom": "2025-07-01",
-  "effectiveTo": null,
+  "effectiveTo": "2026-06-30",
   "status": "active",
   "schemaVersion": 1,
-  "rulesVersion": "0.1.0",
+  "rulesVersion": "0.1.1",
   "sources": [
     {
       "sourceId": "ato-sapto-2026-08-21",

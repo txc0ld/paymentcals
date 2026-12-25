@@ -409,10 +409,9 @@ export function IncomeTaxExplorer() {
             <EmptyState>No result can be shown while the required rule packs are unavailable.</EmptyState>
           ) : rows === null || !brackets ? (
             <EmptyState>
-              The ATO has not yet published the statutory brackets for this residency and year
-              (forward-year tables for non-residents typically arrive later), so nothing is shown
-              rather than a guess. The latest published year for this residency is available in the
-              year selector.
+              The brackets for this residency and year are not in an active rule pack yet, so
+              nothing is shown rather than a guess. Earlier years for this residency are available
+              in the year selector.
             </EmptyState>
           ) : (
             <div className="grid min-w-0 gap-6">
@@ -599,8 +598,8 @@ export function IncomeTaxExplorer() {
                             </span>
                           ) : (
                             <span className="text-[12px] leading-5 text-ink-3">
-                              The ATO has not published brackets for this category in FY {financialYear},
-                              so no figure is shown rather than a guess.
+                              Brackets for this category in FY {financialYear} are not in an active
+                              rule pack yet, so no figure is shown rather than a guess.
                             </span>
                           )}
                         </div>
