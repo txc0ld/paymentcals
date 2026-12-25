@@ -4,6 +4,7 @@ import { SavingsCalculator } from "../../../../components/breadth/savings-calcul
 import { FaqSection } from "../../../../components/seo/faq-section";
 import { calculatorMetadata } from "../../../../lib/calculator-metadata";
 import { RelatedCalculators } from "../../../../components/seo/related-calculators";
+import { WorkedFigures } from "../../../../components/seo/worked-figures";
 import { RulesFreshness } from "../../../../components/rules-freshness";
 import { CalculatorStructuredData } from "../../../../components/structured-data";
 import { calculatorFaqs } from "../../../../lib/calculator-faqs";
@@ -16,6 +17,7 @@ export default function Page() {
     <>
       <CalculatorStructuredData id="GL-SAVE-003" />
       <SavingsCalculator variant="goal" />
+      <WorkedFigures id="GL-SAVE-003" />
       <RulesFreshness id="GL-SAVE-003" />
       <FaqSection items={calculatorFaqs("GL-SAVE-003")} />
       <RelatedCalculators id="GL-SAVE-003" />

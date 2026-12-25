@@ -51,7 +51,7 @@ export function CategoryDirectory({ category }: { category: string }) {
           Directory // {entries.length} nodes
         </span>
         <h1 className="max-w-[16ch] text-balance text-[length:var(--pc-text-h2)] font-bold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-ink">
-          {CATEGORY_LABELS[category] ?? category}
+          {CATEGORY_HUBS[category]?.title ?? CATEGORY_LABELS[category] ?? category}
         </h1>
         {/* Hub blurb: the one-paragraph answer to "what is on this page",
          * shared with the markdown twin so the two cannot drift. */}

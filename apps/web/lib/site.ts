@@ -13,4 +13,7 @@ export const SITE_NAME = "PaymentCalcs";
  * Bump it when a release changes titles, descriptions, FAQ or page copy —
  * a stale value only delays recrawl; a fabricated one erodes trust.
  */
-export const CONTENT_UPDATED_AT = "2026-09-05";
+export const CONTENT_UPDATED_AT = "2026-12-25";
+
+/** The privacy page changes on its own schedule; bump this when its copy does. */
+export const PRIVACY_UPDATED_AT = "2026-09-05";

@@ -9,11 +9,13 @@ import { allSitePaths } from "../../lib/site-paths";
  */
 export const dynamic = "force-static";
 
-export function GET() {
-  const sections = allSitePaths().flatMap((path) => {
-    const markdown = renderMarkdownForPath(path);
-    return markdown ? [`<!-- ${SITE_URL}${path === "/" ? "" : path} -->\n\n${markdown.trimEnd()}`] : [];
-  });
+export async function GET() {
+  const pages = await Promise.all(
+    allSitePaths().map(async (path) => ({ path, markdown: await renderMarkdownForPath(path) })),
+  );
+  const sections = pages.flatMap(({ path, markdown }) =>
+    markdown ? [`<!-- ${SITE_URL}${path === "/" ? "" : path} -->\n\n${markdown.trimEnd()}`] : [],
+  );
   const body = [
     `# ${SITE_NAME}: full site text`,
     "",

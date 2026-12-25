@@ -25,7 +25,7 @@ export const ABOUT_PAGE: ContentPage = {
   path: "/about",
   title: "About PaymentCalcs",
   description:
-    "What PaymentCalcs is, how its calculators are built, and the rules the project holds itself to.",
+    "What PaymentCalcs is, how its Australian pay, tax, mortgage and savings calculators are built and checked, and the rules the project holds itself to.",
   intro:
     "PaymentCalcs is an independent Australian project that builds deterministic financial calculators: pay, tax, mortgage, property, loan, savings and small-business arithmetic. Every result renders its full working (formulas, intermediate values, assumptions, sources and limitations) beside the number.",
   sections: [
@@ -60,7 +60,8 @@ export const ABOUT_PAGE: ContentPage = {
 export const CONTACT_PAGE: ContentPage = {
   path: "/contact",
   title: "Contact",
-  description: "How to reach PaymentCalcs: corrections, bug reports and questions about the numbers.",
+  description:
+    "How to reach PaymentCalcs: report a wrong number, ask how a figure was calculated, or send a general, media or partnership enquiry.",
   intro:
     "PaymentCalcs is an open project and the fastest route to a human is the public issue tracker. Every report is visible, and so is what happened to it.",
   sections: [
@@ -147,6 +148,7 @@ export const DEVELOPERS_PAGE: ContentPage = {
       heading: "Machine-readable surfaces",
       paragraphs: [
         "llms.txt describes every calculator, the calculation guarantees and the coverage boundaries in plain markdown.",
+        "Each calculator page carries a table of worked figures for common inputs, such as take-home pay by salary or stamp duty by state. The tables come from the same engines and active rule packs as the calculator, state their assumptions, and are in the HTML and the markdown, so a figure can be quoted without running anything.",
         "Every page on this site is also available as markdown via HTTP content negotiation: request any page URL with an Accept: text/markdown header and the response is text/markdown with Vary: Accept, per acceptmarkdown.com. Requests whose Accept header matches neither HTML nor markdown receive 406.",
         "Nonexistent paths return a real HTTP 404 whose body points at the sitemap and llms.txt. The homepage carries Organization, WebSite and WebApplication JSON-LD.",
       ],

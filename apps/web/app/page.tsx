@@ -1,8 +1,9 @@
 import Link from "next/link";
-import { calculatorRegistry } from "@paymentcalcs/calculator-registry";
+import { calculatorRegistry, routePath } from "@paymentcalcs/calculator-registry";
 import { allAuRulePacks } from "@paymentcalcs/rules-au";
 import { StrataCanvas } from "../components/strata-canvas";
 import { StatCounter } from "../components/stat-counter";
+import { CATEGORY_HUBS } from "../lib/category-hubs";
 
 /* Official publications the rule packs cite (see /sources). Text-only:
  * these are citations of sources, not endorsements. */
@@ -87,6 +88,40 @@ export default function HomePage() {
               {name}
             </span>
           ))}
+        </div>
+      </section>
+
+      {/* S2.5 — Every calculator, one click from the homepage. */}
+      <section aria-labelledby="calculators-heading" className="px-4 pt-24 md:px-8 md:pt-32">
+        <div className="mx-auto w-full max-w-[100rem]">
+          <h2
+            id="calculators-heading"
+            className="mb-12 max-w-[20ch] text-[length:var(--pc-text-h2)] font-medium leading-[0.96] tracking-[var(--pc-tracking-tight)] text-ink"
+          >
+            Pick a calculator.
+          </h2>
+          <div className="grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+            {Object.entries(CATEGORY_HUBS).map(([category, hub]) => (
+              <div key={category} className="border-t border-hairline pt-5">
+                <h3 className="mb-3 text-lg font-medium leading-tight text-ink">
+                  <Link href={hub.path} className="inline-flex min-h-11 items-center underline decoration-hairline-strong underline-offset-4 hover:decoration-current focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                    {hub.title}
+                  </Link>
+                </h3>
+                <ul className="grid text-[14px] text-ink-2">
+                  {calculatorRegistry
+                    .filter((entry) => entry.category === category)
+                    .map((entry) => (
+                      <li key={entry.id}>
+                        <Link href={routePath(entry)} className="inline-flex min-h-11 items-center underline decoration-hairline-strong underline-offset-4 hover:decoration-current focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                          {entry.displayName}
+                        </Link>
+                      </li>
+                    ))}
+                </ul>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 

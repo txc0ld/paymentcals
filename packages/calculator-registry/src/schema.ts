@@ -35,8 +35,8 @@ export const zRegistryEntry = z.object({
   /** Source IDs surfaced in the Sources tab. */
   sourceSet: z.array(z.string()),
   seo: z.object({
-    title: z.string().min(1).max(70),
-    description: z.string().min(1).max(165),
+    title: z.string().min(1).max(60),
+    description: z.string().min(1).max(160),
   }),
   ownership: z.object({
     owner: z.string().min(1),

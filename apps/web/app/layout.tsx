@@ -6,6 +6,7 @@ import "./globals.css";
 import { ThemeToggle } from "../components/theme-toggle";
 import { RevealObserver } from "../components/reveal-observer";
 import { PageViewTracker } from "../components/page-view-tracker";
+import { CATEGORY_HUBS } from "../lib/category-hubs";
 import { SITE_NAME, SITE_URL } from "../lib/site";
 
 const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakarta" });
@@ -14,7 +15,7 @@ const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono"
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "PaymentCalcs: Australian financial calculators that show their working",
+    default: "PaymentCalcs: Australian Pay, Tax and Mortgage Calculators",
     template: "%s · PaymentCalcs",
   },
   description:
@@ -164,7 +165,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main" className="relative z-10 min-w-0 pt-16">{children}</main>
 
         <footer className="no-print relative z-10 mt-24 border-t border-hairline px-4 pb-10 pt-12 md:px-8">
-          <div className="mx-auto grid w-full max-w-[100rem] gap-10 md:grid-cols-3">
+          <div className="mx-auto grid w-full max-w-[100rem] gap-10 sm:grid-cols-2 lg:grid-cols-4">
             <div className="grid content-start gap-4">
               <span className="flex items-center gap-3 text-ink">
                 <svg viewBox="0 0 24 24" className="h-5 w-5" aria-hidden="true">
@@ -184,6 +185,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               >
                 A website by Fantom Labs ↗
               </a>
+            </div>
+            <div className="grid content-start gap-0.5 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-3 *:py-1.5">
+              <span className="text-ink-2">Calculators</span>
+              {Object.values(CATEGORY_HUBS).map((hub) => (
+                <Link key={hub.path} href={hub.path} className="transition-colors duration-500 hover:text-ink">
+                  {hub.title.replace(/ calculators$/, "")}
+                </Link>
+              ))}
+              <Link href="/calculators" className="transition-colors duration-500 hover:text-ink">All calculators</Link>
             </div>
             <div className="grid content-start gap-0.5 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-3 *:py-1.5">
               <span className="text-ink-2">Trust</span>

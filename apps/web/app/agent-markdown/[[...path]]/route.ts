@@ -22,7 +22,7 @@ export async function GET(
 ): Promise<Response> {
   const { path } = await params;
   const pagePath = `/${(path ?? []).join("/")}`;
-  const markdown = renderMarkdownForPath(pagePath);
+  const markdown = await renderMarkdownForPath(pagePath);
   if (markdown === null) {
     return new Response(notFoundMarkdown(pagePath), { status: 404, headers: MARKDOWN_HEADERS });
   }

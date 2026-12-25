@@ -23,7 +23,9 @@ export function socialCard(path: string, title: string, description: string, car
 export function calculatorMetadata(entry: RegistryEntry): Metadata {
   const path = routePath(entry);
   return {
-    title: entry.seo.title,
+    // Absolute: the root template's brand suffix pushed these past the length
+    // search results show, cutting the query terms. Google adds the site name.
+    title: { absolute: entry.seo.title },
     description: entry.seo.description,
     alternates: { canonical: path },
     openGraph: socialCard(path, entry.seo.title, entry.seo.description, entry.id),
