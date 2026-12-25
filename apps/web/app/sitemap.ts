@@ -1,8 +1,12 @@
 import type { MetadataRoute } from "next";
 import { calculatorRegistry, routePath } from "@paymentcalcs/calculator-registry";
 import { latestRuleRetrievalDate } from "../lib/rule-freshness";
+import { relocationRulesLive } from "../lib/relocation/rules-live";
 import { CONTENT_UPDATED_AT, SITE_URL } from "../lib/site";
 import { STATIC_PATHS } from "../lib/site-paths";
+
+/** A calculator that cannot answer yet stays out of the sitemap. */
+const listed = calculatorRegistry.filter((entry) => entry.id !== "AU-PAY-017" || relocationRulesLive);
 
 /** Later of the content release date and the calculator's latest official-source retrieval. */
 function lastModifiedFor(id: string): string {
@@ -18,7 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: CONTENT_UPDATED_AT,
       changeFrequency: "weekly" as const,
     })),
-    ...calculatorRegistry.flatMap((entry) => [
+    ...listed.flatMap((entry) => [
       {
         url: `${base}${routePath(entry)}`,
         lastModified: lastModifiedFor(entry.id),

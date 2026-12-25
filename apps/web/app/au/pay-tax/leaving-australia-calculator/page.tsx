@@ -7,9 +7,14 @@ import { RelatedCalculators } from "../../../../components/seo/related-calculato
 import { RulesFreshness } from "../../../../components/rules-freshness";
 import { CalculatorStructuredData } from "../../../../components/structured-data";
 import { calculatorFaqs } from "../../../../lib/calculator-faqs";
+import { relocationRulesLive } from "../../../../lib/relocation/rules-live";
+
 const entry = getRegistryEntry("AU-PAY-017")!;
 
-export const metadata: Metadata = calculatorMetadata(entry);
+export const metadata: Metadata = {
+  ...calculatorMetadata(entry),
+  ...(relocationRulesLive ? {} : { robots: { index: false, follow: true } }),
+};
 
 export default function Page() {
   return (

@@ -418,9 +418,9 @@ const entries: RegistryEntry[] = [
     disclosureSet: ["universal-footer-v2.0"],
     sourceSet: [],
     seo: {
-      title: "Leaving Australia Calculator: Exit Tax and Cost to Move",
+      title: "Leaving Australia Calculator: Exit Tax and Moving Overseas",
       description:
-        "See what moving overseas does to your tax, costs and net wealth: Australian exit tax, tax and rent in 32 destinations, and how it compares with staying.",
+        "Estimate your Australian exit tax (CGT event I1) and what moving overseas does to your net wealth after tax, rent and school costs in 32 destinations.",
     },
     ownership: { owner: "tmayorx@gmail.com", reviewCadence: "quarterly + pre-1-July watch" },
   }),

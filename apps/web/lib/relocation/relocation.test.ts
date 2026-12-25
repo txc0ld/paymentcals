@@ -1,5 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { allRelocationPacks } from "@paymentcalcs/rules-relocation";
+import { allRelocationPacks, destinationPacks } from "@paymentcalcs/rules-relocation";
+import { calculatorFaqs } from "../calculator-faqs";
 import * as copy from "./copy";
 import { InputInvalid, RulesUnavailable, runJob } from "./compute";
 import type { JobKind, JobRequest, JobResponse } from "./protocol";
@@ -102,6 +103,12 @@ describe("copy", () => {
     const packs = allRelocationPacks.map((pack) => [pack.rulePackId, pack.rules] as const);
     const found = [...strings(copy, "copy"), ...packs.flatMap(([id, rules]) => strings(rules, id))].filter(([, text]) => BANNED.test(text));
     expect(found).toEqual([]);
+  });
+
+  it("names every destination in the page's common questions", () => {
+    const answer = calculatorFaqs("AU-PAY-017").find((item) => item.question.startsWith("Which countries"))!.answer;
+    for (const { rules } of destinationPacks) expect(answer).toContain(rules.name.replace(/^United States: /, "").replace(/^The /, ""));
+    expect(answer).toContain(`${destinationPacks.length} places`);
   });
 
   it("keeps internal field names out of notes a visitor can read", () => {
