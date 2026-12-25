@@ -23,7 +23,7 @@ export default function PositionChartInner({ series, summary }: { series: ChartS
   return (
     <div className="h-72 w-full" role="img" aria-label={summary}>
       <ResponsiveContainer width="100%" height="100%">
-        <LineChart data={points} margin={{ top: 8, right: 12, bottom: 4, left: 4 }}>
+        <LineChart data={points} margin={{ top: 8, right: 20, bottom: 4, left: 4 }}>
           <CartesianGrid stroke="var(--pc-grid-line)" vertical={false} />
           <XAxis dataKey="year" tick={tick} tickLine={false} axisLine={false} tickFormatter={(year: number) => `Yr ${year}`} />
           <YAxis tick={tick} tickLine={false} axisLine={false} width={60} tickFormatter={(value: number) => shortDollars(String(Math.round(value)))} />

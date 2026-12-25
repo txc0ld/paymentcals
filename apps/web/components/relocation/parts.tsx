@@ -134,20 +134,20 @@ export function DataTable<Row>({
         role="region"
         aria-label={caption}
         tabIndex={0}
-        className="min-w-0 overflow-x-auto border border-hairline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus"
+        className="relative min-w-0 overflow-x-auto border border-hairline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus"
       >
         <table className="nexus-table w-full border-collapse text-left">
           <caption className="sr-only">{caption}</caption>
           <thead>
             <tr className="border-b border-hairline font-mono text-[10px] uppercase tracking-[0.12em] text-ink-3">
-              {columns.map((entry) => {
+              {columns.map((entry, index) => {
                 const active = sort?.id === entry.id;
                 return (
                   <th
                     key={entry.id}
                     scope="col"
                     {...(sortable ? { "aria-sort": active ? (sort!.descending ? "descending" : "ascending") : "none" } as const : {})}
-                    className={`whitespace-nowrap px-3 font-normal ${entry.numeric ? "text-right" : ""} ${sortable ? "py-0" : "py-3"}`}
+                    className={`whitespace-nowrap px-3 font-normal ${entry.numeric ? "text-right" : ""} ${sortable ? "py-0" : "py-3"} ${index === 0 ? "sticky left-0 bg-surface-2 sm:static" : ""}`}
                   >
                     {sortable ? (
                       <button
@@ -174,7 +174,7 @@ export function DataTable<Row>({
                   {columns.map((entry, index) => {
                     const className = `px-3 py-2.5 align-top text-[13px] leading-5 ${
                       entry.numeric ? "whitespace-nowrap text-right font-mono tabular-nums text-ink" : "text-ink-2"
-                    } ${index === 0 ? "min-w-32 text-ink" : ""}`;
+                    } ${index === 0 ? "sticky left-0 min-w-32 max-w-44 bg-surface-2 text-ink sm:static sm:max-w-none" : ""}`;
                     return index === 0 ? (
                       <th key={entry.id} scope="row" className={`${className} font-normal`}>
                         {entry.cell(row)}

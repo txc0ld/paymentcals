@@ -41,7 +41,7 @@ test("a shared link restores the scenario", async ({ page }) => {
   await page.goto(PATH);
   await ready(page);
   await page.locator("#la-destination").selectOption("ae");
-  await page.getByRole("button", { name: "Share" }).click();
+  await page.getByRole("button", { name: "Share", exact: true }).click();
   await expect(page).toHaveURL(/[?&]s=/);
   await page.reload();
   await expect(page.locator("#la-destination")).toHaveValue("ae");

@@ -190,7 +190,7 @@ export function InputsPanel({
               }}
               aria-invalid={errors.departure ? true : undefined}
               aria-describedby={errors.departure ? id("departure-error") : undefined}
-              className="nexus-input min-h-11 w-full min-w-0 bg-surface px-3 font-mono text-[14px] tabular-nums text-ink outline-none focus:border-focus"
+              className="nexus-input min-h-11 w-full min-w-0 bg-surface px-3 font-mono text-[14px] tabular-nums text-ink outline-none focus:border-focus [[data-theme=dark]_&]:[color-scheme:dark]"
             />
             {errors.departure ? (
               <p id={id("departure-error")} role="alert" className="text-[12px] leading-5 text-error">

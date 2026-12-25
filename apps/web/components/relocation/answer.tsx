@@ -17,7 +17,7 @@ const PositionChart = dynamic(() => import("./position-chart-inner"), {
 const passportLabel = (data: MainPayload): string => {
   const { yearsToCitizenshipMin: low, yearsToCitizenshipMax: high } = data.destination.settlement;
   if (low === null) return "No set path";
-  return high === null || high === low ? `${low} years` : `${low} to ${high} years`;
+  return high === null || high === low ? `at least ${low} years` : `${low} to ${high} years`;
 };
 
 /** The headline and the four parts that lead to it. Sits beside the inputs. */
@@ -237,7 +237,7 @@ export function AnswerDetail({ data, onStrategy, strategy }: { data: MainPayload
           rowKey={(row) => String(row.year)}
           csvName="leaving-australia-years.csv"
           columns={[
-            { id: "year", name: "Year", value: (row) => row.year, cell: (row) => (<span className="grid"><span>{row.year}</span><span className="text-[12px] text-ink-3">to {monthLabel(row.endsIn)}</span></span>) },
+            { id: "year", name: "Year", value: (row) => row.year, cell: (row) => (<span className="grid"><span>{row.year}</span><span className="whitespace-nowrap text-[12px] text-ink-3">to {monthLabel(row.endsIn)}</span></span>) },
             ...(result.years.some((row) => row.regime)
               ? [{ id: "regime", name: "Tax rules abroad", value: (row: SYear) => row.regime ?? "Ordinary", cell: (row: SYear) => row.regime ?? "Ordinary" }]
               : []),
@@ -249,7 +249,7 @@ export function AnswerDetail({ data, onStrategy, strategy }: { data: MainPayload
           ]}
         />
         <Note>
-          Position is the difference in net wealth if both households sold up at the end of that year. Citizenship in {destination.name} takes {passportLabel(data).toLowerCase()}.
+          Position is the difference in net wealth if both households sold up at the end of that year. Time to citizenship in {destination.name}: {passportLabel(data).toLowerCase()}.
         </Note>
       </div>
     </>
