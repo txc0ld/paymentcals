@@ -1,0 +1,419 @@
+{
+ "rulePackId": "dest-bs-2026",
+ "jurisdiction": "BS",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "bs-deloitte",
+   "authority": "Deloitte",
+   "title": "International Tax: Bahamas Highlights 2026",
+   "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-bahamashighlights-2026.pdf",
+   "jurisdiction": "BS",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:24:00+08:00"
+  },
+  {
+   "sourceId": "bs-pwc-other",
+   "authority": "PwC",
+   "title": "The Bahamas: Individual, other taxes",
+   "url": "https://taxsummaries.pwc.com/the-bahamas/individual/other-taxes",
+   "jurisdiction": "BS",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:24:00+08:00",
+   "notes": "Last reviewed 21 July 2026."
+  },
+  {
+   "sourceId": "bs-pwc-issues",
+   "authority": "PwC",
+   "title": "The Bahamas: Individual, other issues",
+   "url": "https://taxsummaries.pwc.com/the-bahamas/individual/other-issues",
+   "jurisdiction": "BS",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:24:00+08:00",
+   "notes": "Last reviewed 21 July 2026."
+  },
+  {
+   "sourceId": "bs-pwc-residence",
+   "authority": "PwC",
+   "title": "The Bahamas: Individual, residence",
+   "url": "https://taxsummaries.pwc.com/the-bahamas/individual/residence",
+   "jurisdiction": "BS",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:43:00+08:00",
+   "notes": "Last reviewed 21 July 2026."
+  },
+  {
+   "sourceId": "bs-ewnews-nib",
+   "authority": "Eyewitness News Bahamas",
+   "title": "NIB to raise pensions, benefits and wage ceiling effective July 1",
+   "url": "https://ewnews.com/?p=203513",
+   "jurisdiction": "BS",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "bs-intadviser-trc",
+   "authority": "International Adviser",
+   "title": "Bahamas to introduce 90-day minimum residency for tax status",
+   "url": "https://www.international-adviser.com/bahamas-to-introduce-90-day-minimum-residency-for-tax-status/",
+   "jurisdiction": "BS",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:42:00+08:00",
+   "publicationDate": "2019-05-17"
+  },
+  {
+   "sourceId": "bs-imm-pr",
+   "authority": "Bahamas Department of Immigration",
+   "title": "Permanent Residence",
+   "url": "https://www.immigration.gov.bs/?p=3786",
+   "jurisdiction": "BS",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:24:00+08:00"
+  },
+  {
+   "sourceId": "bs-imm-fees",
+   "authority": "Bahamas Department of Immigration",
+   "title": "Immigration Fee Scale",
+   "url": "https://www.immigration.gov.bs/services/immigration-fee-scale/",
+   "jurisdiction": "BS",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:24:00+08:00"
+  },
+  {
+   "sourceId": "bs-imm-citizenship",
+   "authority": "Bahamas Department of Immigration",
+   "title": "Citizenship",
+   "url": "https://www.immigration.gov.bs/?p=3785",
+   "jurisdiction": "BS",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:24:00+08:00"
+  },
+  {
+   "sourceId": "bs-nationality-act",
+   "authority": "Government of The Bahamas",
+   "title": "Bahamas Nationality Act",
+   "url": "https://mofa.gov.bs/wp-content/uploads/2016/02/BahamasNationalityAct_1.pdf",
+   "jurisdiction": "BS",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:24:00+08:00"
+  },
+  {
+   "sourceId": "uk-bs-profile",
+   "authority": "HM Passport Office",
+   "title": "Bahamas: knowledge base profile",
+   "url": "https://www.gov.uk/government/publications/bahamas-knowledge-base-profile/bahamas-knowledge-base-profile",
+   "jurisdiction": "GB",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "bs-chambers-epr",
+   "authority": "Chambers and Partners",
+   "title": "Economic Permanent Residency in The Bahamas: what to know",
+   "url": "https://chambers.com/articles/economic-permanent-residency-in-the-bahamas-what-to-know-3",
+   "jurisdiction": "BS",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:24:00+08:00",
+   "publicationDate": "2026-04-07"
+  },
+  {
+   "sourceId": "bs-ipla",
+   "authority": "Government of The Bahamas (FAOLEX)",
+   "title": "International Persons Landholding Act 1993",
+   "url": "https://faolex.fao.org/docs/pdf/bha78071.pdf",
+   "jurisdiction": "BS",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:24:00+08:00"
+  },
+  {
+   "sourceId": "bs-lcis",
+   "authority": "Lucaya International School",
+   "title": "Tuition and Fees",
+   "url": "https://www.lcis.bs/tuition-and-fees",
+   "jurisdiction": "BS",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:23:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:24:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-tiea",
+   "authority": "Australian Treasury",
+   "title": "Tax information exchange agreements",
+   "url": "https://treasury.gov.au/tax-treaties/tax-information-exchange-agreements",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:22:00+08:00"
+  },
+  {
+   "sourceId": "qs-2027",
+   "authority": "QS Quacquarelli Symonds",
+   "title": "QS World University Rankings 2027",
+   "url": "https://www.topuniversities.com/world-university-rankings?page=-3",
+   "jurisdiction": "GB",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-06-18",
+   "notes": "The country rows were not readable, so the absence of local universities was not checked against the full table."
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "bs",
+  "name": "The Bahamas",
+  "region": "americas",
+  "referencePlace": "Nassau",
+  "currency": "BSD",
+  "taxYear": {
+   "label": "2026 (National Insurance ceiling from 1 July 2026)",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "none",
+   "summary": "The Bahamas has no personal income tax. Government revenue comes mainly from VAT, duties and property tax, and employees pay National Insurance contributions.",
+   "sourceIds": [
+    "bs-deloitte",
+    "bs-pwc-other"
+   ],
+   "confidence": "secondary"
+  },
+  "incomeTax": {
+   "layers": [],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "bs-deloitte"
+   ],
+   "confidence": "secondary",
+   "note": "No personal income tax."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "National Insurance (NIB), employee share",
+     "rate": "0.0465",
+     "floor": "0",
+     "ceiling": "43160"
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "bs-pwc-other",
+    "bs-ewnews-nib"
+   ],
+   "confidence": "secondary",
+   "note": "The ceiling is BSD 830 a week from 1 July 2026, taken here as 52 weeks. The National Insurance Board's own table could not be read. Deloitte's 2026 summary still shows the earlier BSD 810."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "exempt"
+   },
+   "foreignInterest": {
+    "kind": "exempt"
+   },
+   "foreignRent": {
+    "kind": "exempt"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "bs-deloitte"
+   ],
+   "confidence": "secondary",
+   "note": "There is no individual income tax to apply to these types of income. Deloitte's summary does not discuss capital gains separately."
+  },
+  "creditsForeignTax": false,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "There is no net wealth tax. Real estate is subject to an annual property tax, capped at BSD 150,000 for owner-occupied homes.",
+   "sourceIds": [
+    "bs-pwc-other",
+    "bs-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [],
+  "taxResidence": {
+   "summary": "There is no residence test for tax. A tax residency certificate was introduced in 2019 for people who spend at least 90 days a year there and no more than 183 days in another country.",
+   "dayCount": null,
+   "sourceIds": [
+    "bs-pwc-residence",
+    "bs-intadviser-trc"
+   ],
+   "confidence": "secondary",
+   "note": "The certificate conditions come from a 2019 trade press article and were not confirmed on a current government page."
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "The Bahamas is not on the Treasury list of income tax treaties. A tax information exchange agreement has been in force since 11 January 2011, but it does not cap Australian withholding tax or allocate taxing rights over deferred share gains.",
+   "sourceIds": [
+    "au-treasury-treaties",
+    "au-treasury-tiea"
+   ],
+   "confidence": "primary",
+   "note": "The Treasury list shows no last-updated date. The information exchange agreement was signed on 30 March 2010."
+  },
+  "routes": [
+   {
+    "id": "work-permit",
+    "name": "Work permit",
+    "summary": "An employer sponsors a permit for a named job, with an annual fee set by occupation from BSD 500 to BSD 16,275.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "bs-imm-fees",
+     "bs-imm-pr",
+     "bs-pwc-issues"
+    ],
+    "confidence": "primary",
+    "note": "The top fee band also carries a 5% levy. Who pays the fee is not stated on the page, so it is not counted as a household cost."
+   },
+   {
+    "id": "annual-residence",
+    "name": "Annual residence permit",
+    "summary": "A one-year renewable permit to live in The Bahamas without working. The fee is BSD 3,000 for the holder and BSD 300 for each dependant.",
+    "localWork": "no",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "3500",
+     "currency": "BSD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "discretion",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "bs-imm-fees"
+    ],
+    "confidence": "unverified",
+    "note": "Fees are from the government fee scale: BSD 3,000 plus BSD 300 for a spouse and a BSD 200 processing fee, for the first year. The absence of work rights and the financial evidence required were not confirmed on a government page."
+   },
+   {
+    "id": "economic-permanent-residence",
+    "name": "Economic permanent residence",
+    "summary": "An investment of at least BSD 1 million in real estate or central bank zero coupon bonds, held for 10 years, can lead to a certificate of permanent residence for life. The higher fee band includes the right to run the holder's own business.",
+    "localWork": "conditional",
+    "minimumCapital": {
+     "amount": "1000000",
+     "currency": "BSD"
+    },
+    "governmentFees": {
+     "amount": "20500",
+     "currency": "BSD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "bs-imm-pr",
+     "bs-imm-fees",
+     "bs-chambers-epr"
+    ],
+    "confidence": "primary",
+    "note": "The fee is BSD 20,000 without the right to work or BSD 25,000 with the right to run a business, plus BSD 200 processing. The BSD 300 spouse endorsement is on the fee scale. Chambers reports an expectation of 90 days a year in the country."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 20,
+   "yearsToCitizenshipMin": 10,
+   "yearsToCitizenshipMax": null,
+   "dualCitizenship": "renounce",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Long-term work permit holders can apply for permanent residence after 20 consecutive years, or after 10 years in some occupation bands. Naturalisation is discretionary, asks for 10 years as a permanent resident, and requires other citizenships to be renounced.",
+   "sourceIds": [
+    "bs-imm-pr",
+    "bs-imm-citizenship",
+    "bs-nationality-act",
+    "uk-bs-profile"
+   ],
+   "confidence": "primary",
+   "note": "The 10-year minimum assumes economic permanent residence soon after arrival. The Nationality Act itself sets the last 12 months plus at least six of the nine years before that. The test is sufficient knowledge of English and of a citizen's responsibilities. The text of the Act read is an older consolidation. Military service was not checked."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "There is no income tax or gains tax, so leaving does not trigger one.",
+   "sourceIds": [
+    "bs-deloitte"
+   ],
+   "confidence": "secondary",
+   "note": "Inferred from the absence of personal income tax."
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "There are no inheritance, estate or gift taxes.",
+   "sourceIds": [
+    "bs-pwc-other",
+    "bs-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "Non-Bahamians can buy a home and register the purchase, while undeveloped land of two or more adjoining acres needs a permit. VAT on property transfers is 2.5% up to BSD 100,000 and 10% above that.",
+   "sourceIds": [
+    "bs-ipla",
+    "bs-deloitte"
+   ],
+   "confidence": "secondary",
+   "note": "The land rules were read in the 1993 Act; later amendments were not checked."
+  },
+  "education": {
+   "universities": [],
+   "schoolFee": {
+    "school": "Lucaya International School (Freeport)",
+    "low": "32250",
+    "high": "35600",
+    "currency": "BSD",
+    "schoolYear": "2026-27"
+   },
+   "sourceIds": [
+    "bs-lcis",
+    "qs-2027"
+   ],
+   "confidence": "secondary",
+   "note": "Fees for grades 6 to 12 are from the school's own page, which shows a dollar sign without naming the currency. The school is on Grand Bahama, not in Nassau. No Bahamian university was found in the QS 2027 ranking, but the full table was not readable."
+  },
+  "watchOuts": [
+   "Naturalisation requires giving up Australian citizenship.",
+   "The minimum investment for economic permanent residence rose from BSD 750,000 to BSD 1 million on 1 January 2025.",
+   "Work permit fees are charged every year and can be large for senior roles."
+  ],
+  "pendingChanges": [],
+  "notModelled": [
+   "Annual real property tax",
+   "VAT at 10% on most purchases",
+   "Annual work permit fees if an employer passes them on",
+   "Private health insurance"
+  ],
+  "coupleFiling": "elective"
+ }
+}

@@ -1,0 +1,815 @@
+{
+ "rulePackId": "dest-pt-2026",
+ "jurisdiction": "PT",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "pt-dl212",
+   "authority": "Government of Portugal",
+   "title": "Decree-Law 212/2026: income tax rates for 2026",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/decreto-lei-212-2026.pdf",
+   "jurisdiction": "PT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:59:00+08:00",
+   "publicationDate": "2026-11-04"
+  },
+  {
+   "sourceId": "pt-pwc-income",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Portugal: taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/portugal/individual/taxes-on-personal-income",
+   "jurisdiction": "PT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:24:00+08:00",
+   "publicationDate": "2026-10-03",
+   "notes": "Shows the 2026 rates before Decree-Law 212/2026."
+  },
+  {
+   "sourceId": "pt-cirs25",
+   "authority": "Autoridade Tributária e Aduaneira",
+   "title": "Personal income tax code, article 25: deductions from employment income",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs25.aspx",
+   "jurisdiction": "PT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:04:00+08:00"
+  },
+  {
+   "sourceId": "pt-cms-ias",
+   "authority": "CMS Portugal",
+   "title": "Annual update of the social support index for 2026",
+   "url": "https://cms.law/en/prt/news-information/annual-update-of-the-social-support-index-ias-value-for-2026",
+   "jurisdiction": "PT",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T05:05:00+08:00"
+  },
+  {
+   "sourceId": "pt-pwc-determination",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Portugal: income determination",
+   "url": "https://taxsummaries.pwc.com/portugal/individual/income-determination",
+   "jurisdiction": "PT",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:53:00+08:00",
+   "publicationDate": "2026-10-03"
+  },
+  {
+   "sourceId": "pt-pwc-other",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Portugal: other taxes",
+   "url": "https://taxsummaries.pwc.com/portugal/individual/other-taxes",
+   "jurisdiction": "PT",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:54:00+08:00",
+   "publicationDate": "2026-10-03"
+  },
+  {
+   "sourceId": "pt-pwc-ftc",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Portugal: foreign tax relief and tax treaties",
+   "url": "https://taxsummaries.pwc.com/portugal/individual/foreign-tax-relief-and-tax-treaties",
+   "jurisdiction": "PT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:58:00+08:00",
+   "publicationDate": "2026-10-03"
+  },
+  {
+   "sourceId": "pt-pwc-residence",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Portugal: residence",
+   "url": "https://taxsummaries.pwc.com/portugal/individual/residence",
+   "jurisdiction": "PT",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:57:00+08:00",
+   "publicationDate": "2026-10-03"
+  },
+  {
+   "sourceId": "pt-ebf58a",
+   "authority": "Autoridade Tributária e Aduaneira",
+   "title": "Tax benefits statute, article 58-A: research and innovation incentive",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/bf_rep/Pages/EBF58A.aspx",
+   "jurisdiction": "PT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:34:00+08:00"
+  },
+  {
+   "sourceId": "pt-ifici-leaflet",
+   "authority": "Autoridade Tributária e Aduaneira",
+   "title": "Leaflet on the tax incentive for scientific research and innovation",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/incentivos_investigacao.pdf",
+   "jurisdiction": "PT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:54:00+08:00"
+  },
+  {
+   "sourceId": "pt-pwc-incentives",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Portugal: other tax credits and incentives",
+   "url": "https://taxsummaries.pwc.com/portugal/individual/other-tax-credits-and-incentives",
+   "jurisdiction": "PT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:58:00+08:00"
+  },
+  {
+   "sourceId": "pt-santander-oe27",
+   "authority": "Santander Portugal",
+   "title": "State Budget 2027",
+   "url": "https://www.santander.pt/salto/orcamento-de-estado-2027",
+   "jurisdiction": "PT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:54:00+08:00"
+  },
+  {
+   "sourceId": "pt-dn-oe27",
+   "authority": "Diário de Notícias",
+   "title": "President says decision on the 2027 budget is made",
+   "url": "https://www.dn.pt/política/presidente-diz-j-ter-a-deciso-completamente-tomada-sobre-oe2027-vai-anunci-la-at-quarta-feira",
+   "jurisdiction": "PT",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:04:00+08:00",
+   "publicationDate": "2026-12-22",
+   "notes": "A related headline on the page reports that the budget was signed, with some provisions sent to the Constitutional Court afterwards."
+  },
+  {
+   "sourceId": "pt-treasury",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:33:00+08:00"
+  },
+  {
+   "sourceId": "pt-treasury-pt",
+   "authority": "Australian Treasury",
+   "title": "Portugal tax treaty",
+   "url": "https://treasury.gov.au/media-release/portugal-tax-treaty",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:33:00+08:00"
+  },
+  {
+   "sourceId": "pt-treasury-em",
+   "authority": "Australian Treasury",
+   "title": "Draft explanatory memorandum: Portugal convention",
+   "url": "https://treasury.gov.au/sites/default/files/2024-12/c2024-606663-em.pdf",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:33:00+08:00"
+  },
+  {
+   "sourceId": "pt-pwc-au",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Australia: foreign tax relief and tax treaties",
+   "url": "https://taxsummaries.pwc.com/australia/individual/foreign-tax-relief-and-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:34:00+08:00",
+   "publicationDate": "2026-10-12"
+  },
+  {
+   "sourceId": "pt-lo1-2026",
+   "authority": "Government of Portugal",
+   "title": "Organic Law 1/2026: nationality law",
+   "url": "https://www.madeira.gov.pt//Portals/25/Documentos/Legislacao/Lei_Organica_1_2026.pdf",
+   "jurisdiction": "PT",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:34:00+08:00",
+   "publicationDate": "2026-05-18"
+  },
+  {
+   "sourceId": "pt-aima-permanent",
+   "authority": "AIMA",
+   "title": "Permanent residence permit, article 80",
+   "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-permanente-art-80-o",
+   "jurisdiction": "PT",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T05:05:00+08:00"
+  },
+  {
+   "sourceId": "pt-expatica-dual",
+   "authority": "Expatica",
+   "title": "Does Portugal allow dual citizenship?",
+   "url": "https://www.expatica.com/pt/moving/visas/does-portugal-allow-dual-citizenship-2173947/",
+   "jurisdiction": "PT",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:16:00+08:00"
+  },
+  {
+   "sourceId": "pt-aima-hq",
+   "authority": "AIMA",
+   "title": "Residence permit for highly qualified activity, article 90",
+   "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-atividade-altamente-qualificada-art-90-o",
+   "jurisdiction": "PT",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:08:00+08:00"
+  },
+  {
+   "sourceId": "pt-aima-fees",
+   "authority": "AIMA",
+   "title": "Table of fees",
+   "url": "https://aima.gov.pt/documents/tabela-de-taxas-e-demais-encargos-a-cobrar-pelos-procedimentos-administrativos.pdf",
+   "jurisdiction": "PT",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:57:00+08:00",
+   "publicationDate": "2026-02-26"
+  },
+  {
+   "sourceId": "pt-vfs-remote",
+   "authority": "VFS Global for the Portuguese authorities",
+   "title": "Checklist: residence visa for remote work",
+   "url": "https://www.vfsglobal.com/one-pager/portugal/uae/english/pdf/dr-DIGITAL-NOMADS-pt.pdf",
+   "jurisdiction": "PT",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:05:00+08:00"
+  },
+  {
+   "sourceId": "pt-aima-ari",
+   "authority": "AIMA",
+   "title": "Residence permit for investment, article 90-A",
+   "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-investimento-art-90-o-a",
+   "jurisdiction": "PT",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:58:00+08:00"
+  },
+  {
+   "sourceId": "pt-aima-ari-faq",
+   "authority": "AIMA",
+   "title": "Residence for investment: frequently asked questions",
+   "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/autorizacao-de-residencia-para-investimento-ari",
+   "jurisdiction": "PT",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:57:00+08:00"
+  },
+  {
+   "sourceId": "pt-cuatrecasas",
+   "authority": "Cuatrecasas",
+   "title": "Changes to the foreigners law",
+   "url": "https://www.cuatrecasas.com/pt/portugal/laboral-1/art/alteracoes-lei-estrangeiros",
+   "jurisdiction": "PT",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:18:00+08:00"
+  },
+  {
+   "sourceId": "pt-cirs10a",
+   "authority": "Autoridade Tributária e Aduaneira",
+   "title": "Personal income tax code, article 10-A: loss of resident status",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/ra/Pages/irs10a.aspx",
+   "jurisdiction": "PT",
+   "domain": "exit",
+   "retrievedAt": "2026-12-25T05:04:00+08:00"
+  },
+  {
+   "sourceId": "pt-cimt17",
+   "authority": "Autoridade Tributária e Aduaneira",
+   "title": "Property transfer tax code, article 17",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIMT/Pages/cimt17.aspx",
+   "jurisdiction": "PT",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T05:04:00+08:00"
+  },
+  {
+   "sourceId": "pt-iscte-qs",
+   "authority": "Iscte",
+   "title": "Press item on Portuguese universities in the QS world ranking",
+   "url": "https://www.iscte-iul.pt/assets/files/resources/178616",
+   "jurisdiction": "PT",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:59:00+08:00",
+   "notes": "Refers to a list of 1,504 institutions, the size of the 2027 edition."
+  },
+  {
+   "sourceId": "pt-caisl",
+   "authority": "Carlucci American International School of Lisbon",
+   "title": "Fee schedule 2026-27",
+   "url": "https://www.caislisbon.org/join-us/fee-schedule",
+   "jurisdiction": "PT",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:57:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "pt",
+  "name": "Portugal",
+  "region": "europe",
+  "referencePlace": "Lisbon",
+  "currency": "EUR",
+  "taxYear": {
+   "label": "2026",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "worldwide",
+   "summary": "Portuguese residents are taxed on worldwide income. Wages use progressive rates, while most investment income is taxed at a flat 28%.",
+   "sourceIds": [
+    "pt-pwc-income",
+    "pt-pwc-determination"
+   ],
+   "confidence": "secondary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Personal income tax (IRS)",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "8342",
+       "rate": "0.122"
+      },
+      {
+       "over": "8342",
+       "upTo": "12587",
+       "rate": "0.152"
+      },
+      {
+       "over": "12587",
+       "upTo": "17838",
+       "rate": "0.207"
+      },
+      {
+       "over": "17838",
+       "upTo": "23089",
+       "rate": "0.236"
+      },
+      {
+       "over": "23089",
+       "upTo": "29397",
+       "rate": "0.306"
+      },
+      {
+       "over": "29397",
+       "upTo": "43090",
+       "rate": "0.346"
+      },
+      {
+       "over": "43090",
+       "upTo": "46566",
+       "rate": "0.431"
+      },
+      {
+       "over": "46566",
+       "upTo": "86634",
+       "rate": "0.446"
+      },
+      {
+       "over": "86634",
+       "upTo": null,
+       "rate": "0.48"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    },
+    {
+     "name": "Solidarity surcharge",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "80000",
+       "rate": "0"
+      },
+      {
+       "over": "80000",
+       "upTo": "250000",
+       "rate": "0.025"
+      },
+      {
+       "over": "250000",
+       "upTo": null,
+       "rate": "0.05"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": [
+    {
+     "name": "Personal income tax (IRS), joint return",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "16684",
+       "rate": "0.122"
+      },
+      {
+       "over": "16684",
+       "upTo": "25174",
+       "rate": "0.152"
+      },
+      {
+       "over": "25174",
+       "upTo": "35676",
+       "rate": "0.207"
+      },
+      {
+       "over": "35676",
+       "upTo": "46178",
+       "rate": "0.236"
+      },
+      {
+       "over": "46178",
+       "upTo": "58794",
+       "rate": "0.306"
+      },
+      {
+       "over": "58794",
+       "upTo": "86180",
+       "rate": "0.346"
+      },
+      {
+       "over": "86180",
+       "upTo": "93132",
+       "rate": "0.431"
+      },
+      {
+       "over": "93132",
+       "upTo": "173268",
+       "rate": "0.446"
+      },
+      {
+       "over": "173268",
+       "upTo": null,
+       "rate": "0.48"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    },
+    {
+     "name": "Solidarity surcharge, joint return",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "160000",
+       "rate": "0"
+      },
+      {
+       "over": "160000",
+       "upTo": "500000",
+       "rate": "0.025"
+      },
+      {
+       "over": "500000",
+       "upTo": null,
+       "rate": "0.05"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "employmentDeduction": {
+    "rate": "0.11",
+    "minimum": "4587.09",
+    "maximum": "999999999"
+   },
+   "sourceIds": [
+    "pt-dl212",
+    "pt-pwc-income",
+    "pt-cirs25",
+    "pt-cms-ias"
+   ],
+   "confidence": "primary",
+   "note": "Rates are from Decree-Law 212/2026, which cut the first six rates for all of 2026. The solidarity surcharge is read from PwC. The wage deduction is the larger of 8.54 times the social support index of EUR 537.13 and the employee's own social security contributions. A joint return is optional and splits income in two, so its bands are doubled. Applying the split to the surcharge follows PwC's description of the split in general terms."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Social security",
+     "rate": "0.11",
+     "floor": "0",
+     "ceiling": null
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "pt-pwc-other",
+    "pt-cirs25"
+   ],
+   "confidence": "secondary",
+   "note": "The contributions do reduce taxable wages, but that is already built into the employment deduction above, so this flag is off to avoid counting them twice. No ceiling is mentioned on the page read."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "flat",
+    "rate": "0.28",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignInterest": {
+    "kind": "flat",
+    "rate": "0.28",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignRent": {
+    "kind": "flat",
+    "rate": "0.25",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignShareGains": {
+    "kind": "flat",
+    "rate": "0.28",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "sourceIds": [
+    "pt-pwc-determination",
+    "pt-pwc-ftc"
+   ],
+   "confidence": "secondary",
+   "note": "Residential rent is generally taxed at 25% and other rent at 28%; the page does not separate foreign property. For listed shares, 10% of the gain is left out after two years, 20% after five and 30% after eight; the figure here is for shares held one to two years. Gains on shares held under 365 days join ordinary income for people with taxable income of EUR 86,634 or more."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "Portugal has no annual tax on total net wealth. Real estate is subject to municipal property tax.",
+   "sourceIds": [
+    "pt-pwc-other"
+   ],
+   "confidence": "secondary",
+   "note": "The page does not mention the extra municipal tax on high-value Portuguese property (AIMI), which was not confirmed."
+  },
+  "regimes": [
+   {
+    "id": "ifici",
+    "name": "Tax incentive for scientific research and innovation (IFICI)",
+    "years": 10,
+    "eligibility": "New residents who were not Portuguese tax residents in the previous five years, never used the non-habitual resident regime, and work in a listed research, innovation or highly qualified role with an eligible employer.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": "0.20",
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": {
+      "kind": "exempt"
+     },
+     "foreignInterest": {
+      "kind": "exempt"
+     },
+     "foreignRent": {
+      "kind": "exempt"
+     },
+     "foreignShareGains": {
+      "kind": "exempt"
+     }
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "pt-ebf58a",
+     "pt-ifici-leaflet",
+     "pt-pwc-incentives"
+    ],
+    "confidence": "primary",
+    "note": "Income from listed low-tax jurisdictions is taxed at 35% and foreign pensions are not exempt. Applications close on 15 January of the year after becoming resident. The incentive depends on the job, so each spouse needs a qualifying role. Whether the solidarity surcharge also applies was not confirmed."
+   }
+  ],
+  "taxResidence": {
+   "summary": "A person is resident after more than 183 days in any 12-month period touching the year, or with fewer days if they keep a home there intended as their main residence.",
+   "dayCount": 183,
+   "sourceIds": [
+    "pt-pwc-residence"
+   ],
+   "confidence": "secondary"
+  },
+  "treatyWithAustralia": {
+   "status": "signed_not_in_force",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "A treaty was signed on 30 November 2023 but is not on Treasury's in-force list. Once in force it would cap Australian tax on portfolio dividends and interest at 10%. It would let the former country tax a departed resident's gains only for sales within five years of leaving.",
+   "sourceIds": [
+    "pt-treasury",
+    "pt-treasury-pt",
+    "pt-treasury-em",
+    "pt-pwc-au"
+   ],
+   "confidence": "primary",
+   "note": "Until it is in force, Australian domestic withholding applies, so no caps are entered. PwC listed it as signed and not yet in force in October 2026."
+  },
+  "routes": [
+   {
+    "id": "highly-qualified-work",
+    "name": "Residence permit for highly qualified work (D3)",
+    "summary": "A work residence permit for a qualified job with a Portuguese employer that meets a minimum salary.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "494.60",
+     "currency": "EUR"
+    },
+    "minimumAnnualIncome": {
+     "amount": "25884",
+     "currency": "EUR"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "pt-aima-hq",
+     "pt-aima-fees",
+     "pt-cuatrecasas"
+    ],
+    "confidence": "primary",
+    "note": "The page gives EUR 2,157 a month, shown here over 12 months; pay is often split into 14. The page uses 2023 wage data, so the figure may be higher now. Fees are EUR 133 to assess and EUR 114.30 to issue, for two adults, and leave out the visa fee. Family can join without the usual two-year wait."
+   },
+   {
+    "id": "remote-work",
+    "name": "Residence visa for remote work (D8)",
+    "summary": "A residence visa for people employed or contracted by organisations outside Portugal, with income of at least four times the Portuguese minimum wage.",
+    "localWork": "conditional",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "494.60",
+     "currency": "EUR"
+    },
+    "minimumAnnualIncome": {
+     "amount": "46560",
+     "currency": "EUR"
+    },
+    "basis": "income",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "pt-vfs-remote",
+     "pt-santander-oe27",
+     "pt-aima-fees"
+    ],
+    "confidence": "secondary",
+    "note": "Worked out as four times the EUR 970 monthly minimum wage expected for 2027, over 12 months. The amounts required for family members and the visa fee were not confirmed."
+   },
+   {
+    "id": "own-income",
+    "name": "Residence visa for people living on their own income (D7)",
+    "summary": "A residence visa for people with steady passive income such as pensions, rent or dividends.",
+    "localWork": "conditional",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "income",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [],
+    "confidence": "unverified",
+    "note": "No official page with the current terms could be read. The income threshold, fees and right to work locally are not confirmed."
+   },
+   {
+    "id": "investment-funds",
+    "name": "Residence permit for investment (ARI, golden visa)",
+    "summary": "Residence in return for a qualifying investment, most often units in a Portuguese fund that holds no real estate.",
+    "localWork": "yes",
+    "minimumCapital": {
+     "amount": "500000",
+     "currency": "EUR"
+    },
+    "governmentFees": {
+     "amount": "18523.40",
+     "currency": "EUR"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "pt-aima-ari",
+     "pt-aima-ari-faq",
+     "pt-aima-fees"
+    ],
+    "confidence": "primary",
+    "note": "Fees are EUR 842.80 to assess and EUR 8,418.90 to issue per person at the in-person rate, for two adults; online rates are 25% lower. Renewals cost more on top. Other options start at EUR 250,000 for culture. The right to work was not stated on the pages read."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 5,
+   "yearsToCitizenshipMin": 10,
+   "yearsToCitizenshipMax": 10,
+   "dualCitizenship": "allowed",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Permanent residence needs five years with a temporary permit and basic Portuguese. Since 19 May 2026 citizenship needs 10 years of legal residence for most nationalities, including Australians.",
+   "sourceIds": [
+    "pt-lo1-2026",
+    "pt-aima-permanent",
+    "pt-aima-ari-faq",
+    "pt-expatica-dual"
+   ],
+   "confidence": "primary",
+   "note": "Citizens of the EU and Portuguese-speaking countries need seven years. A test on language, culture and history applies. Dual citizenship is read from a general guide only. Residence for investment needs seven days in Portugal in the first year and 14 in each later two-year period; day limits for other permits and military service were not confirmed."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "There is no general tax on unrealised gains when leaving. Gains deferred earlier in share exchanges, mergers or similar deals become taxable on departure.",
+   "sourceIds": [
+    "pt-cirs10a"
+   ],
+   "confidence": "primary",
+   "note": "The page read covers deferred share deals only. That nothing else is taxed on leaving is inferred from it."
+  },
+  "estateTax": {
+   "applies": true,
+   "summary": "There is no estate tax as such, but stamp duty of 10% applies to inheritances and gifts, with an extra 0.8% on gifts of property.",
+   "sourceIds": [
+    "pt-pwc-other"
+   ],
+   "confidence": "secondary",
+   "note": "Relief for spouses, children and parents, and whether assets outside Portugal are caught, were not covered on the page read."
+  },
+  "propertyForForeigners": {
+   "summary": "Non-residents pay property transfer tax of 7.5% on homes. The normal rates apply to residents, and the difference can be refunded to buyers who become resident within two years or let the home on qualifying terms.",
+   "sourceIds": [
+    "pt-cimt17"
+   ],
+   "confidence": "primary",
+   "note": "No page stating that foreigners may buy freely was opened."
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "University of Lisbon",
+     "rank": 237,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "University of Porto",
+     "rank": 255,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "NOVA University Lisbon",
+     "rank": 337,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "Carlucci American International School of Lisbon",
+    "low": "17756",
+    "high": "23532",
+    "currency": "EUR",
+    "schoolYear": "2026-27"
+   },
+   "sourceIds": [
+    "pt-iscte-qs",
+    "pt-caisl"
+   ],
+   "confidence": "secondary",
+   "note": "Fees are from the school. Ranks are from a press item held by Iscte, dated to the 2027 edition by its count of 1,504 institutions. One-off and capital fees are extra."
+  },
+  "watchOuts": [
+   "The tax treaty with Australia is signed but not in force, so Australian withholding is not capped by a treaty.",
+   "Citizenship now takes 10 years of legal residence for Australians.",
+   "The research and innovation incentive depends on the job and must be applied for by 15 January after the first year of residence.",
+   "Family members of some permit holders wait two years to join. Holders of highly qualified and investment permits are exempt, and so are minor children and the other parent of a minor child."
+  ],
+  "pendingChanges": [
+   {
+    "change": "The 2027 budget lifts each tax band by 3.88% and keeps the 2026 rates, so the first band ends at EUR 8,666 and the top rate starts above EUR 89,995. Parliament approved it on 24 November 2026 and press reports say the President has signed it. Its official publication was not confirmed.",
+    "effective": "2027-01-01",
+    "status": "announced",
+    "sourceIds": [
+     "pt-santander-oe27",
+     "pt-dn-oe27"
+    ]
+   },
+   {
+    "change": "The tax treaty with Australia will apply once both countries complete their approval steps.",
+    "effective": "Not set",
+    "status": "announced",
+    "sourceIds": [
+     "pt-treasury-pt",
+     "pt-treasury-em"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Child credit of EUR 600 for each dependant and other household credits",
+   "Minimum existence relief for low incomes",
+   "Extra municipal tax on high-value property",
+   "Share gain reductions after two, five and eight years",
+   "Reduced rates on long or moderate rents"
+  ],
+  "coupleFiling": "elective"
+ }
+}

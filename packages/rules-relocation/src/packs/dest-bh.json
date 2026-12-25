@@ -1,0 +1,467 @@
+{
+ "rulePackId": "dest-bh-2026",
+ "jurisdiction": "BH",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "bh-pwc-pit",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Bahrain: Taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/bahrain/individual/taxes-on-personal-income",
+   "jurisdiction": "BH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-07-26"
+  },
+  {
+   "sourceId": "bh-pwc-other",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Bahrain: Other taxes",
+   "url": "https://taxsummaries.pwc.com/bahrain/individual/other-taxes",
+   "jurisdiction": "BH",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-07-26"
+  },
+  {
+   "sourceId": "bh-pwc-res",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Bahrain: Residence",
+   "url": "https://taxsummaries.pwc.com/bahrain/individual/residence",
+   "jurisdiction": "BH",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-07-26"
+  },
+  {
+   "sourceId": "bh-deloitte-2026",
+   "authority": "Deloitte",
+   "title": "Bahrain Highlights 2026",
+   "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-bahrainhighlights-2026.pdf",
+   "jurisdiction": "BH",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "notes": "Updated February 2026."
+  },
+  {
+   "sourceId": "bh-issa",
+   "authority": "International Social Security Association",
+   "title": "The Kingdom of Bahrain: country profile",
+   "url": "https://www.issa.int/sites/default/files/documents/2025-10/The%20Kingdom%20of%20Bahrain_0.pdf",
+   "jurisdiction": "BH",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "bh-ey-sio",
+   "authority": "EY",
+   "title": "Bahrain introduces monthly wage-based social insurance contributions effective 1 January 2027",
+   "url": "https://taxnews.ey.com/news/2026-2735-bahrain-introduces-monthly-wage-based-social-insurance-contributions-effective-1-january-2027",
+   "jurisdiction": "BH",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-12-22"
+  },
+  {
+   "sourceId": "bh-enterprise-cit",
+   "authority": "Enterprise",
+   "title": "Bahrain is a vote away from its first broad corporate income tax",
+   "url": "https://enterpriseam.com/menaplus/2026/12/11/bahrain-is-a-vote-away-from-its-first-broad-corporate-income-tax-and-a-step-closer-to-the-gulf-bailout-it-needs/",
+   "jurisdiction": "BH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-12-11",
+   "notes": "News report on the draft law."
+  },
+  {
+   "sourceId": "bh-ey-permits",
+   "authority": "EY",
+   "title": "Bahrain hikes visa issuance fees, health care fees and monthly contributions for work permits effective 1 January 2026",
+   "url": "https://taxnews.ey.com/news/2026-0212-bahrain-hikes-visa-issuance-fees-health-care-fees-and-monthly-contributions-for-work-permits-effective-1-january-2026",
+   "jurisdiction": "BH",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-01-15"
+  },
+  {
+   "sourceId": "bh-lmra-permit",
+   "authority": "Labour Market Regulatory Authority",
+   "title": "New Work Permit",
+   "url": "https://lmra.gov.bh/en/page/show/106",
+   "jurisdiction": "BH",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2024-06-23",
+   "notes": "Fees on this page predate the 2026 increase."
+  },
+  {
+   "sourceId": "bh-golden-portal",
+   "authority": "Kingdom of Bahrain eServices",
+   "title": "Golden Residency Visa Issuance Request",
+   "url": "https://services.bahrain.bh/wps/portal/en/BSP/GSX-UI-EServiceDetails?esID=397",
+   "jurisdiction": "BH",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "notes": "The copy read still shows the former BHD 200,000 property threshold."
+  },
+  {
+   "sourceId": "bh-golden-release",
+   "authority": "Cision release carried by AAP",
+   "title": "Bahrain lowers Golden Residency property threshold",
+   "url": "https://aapnews.aap.com.au/news/cision20251126AE33899",
+   "jurisdiction": "BH",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2025-11-26"
+  },
+  {
+   "sourceId": "bh-trowers",
+   "authority": "Trowers & Hamlins",
+   "title": "Foreign real estate ownership in Bahrain and Saudi Arabia: 2026 reforms explained",
+   "url": "https://www.trowers.com/insights/2026/april/foreign-real-estate-ownership-in-bahrain-and-saudi-arabia-2026-reforms-explained",
+   "jurisdiction": "BH",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "bh-nationality-law",
+   "authority": "Legislation and Legal Opinion Commission, Bahrain",
+   "title": "Bahraini Citizenship Act 1963 (English text)",
+   "url": "https://www.lloc.gov.bh/FullEn/K0863.docx",
+   "jurisdiction": "BH",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "bh-qs-asu",
+   "authority": "QS TopUniversities",
+   "title": "Applied Science University, Bahrain profile",
+   "url": "https://topuniversities.com/universities/applied-science-university-bahrain",
+   "jurisdiction": "BH",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "bh-qs-uob",
+   "authority": "QS TopUniversities",
+   "title": "University of Bahrain profile",
+   "url": "https://www.topuniversities.com/universities/university-bahrain/undergrad",
+   "jurisdiction": "BH",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "bh-bsb-fees",
+   "authority": "The British School of Bahrain",
+   "title": "Tuition fee schedule 2026-2027",
+   "url": "https://www.britishschoolbahrain.com/sites/school97/files/2026-06/bsb_tuition_fee_schedule_2026-2027.pdf",
+   "jurisdiction": "BH",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "notes": "The table lists 47 partners. No date is shown on the page."
+  },
+  {
+   "sourceId": "au-treasury-tiea",
+   "authority": "Australian Treasury",
+   "title": "Tax information exchange agreements",
+   "url": "https://treasury.gov.au/tax-treaties/tax-information-exchange-agreements",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "bh",
+  "name": "Bahrain",
+  "region": "middle-east",
+  "referencePlace": "Manama",
+  "currency": "BHD",
+  "taxYear": {
+   "label": "2026 (no personal income tax)",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "none",
+   "summary": "There is no personal income tax. Employees pay a small social insurance contribution instead.",
+   "sourceIds": [
+    "bh-pwc-pit",
+    "bh-deloitte-2026"
+   ],
+   "confidence": "secondary"
+  },
+  "incomeTax": {
+   "layers": [],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "bh-pwc-pit",
+    "bh-deloitte-2026"
+   ],
+   "confidence": "secondary"
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Unemployment insurance (expatriate employee share)",
+     "rate": "0.01",
+     "floor": "0",
+     "ceiling": "48000"
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "bh-deloitte-2026",
+    "bh-pwc-other",
+    "bh-issa"
+   ],
+   "confidence": "secondary",
+   "note": "The rate is 1% of insured wages up to BHD 4,000 a month, shown here as BHD 48,000 a year. The employer separately pays 3% for work injury cover."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "exempt"
+   },
+   "foreignInterest": {
+    "kind": "exempt"
+   },
+   "foreignRent": {
+    "kind": "exempt"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "bh-pwc-pit"
+   ],
+   "confidence": "secondary",
+   "note": "PwC states that capital gains and income not paid in Bahrain are not taxed."
+  },
+  "creditsForeignTax": false,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "There is no net wealth tax.",
+   "sourceIds": [
+    "bh-pwc-other",
+    "bh-deloitte-2026"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [],
+  "taxResidence": {
+   "summary": "Residence is not defined for personal tax because there is no personal income tax.",
+   "dayCount": null,
+   "sourceIds": [
+    "bh-pwc-res"
+   ],
+   "confidence": "secondary"
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "Australia has no income tax treaty with Bahrain, so Australian non-treaty withholding rates apply and no treaty article limits Australian tax on gains deferred at departure. A tax information exchange agreement has been in force since December 2012.",
+   "sourceIds": [
+    "au-treasury-treaties",
+    "au-treasury-tiea"
+   ],
+   "confidence": "primary",
+   "note": "Status rests on Bahrain not appearing in the Treasury list."
+  },
+  "routes": [
+   {
+    "id": "employer-work-permit",
+    "name": "Employer-sponsored work permit",
+    "summary": "A one-year or two-year permit applied for by the employer and tied to the job.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "bh-lmra-permit",
+     "bh-ey-permits"
+    ],
+    "confidence": "primary",
+    "note": "The regulator's page confirms the employer application and permit terms. From January 2026 a 12-month permit costs BHD 105 plus BHD 90 for health care, and EY describes these as higher hiring costs for employers."
+   },
+   {
+    "id": "golden-residency-employee",
+    "name": "Golden Residency for long-term employees",
+    "summary": "Long-term residence for employees who have lived in Bahrain for five years with an average salary above BHD 2,000 a month.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "608",
+     "currency": "BHD"
+    },
+    "minimumAnnualIncome": {
+     "amount": "24000",
+     "currency": "BHD"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "bh-golden-portal",
+     "bh-trowers"
+    ],
+    "confidence": "primary",
+    "note": "BHD 2,000 a month times 12. Fees are BHD 304 a person, shown for two people. The 10-year renewable term and full work rights are from Trowers & Hamlins."
+   },
+   {
+    "id": "golden-residency-property",
+    "name": "Golden Residency through property",
+    "summary": "A 10-year renewable permit with work rights and family sponsorship for owners of property worth at least BHD 130,000.",
+    "localWork": "yes",
+    "minimumCapital": {
+     "amount": "130000",
+     "currency": "BHD"
+    },
+    "governmentFees": {
+     "amount": "608",
+     "currency": "BHD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "bh-golden-release",
+     "bh-trowers",
+     "bh-golden-portal"
+    ],
+    "confidence": "secondary",
+    "note": "The threshold was cut from BHD 200,000 in late 2025. The government service page read still showed the old figure. Fees are BHD 304 a person, shown for two people."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": null,
+   "yearsToCitizenshipMin": 25,
+   "yearsToCitizenshipMax": null,
+   "dualCitizenship": "unknown",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Golden Residency is a 10-year renewable status. Citizenship needs 25 consecutive years of residence, Arabic and registered property in Bahrain, and is granted by decree.",
+   "sourceIds": [
+    "bh-nationality-law",
+    "bh-trowers"
+   ],
+   "confidence": "primary",
+   "note": "The Act was read on the government legislation site, and the 10-year term on a law firm page. The text read has no general rule on keeping a former nationality, and later amendments were not checked, so the dual citizenship rule is not confirmed."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "There is no personal income tax, so no exit tax arises on leaving.",
+   "sourceIds": [
+    "bh-pwc-pit"
+   ],
+   "confidence": "secondary",
+   "note": "Follows from the absence of personal income tax; no page addresses an exit tax by name."
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "There is no inheritance or estate tax.",
+   "sourceIds": [
+    "bh-deloitte-2026"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "Foreigners may own freehold property in designated zones, including Amwaj Islands, Diyar Al Muharraq and Durrat Al Bahrain. Purchases outside those zones are generally closed to them.",
+   "sourceIds": [
+    "bh-trowers"
+   ],
+   "confidence": "secondary"
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "Applied Science University",
+     "rank": 655,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "University of Bahrain",
+     "rank": 951,
+     "ranking": "QS World University Rankings 2027 (band 951-1000)"
+    }
+   ],
+   "schoolFee": {
+    "school": "The British School of Bahrain",
+    "low": "6342",
+    "high": "9081",
+    "currency": "BHD",
+    "schoolYear": "2026-2027"
+   },
+   "sourceIds": [
+    "bh-qs-asu",
+    "bh-qs-uob",
+    "bh-bsb-fees"
+   ],
+   "confidence": "secondary",
+   "note": "Fees are for Years 7 to 13 from the school's own schedule. The rank shown for the University of Bahrain is the top of its published band."
+  },
+  "watchOuts": [
+   "Without a tax treaty, nothing overrides Australian domestic tax on Australian income or on gains deferred at departure.",
+   "A draft 10% business tax before parliament in December 2026 would also reach individuals who provide commercial services.",
+   "The Australian Government's Smartraveller regional alert of 12 August 2026 describes the Middle East security situation as unpredictable."
+  ],
+  "pendingChanges": [
+   {
+    "change": "Social insurance contributions will be calculated on each month's actual wage instead of the January wage. The change concerns the wage base, and the report gives no new rates.",
+    "effective": "2027-01-01",
+    "status": "enacted",
+    "sourceIds": [
+     "bh-ey-sio"
+    ]
+   },
+   {
+    "change": "Work permit, health care and monthly foreign worker charges rise in steps each year to 2029.",
+    "effective": "2027-01-01",
+    "status": "enacted",
+    "sourceIds": [
+     "bh-ey-permits"
+    ]
+   },
+   {
+    "change": "A draft law would bring in a 10% tax on business profits, covering companies and individuals providing commercial services. Reported thresholds are BHD 200,000 of profit and BHD 1 million of revenue.",
+    "effective": "Not confirmed; the law had not passed when reported on 11 December 2026",
+    "status": "proposed",
+    "sourceIds": [
+     "bh-enterprise-cit"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Municipal taxes and stamp duties",
+   "Work permit and health care charges where an employer passes them on",
+   "Compulsory health cover for Golden Residency"
+  ],
+  "coupleFiling": "elective"
+ }
+}

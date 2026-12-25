@@ -1,3 +1,4 @@
+import { departureTaxPack } from "@paymentcalcs/rules-au";
 import type { FaqItem } from "../components/seo/faq-section";
 
 /**
@@ -832,6 +833,53 @@ export const CALCULATOR_FAQS: Record<string, FaqItem[]> = {
       question: "Do self-employed people get super?",
       answer:
         "Not from an employer. The super guarantee is an obligation on employers, and a sole trader has none, so no guarantee contribution arises from the business itself. Super for a self-employed person therefore comes from personal contributions paid into a fund out of business income. Those contributions can be claimed as a deduction where the conditions are met, and they count towards the concessional cap alongside any employer or salary sacrifice amounts from other work. Switching this calculator to self-employed removes the employer figure and measures personal contributions against the whole cap.",
+    },
+  ],
+  "AU-PAY-017": [
+    {
+      question: "Does Australia have an exit tax?",
+      answer:
+        "There's no tax with that name, but leaving can work like one. When you stop being an Australian tax resident, CGT event I1 treats you as selling most of your investments at market value, including shares, funds, crypto and private company shares. Australian real estate is left out because Australia can still tax it later. You can choose to put the tax off, but the choice covers every asset or none and keeps them in the Australian tax net. This calculator works out the tax both ways.",
+    },
+    {
+      question: "Do I pay capital gains tax on my home if I move overseas?",
+      answer:
+        `It depends on when you sell. Selling before you leave keeps the full main residence exemption. If you sell while you're a foreign resident, you generally lose the exemption for the whole time you owned it. If you let the home and move back before selling, up to ${departureTaxPack.rules.mainResidenceAbsenceYears} years of absence can stay exempt. The 2026 capital gains changes add an unsettled question for people who are overseas on 30 June 2027, so the calculator shows that as a separate warning with an amount.`,
+    },
+    {
+      question: "Do Australians living overseas still pay Australian tax?",
+      answer:
+        "Once you're a foreign resident, Australia taxes only your Australian income and gains, such as rent and property you keep here. There's no tax-free threshold on rent, and no Medicare levy. Tax on interest and unfranked dividends is usually held back before you're paid, and franked dividends have no further Australian tax. The country you move to applies its own rules to the rest. The calculator adds up both sides for each year.",
+    },
+    {
+      question: "Will moving to Dubai, Singapore or another low-tax country leave me better off?",
+      answer:
+        "Not always. Tax is one part of the result. Rent for a home like yours, international school fees and the growth you give up by selling property can outweigh the tax saved. The calculator includes living costs from the start and sells up both households at the same date, so the comparison is like for like. You can switch parts off to see what each one does.",
+    },
+    {
+      question: "Which countries can I compare with Australia?",
+      answer:
+        "The calculator covers 32 places: Andorra, the Bahamas, Bahrain, Bermuda, the Cayman Islands, Cyprus, Greece, Hong Kong, Ireland, the Isle of Man, Italy, Japan, Malaysia, Malta, Mauritius, Monaco, New Zealand, Panama, Portugal, Qatar, Saudi Arabia, Singapore, Sint Maarten, Spain, Switzerland, Thailand, the United Arab Emirates, the United Kingdom, Uruguay, and the United States with separate results for California, Florida or Texas, and New York City. Each has its own income tax, tax on investments, newcomer concessions, visa routes, rent and school costs.",
+    },
+    {
+      question: "How do the July 2027 capital gains changes affect leaving?",
+      answer:
+        "Growth up to 30 June 2027 keeps the capital gains discount. Growth after that is measured against a cost base that rises with inflation and faces a minimum tax. Leaving before the change means all of the gain falls under the older rules. Time spent as a foreign resident reduces both the discount and the inflation adjustment. Change the month you leave to see the difference.",
+    },
+    {
+      question: "How do I stop being an Australian tax resident?",
+      answer:
+        "There's no form or fixed number of days. The Tax Office looks at the facts: where you live, whether you've set up a permanent home overseas, what ties you keep here and how long you plan to be away. A short contract, or family who stay in Australia, can mean you remain a resident. This calculator assumes residency ends in the month you choose and can't test whether it does. Use the [income tax calculator](/au/pay-tax/income-tax-calculator) for a normal resident year.",
+    },
+    {
+      question: "What happens to my super when I leave Australia?",
+      answer:
+        "It stays where it is. Leaving doesn't trigger tax on super, and it doesn't let citizens or permanent residents withdraw it early. A self-managed fund needs its control to stay in Australia, so a long absence can put its tax status at risk. The calculator explains these rules and doesn't work out super amounts. For contributions while you're here, use the [salary sacrifice and super contributions calculator](/au/pay-tax/super-contributions-calculator).",
+    },
+    {
+      question: "How reliable are the overseas figures?",
+      answer:
+        "Each fact carries a label showing whether it was read on an official page, in a professional summary, or not confirmed at all, with the date and a link. Tax rates come from published schedules. Rent uses housing allowances published for government staff, and is an estimate for some places. Visa rules change often. The evidence register in section 12 lists what stands behind each destination.",
     },
   ],
   "GL-SAVE-002": [

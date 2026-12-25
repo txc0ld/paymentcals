@@ -1,0 +1,495 @@
+{
+ "rulePackId": "dest-bm-2026",
+ "jurisdiction": "BM",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "bm-payroll-2027",
+   "authority": "Government of Bermuda",
+   "title": "Calculating Payroll Tax for the period January 1 2027 to March 31 2027",
+   "url": "https://www.gov.bm/articles/calculating-payroll-tax-2027",
+   "jurisdiction": "BM",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:22:00+08:00"
+  },
+  {
+   "sourceId": "bm-payroll-2026",
+   "authority": "Government of Bermuda",
+   "title": "Calculating Payroll Tax for the period April 1 2026 to March 31 2027",
+   "url": "https://www.gov.bm/articles/calculating-payroll-tax-2026",
+   "jurisdiction": "BM",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:21:00+08:00"
+  },
+  {
+   "sourceId": "bm-gazette-cuts",
+   "authority": "The Royal Gazette",
+   "title": "Sweeping round of payroll tax cuts given green light by MPs",
+   "url": "https://www.royalgazette.com/politics/news/article/20261206/sweeping-round-of-payroll-tax-cuts-given-green-light-by-mps/",
+   "jurisdiction": "BM",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:21:00+08:00",
+   "publicationDate": "2026-12-06"
+  },
+  {
+   "sourceId": "bm-pwc-other",
+   "authority": "PwC",
+   "title": "Bermuda: Individual, other taxes",
+   "url": "https://taxsummaries.pwc.com/Bermuda/Individual/Other-taxes",
+   "jurisdiction": "BM",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:20:00+08:00",
+   "notes": "Last reviewed 16 October 2026."
+  },
+  {
+   "sourceId": "bm-pwc-income",
+   "authority": "PwC",
+   "title": "Bermuda: Individual, taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/bermuda/individual/taxes-on-personal-income",
+   "jurisdiction": "BM",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:22:00+08:00",
+   "notes": "Last reviewed 16 October 2026."
+  },
+  {
+   "sourceId": "bm-pwc-residence",
+   "authority": "PwC",
+   "title": "Bermuda: Individual, residence",
+   "url": "https://taxsummaries.pwc.com/bermuda/individual/residence",
+   "jurisdiction": "BM",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:22:00+08:00",
+   "notes": "Last reviewed 19 February 2026."
+  },
+  {
+   "sourceId": "bm-careyolsen-private",
+   "authority": "Carey Olsen (Legal 500)",
+   "title": "Private Client Guide 2025: Bermuda",
+   "url": "https://www.careyolsen.com/sites/default/files/uploads/Private%20Client%20Guide%202025%20-%20Bermuda%20%28Legal%20500%29.pdf",
+   "jurisdiction": "BM",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T04:36:00+08:00"
+  },
+  {
+   "sourceId": "bm-careyolsen-pension",
+   "authority": "Carey Olsen",
+   "title": "Bermuda National Pension Scheme briefing",
+   "url": "https://www.careyolsen.com/briefing/pdf_generate/1540",
+   "jurisdiction": "BM",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:22:00+08:00",
+   "publicationDate": "2024-04-30"
+  },
+  {
+   "sourceId": "bm-issa",
+   "authority": "International Social Security Association",
+   "title": "Social security programs: Bermuda",
+   "url": "https://www.issa.int/sites/default/files/documents/2026-09/Bermuda.pdf",
+   "jurisdiction": "BM",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:23:00+08:00"
+  },
+  {
+   "sourceId": "bm-permit-policy",
+   "authority": "Government of Bermuda",
+   "title": "Bermuda Work Permit Policy 2026: what you need to know",
+   "url": "https://www.gov.bm/articles/bermuda-work-permit-policy-2026-what-you-need-to-know",
+   "jurisdiction": "BM",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "bm-immigration-fees",
+   "authority": "Government of Bermuda",
+   "title": "All immigration fees",
+   "url": "https://www.gov.bm/all-immigration-fees",
+   "jurisdiction": "BM",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "bm-eirc-policy",
+   "authority": "Government of Bermuda",
+   "title": "The Economic Investment Residential Certificate Policy, June 2024",
+   "url": "https://www.gov.bm/sites/default/files/2024-06/The-Economic-Investment-Residential-Certificate-Policy-June%202024.pdf",
+   "jurisdiction": "BM",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:21:00+08:00"
+  },
+  {
+   "sourceId": "bm-prc",
+   "authority": "Government of Bermuda",
+   "title": "Permanent Resident's Certificate",
+   "url": "https://www.gov.bm/node/13121",
+   "jurisdiction": "BM",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:22:00+08:00"
+  },
+  {
+   "sourceId": "uk-botc",
+   "authority": "UK Home Office",
+   "title": "Naturalisation as a BOTC at discretion",
+   "url": "https://gov.uk/government/publications/naturalisation-as-a-botc-nationality-policy-guidance/naturalisation-as-a-botc-at-discretion-accessible",
+   "jurisdiction": "GB",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:37:00+08:00"
+  },
+  {
+   "sourceId": "uk-bm-profile",
+   "authority": "HM Passport Office",
+   "title": "Bermuda: knowledge base profile",
+   "url": "https://www.gov.uk/government/publications/bermuda-knowledge-base-profile/bermuda-knowledge-base-profile",
+   "jurisdiction": "GB",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:43:00+08:00"
+  },
+  {
+   "sourceId": "bm-conyers-property",
+   "authority": "Conyers",
+   "title": "Acquiring Property in Bermuda",
+   "url": "https://www.conyers.com/wp-content/uploads/2025/03/Acquiring_Property_in_Bermuda_BDA.pdf",
+   "jurisdiction": "BM",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:21:00+08:00"
+  },
+  {
+   "sourceId": "bm-stamp-duty",
+   "authority": "Government of Bermuda",
+   "title": "Stamp duty: tax on legal transactions",
+   "url": "https://www.gov.bm/stamp-duty-tax-legal-transactions",
+   "jurisdiction": "BM",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:22:00+08:00"
+  },
+  {
+   "sourceId": "bm-warwick",
+   "authority": "Warwick Academy",
+   "title": "Fees",
+   "url": "https://www.warwick.bm/fees",
+   "jurisdiction": "BM",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:22:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:24:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-tiea",
+   "authority": "Australian Treasury",
+   "title": "Tax information exchange agreements",
+   "url": "https://treasury.gov.au/tax-treaties/tax-information-exchange-agreements",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:22:00+08:00"
+  },
+  {
+   "sourceId": "qs-2027",
+   "authority": "QS Quacquarelli Symonds",
+   "title": "QS World University Rankings 2027",
+   "url": "https://www.topuniversities.com/world-university-rankings?page=-3",
+   "jurisdiction": "GB",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-06-18",
+   "notes": "The country rows were not readable, so the absence of local universities was not checked against the full table."
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "bm",
+  "name": "Bermuda",
+  "region": "americas",
+  "referencePlace": "Hamilton",
+  "currency": "BMD",
+  "taxYear": {
+   "label": "Rates for 1 January to 31 March 2027 (fiscal year 2026-27)",
+   "startMonth": 4
+  },
+  "taxSystem": {
+   "kind": "none",
+   "summary": "Bermuda has no personal income tax, capital gains tax or wealth tax. Pay for work is subject to a progressive payroll tax shared between employer and employee.",
+   "sourceIds": [
+    "bm-pwc-income",
+    "bm-careyolsen-private"
+   ],
+   "confidence": "secondary"
+  },
+  "incomeTax": {
+   "layers": [],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "bm-pwc-income"
+   ],
+   "confidence": "secondary",
+   "note": "No personal income tax. The employee share of payroll tax is modelled under social contributions because it applies only to pay and stops at a cap."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Payroll tax, employee share: first 48,000",
+     "rate": "0.0025",
+     "floor": "0",
+     "ceiling": "48000"
+    },
+    {
+     "name": "Payroll tax, employee share: 48,000 to 96,000",
+     "rate": "0.045",
+     "floor": "48000",
+     "ceiling": "96000"
+    },
+    {
+     "name": "Payroll tax, employee share: 96,000 to 200,000",
+     "rate": "0.1075",
+     "floor": "96000",
+     "ceiling": "200000"
+    },
+    {
+     "name": "Payroll tax, employee share: 200,000 to 500,000",
+     "rate": "0.12",
+     "floor": "200000",
+     "ceiling": "500000"
+    },
+    {
+     "name": "Payroll tax, employee share: 500,000 to 1,000,000",
+     "rate": "0.125",
+     "floor": "500000",
+     "ceiling": "1000000"
+    },
+    {
+     "name": "Social insurance (flat BMD 39.25 a week)",
+     "rate": "1",
+     "floor": "0",
+     "ceiling": "2041"
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "bm-payroll-2027",
+    "bm-payroll-2026",
+    "bm-pwc-other",
+    "bm-issa",
+    "bm-careyolsen-pension"
+   ],
+   "confidence": "secondary",
+   "note": "Payroll tax bands from 1 January 2027 were read on the government site (primary). Pay above BMD 1,000,000 is not taxed; that cap is stated on the page for the April 2026 bands. An employer may deduct the employee share from pay but does not have to. The flat weekly social insurance contribution comes from PwC and is modelled as 100% of the first BMD 2,041 of pay (39.25 x 52); the ISSA profile still shows the earlier BMD 37.65. The 5% occupational pension is left out because Carey Olsen reported in April 2024 that compulsory enrolment of non-Bermudian employees had not started; whether it has started since is not confirmed."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "exempt"
+   },
+   "foreignInterest": {
+    "kind": "exempt"
+   },
+   "foreignRent": {
+    "kind": "exempt"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "bm-pwc-income",
+    "bm-careyolsen-private",
+    "bm-payroll-2026"
+   ],
+   "confidence": "secondary",
+   "note": "Payroll tax can reach dividends from local companies paid to people who work for them. Overseas portfolio income is outside it."
+  },
+  "creditsForeignTax": false,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "There is no net wealth tax. Owners of Bermuda real estate pay an annual land tax based on rental value.",
+   "sourceIds": [
+    "bm-careyolsen-private"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [],
+  "taxResidence": {
+   "summary": "There is no income tax residence test. Non-Bermudians need immigration permission, such as a work permit, to live and work on the island.",
+   "dayCount": null,
+   "sourceIds": [
+    "bm-pwc-residence",
+    "bm-careyolsen-private"
+   ],
+   "confidence": "secondary"
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "Bermuda is not on the Treasury list of income tax treaties. A tax information exchange agreement has been in force since 6 August 2007, but it does not cap Australian withholding tax or allocate taxing rights over deferred share gains.",
+   "sourceIds": [
+    "au-treasury-treaties",
+    "au-treasury-tiea"
+   ],
+   "confidence": "primary",
+   "note": "The Treasury list shows no last-updated date. The information exchange agreement was signed on 10 November 2005."
+  },
+  "routes": [
+   {
+    "id": "standard-work-permit",
+    "name": "Standard work permit",
+    "summary": "A Bermuda employer applies after advertising the job locally, and permits run for one to five years. A spouse can come too if the base salary is at least BMD 60,000 and health cover is in place.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "bm-permit-policy",
+     "bm-immigration-fees",
+     "bm-prc"
+    ],
+    "confidence": "primary",
+    "note": "The permit fee ranges from BMD 1,015 for one year to BMD 6,510 for five years. The page does not say who bears it, so it is not counted as a cost to the household."
+   },
+   {
+    "id": "economic-investment-residential-certificate",
+    "name": "Economic Investment and Residential Certificate",
+    "summary": "A qualifying investment of BMD 2.5 million, kept for at least five years, gives an indefinite right to live in Bermuda and seek work. The holder has to spend at least 90 days a year there for the first five years.",
+    "localWork": "yes",
+    "minimumCapital": {
+     "amount": "2500000",
+     "currency": "BMD"
+    },
+    "governmentFees": {
+     "amount": "5510",
+     "currency": "BMD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "bm-eirc-policy",
+     "bm-immigration-fees"
+    ],
+    "confidence": "primary",
+    "note": "The fee is BMD 2,755 each for the applicant and spouse on the current fee list. Dependants need a work permit to work. The certificate itself is indefinite residence; the policy does not describe a path to Bermudian status."
+   },
+   {
+    "id": "residential-certificate-property-owner",
+    "name": "Residential Certificate for property owners",
+    "summary": "Owners of qualifying Bermuda property can apply for a certificate to live there without a job. A licence to buy is needed first.",
+    "localWork": "no",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "5510",
+     "currency": "BMD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "bm-immigration-fees",
+     "bm-conyers-property"
+    ],
+    "confidence": "unverified",
+    "note": "The fee of BMD 2,755 each is on the government fee list. The eligibility conditions, the absence of work rights and the minimum property value for this category were not confirmed on a government page."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 20,
+   "yearsToCitizenshipMin": 21,
+   "yearsToCitizenshipMax": null,
+   "dualCitizenship": "allowed",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "A Permanent Resident's Certificate generally needs 20 years of ordinary residence, or 15 years for the parent of a child with Bermudian status. Naturalisation as a British Overseas Territories Citizen needs five years of residence and 12 months free of time limits on stay, and does not by itself give Bermudian status.",
+   "sourceIds": [
+    "bm-prc",
+    "uk-botc",
+    "uk-bm-profile"
+   ],
+   "confidence": "primary",
+   "note": "The 21-year figure is derived: 20 years to the certificate plus 12 months without a time limit on stay. The language requirement is sufficient English, usually assumed. The application fee for the 20-year certificate is BMD 10,000. Military service obligations were not checked."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "Bermuda does not charge an exit tax.",
+   "sourceIds": [
+    "bm-careyolsen-private"
+   ],
+   "confidence": "secondary"
+  },
+  "estateTax": {
+   "applies": true,
+   "summary": "Stamp duty applies to Bermuda property in an estate at rates from nil on the first BMD 100,000 up to 21% above BMD 2 million. Gifts by will to a surviving spouse, a designated family homestead and assets outside Bermuda are exempt.",
+   "sourceIds": [
+    "bm-careyolsen-private"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "Non-Bermudians need a licence, with a fee of 12.5% of the value for a freehold house and 8% for a leasehold condominium. Freehold houses are open to them only above an annual rental value of BMD 126,000, and stamp duty of up to 7.35% also applies.",
+   "sourceIds": [
+    "bm-conyers-property",
+    "bm-stamp-duty"
+   ],
+   "confidence": "secondary"
+  },
+  "education": {
+   "universities": [],
+   "schoolFee": {
+    "school": "Warwick Academy",
+    "low": "24267",
+    "high": "24267",
+    "currency": "BMD",
+    "schoolYear": "2026/27"
+   },
+   "sourceIds": [
+    "bm-warwick",
+    "qs-2027"
+   ],
+   "confidence": "secondary",
+   "note": "The fee is from the school's own page, which shows one tuition for all years in dollars. No Bermuda institution was found in the QS 2027 ranking, but the full table was not readable."
+  },
+  "watchOuts": [
+   "Health insurance is compulsory and the employee usually pays half of the premium.",
+   "Payroll tax bands are set each fiscal year, and rates after 31 March 2027 had not been published when this was checked.",
+   "Buying a home involves a licence fee on top of stamp duty for non-Bermudians."
+  ],
+  "pendingChanges": [
+   {
+    "change": "Employee payroll tax falls from 7.75% to 4.5% on pay between BMD 48,000 and 96,000 and rises from 11.5% to 12% between BMD 200,000 and 500,000. These rates are already used here.",
+    "effective": "1 January 2027",
+    "status": "announced",
+    "sourceIds": [
+     "bm-payroll-2027",
+     "bm-gazette-cuts"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Compulsory health insurance premiums (employee share about BMD 230 to 265 a month on the basic plans)",
+   "Occupational pension contributions of 5%",
+   "Employers that choose not to pass on the employee share of payroll tax",
+   "Payroll tax on dividends from a local company the person works for",
+   "Annual land tax"
+  ],
+  "coupleFiling": "elective"
+ }
+}

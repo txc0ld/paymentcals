@@ -1,0 +1,601 @@
+{
+ "rulePackId": "dest-th-2026",
+ "jurisdiction": "TH",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "th-pwc-pit",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Thailand - Individual - Taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/Thailand/Individual/Taxes-on-personal-income",
+   "jurisdiction": "TH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:20:00+08:00",
+   "notes": "Page shows last reviewed 24 August 2026."
+  },
+  {
+   "sourceId": "th-pwc-booklet",
+   "authority": "PwC Thailand",
+   "title": "Thai Tax 2026/27 Booklet",
+   "url": "https://www.pwc.com/th/en/tax/assets/thai-tax/2026-2027/thai-tax-booklet-2026-27.pdf",
+   "jurisdiction": "TH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:20:00+08:00",
+   "notes": "The inheritance tax section at the end of the booklet was not read."
+  },
+  {
+   "sourceId": "th-boi-ltr",
+   "authority": "Thailand Board of Investment",
+   "title": "Long-Term Resident visa brochure 2026",
+   "url": "https://ltr.boi.go.th/documents/BOI_LTR_brochure_2026.pdf",
+   "jurisdiction": "TH",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "The Treasury (Australia)",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "au-ato-th-treaty",
+   "authority": "Australian Taxation Office",
+   "title": "Synthesised text: Australia-Thailand tax treaty",
+   "url": "https://www.ato.gov.au/law/view/pdf/mli/thailand.pdf",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "th-kpmg-157",
+   "authority": "KPMG Thailand",
+   "title": "Tax News Flash 157: Social Security wage ceiling",
+   "url": "https://assets.kpmg.com/content/dam/kpmg/th/pdf/2026/01/th-tax-news-flash-issue-157.pdf",
+   "jurisdiction": "TH",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "th-kpmg-158",
+   "authority": "KPMG Thailand",
+   "title": "Tax News Flash 158: LTR visa",
+   "url": "https://assets.kpmg.com/content/dam/kpmgsites/th/pdf/tax-news-flash/th-tax-news-flash-issue-158.pdf.coredownload.inline.pdf",
+   "jurisdiction": "TH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "th-mfa-ltr",
+   "authority": "Ministry of Foreign Affairs, Thailand",
+   "title": "LTR infographics",
+   "url": "https://image.mfa.go.th/mfa/0/BwVYVon5N0/LTR-Infographics.pdf",
+   "jurisdiction": "TH",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "th-deloitte",
+   "authority": "Deloitte",
+   "title": "Thailand Highlights 2026",
+   "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-thailandhighlights-2026.pdf",
+   "jurisdiction": "TH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "th-lawonline",
+   "authority": "ThaiLawOnline",
+   "title": "Thailand remittance tax tracker",
+   "url": "https://www.thailawonline.com/thailand-remittance-tax-exemption-status/",
+   "jurisdiction": "TH",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:30:00+08:00",
+   "notes": "Law firm page, used only for the status of the draft exemption. Last checked by the firm in October 2026."
+  },
+  {
+   "sourceId": "th-gov-pr",
+   "authority": "Government of Thailand portal",
+   "title": "Residence permit under the annual quota",
+   "url": "https://www.thailand.go.th/event-detail/001_01_150",
+   "jurisdiction": "TH",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "th-gov-nat",
+   "authority": "Government of Thailand portal",
+   "title": "Can foreigners working in Thailand apply for Thai nationality?",
+   "url": "https://www.thailand.go.th/event-detail/007_006",
+   "jurisdiction": "TH",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "th-lawonline-cit",
+   "authority": "ThaiLawOnline",
+   "title": "Thai citizenship by naturalisation",
+   "url": "https://www.thailawonline.com/glossary/thai-citizenship/",
+   "jurisdiction": "TH",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:30:00+08:00",
+   "notes": "Law firm page"
+  },
+  {
+   "sourceId": "th-gov-property",
+   "authority": "Government of Thailand portal",
+   "title": "Foreign property ownership in Thailand",
+   "url": "https://thailand.go.th/useful-information-detail/010_012",
+   "jurisdiction": "TH",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "th-mfa-nonb",
+   "authority": "Ministry of Foreign Affairs, Thailand",
+   "title": "Non-Immigrant B visa for employment: requirements",
+   "url": "https://image.mfa.go.th/mfa/0/n3gTFT2TOE/Visa_Requirements/NON-B_Employment_.pdf",
+   "jurisdiction": "TH",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:30:00+08:00",
+   "notes": "Issued for applicants in Malaysia"
+  },
+  {
+   "sourceId": "th-boi-immigration",
+   "authority": "Thailand Board of Investment",
+   "title": "Basic immigration law (March 2025)",
+   "url": "https://www.boi.go.th/upload/content/5_%E0%B8%AA%E0%B8%95%E0%B8%A1_(Eng%20Ver.)%20%E0%B8%81%E0%B8%8F%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%9A%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B9%89%E0%B8%99%2004032025.pdf",
+   "jurisdiction": "TH",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "th-regents",
+   "authority": "Regent's International School Bangkok",
+   "title": "Tuition fees 2026-2027",
+   "url": "https://www.nordangliaeducation.com/risb-bangkok/admissions/tuition-fees",
+   "jurisdiction": "TH",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "th-pattayamail",
+   "authority": "Pattaya Mail",
+   "title": "Chulalongkorn University climbs global rankings",
+   "url": "https://www.pattayamail.com/thailandnews/chulalongkorn-university-climbs-global-rankings-leads-thailand-again-554660",
+   "jurisdiction": "TH",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T05:30:00+08:00",
+   "notes": "News report of the QS 2027 rank"
+  },
+  {
+   "sourceId": "th-pwc-other",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Thailand - Individual - Other taxes",
+   "url": "https://taxsummaries.pwc.com/thailand/individual/other-taxes",
+   "jurisdiction": "TH",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T06:10:00+08:00",
+   "publicationDate": "2026-08-24"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "th",
+  "name": "Thailand",
+  "region": "asia-pacific",
+  "referencePlace": "Bangkok",
+  "currency": "THB",
+  "taxYear": {
+   "label": "Tax year 2026 (calendar 2026)",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "remittance",
+   "summary": "Income from work or business in Thailand is taxed. Residents are also taxed on foreign income earned since 1 January 2024 in the year it is brought into Thailand.",
+   "sourceIds": [
+    "th-pwc-pit",
+    "th-pwc-booklet",
+    "th-deloitte"
+   ],
+   "confidence": "secondary",
+   "note": "The rule covers income earned from 2024 even if it is brought in during a later year. A draft exemption for income brought in within about two years had not become law when a law firm last checked in October 2026."
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "National personal income tax",
+     "allowance": "60000",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "150000",
+       "rate": "0"
+      },
+      {
+       "over": "150000",
+       "upTo": "300000",
+       "rate": "0.05"
+      },
+      {
+       "over": "300000",
+       "upTo": "500000",
+       "rate": "0.1"
+      },
+      {
+       "over": "500000",
+       "upTo": "750000",
+       "rate": "0.15"
+      },
+      {
+       "over": "750000",
+       "upTo": "1000000",
+       "rate": "0.2"
+      },
+      {
+       "over": "1000000",
+       "upTo": "2000000",
+       "rate": "0.25"
+      },
+      {
+       "over": "2000000",
+       "upTo": "5000000",
+       "rate": "0.3"
+      },
+      {
+       "over": "5000000",
+       "upTo": null,
+       "rate": "0.35"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": null,
+   "employmentDeduction": {
+    "rate": "0.5",
+    "minimum": "0",
+    "maximum": "100000"
+   },
+   "sourceIds": [
+    "th-pwc-pit",
+    "th-pwc-booklet"
+   ],
+   "confidence": "secondary",
+   "note": "The allowance is the personal allowance of 60,000 baht. The wage deduction is 50% of pay, up to 100,000 baht."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Social Security Fund (employee)",
+     "rate": "0.05",
+     "floor": "0",
+     "ceiling": "210000"
+    }
+   ],
+   "deductibleFromIncomeTax": true,
+   "sourceIds": [
+    "th-pwc-other",
+    "th-deloitte",
+    "th-kpmg-157",
+    "th-pwc-booklet"
+   ],
+   "confidence": "secondary",
+   "note": "The rate is 5% of pay up to 17,500 baht a month in 2026 to 2028, or 875 baht a month. The annual limit is that ceiling times 12."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "remittance"
+   },
+   "foreignInterest": {
+    "kind": "remittance"
+   },
+   "foreignRent": {
+    "kind": "remittance"
+   },
+   "foreignShareGains": {
+    "kind": "remittance"
+   },
+   "sourceIds": [
+    "th-pwc-pit",
+    "th-pwc-booklet",
+    "th-deloitte"
+   ],
+   "confidence": "secondary",
+   "note": "Foreign income earned from 2024 is taxed when brought in. Capital gains count as ordinary taxable income, and the exemption for listed share gains covers the Thai exchange only. The pages do not name foreign share gains separately. Income earned before 1 January 2024 is outside the rule."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "There is no net wealth tax.",
+   "sourceIds": [
+    "th-pwc-other",
+    "th-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [
+   {
+    "id": "ltr-highly-skilled",
+    "name": "Long-Term Resident visa: Highly Skilled Professional",
+    "years": 10,
+    "eligibility": "Income of at least US$80,000 a year over the past 2 years, or US$40,000 with a master's degree in science or technology. The job must be in a targeted industry or area of expertise.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": "0.17",
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": null,
+     "foreignInterest": null,
+     "foreignRent": null,
+     "foreignShareGains": null
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "th-kpmg-158",
+     "th-mfa-ltr",
+     "th-boi-ltr"
+    ],
+    "confidence": "primary",
+    "note": "The 17% flat rate for this category is on a foreign ministry page and in a KPMG update. KPMG gives the foreign income exemption to the other categories only. The visa runs 5 years and can be extended for 5 more."
+   },
+   {
+    "id": "ltr-foreign-income-exempt",
+    "name": "Long-Term Resident visa: wealthy or remote-work categories",
+    "years": 10,
+    "eligibility": "Wealthy Global Citizens invest at least US$500,000 in Thailand and hold at least US$1 million in assets. Separate categories cover remote workers and pensioners over 50.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": {
+      "kind": "exempt"
+     },
+     "foreignInterest": {
+      "kind": "exempt"
+     },
+     "foreignRent": {
+      "kind": "exempt"
+     },
+     "foreignShareGains": {
+      "kind": "exempt"
+     }
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "th-kpmg-158",
+     "th-boi-ltr"
+    ],
+    "confidence": "secondary",
+    "note": "KPMG says foreign-source income is exempt for the visa categories other than Highly Skilled Professional. It does not name share gains separately. Pay for work done in Thailand is outside this exemption and is taxed as usual here."
+   }
+  ],
+  "taxResidence": {
+   "summary": "A person who spends 180 days or more in Thailand in a tax year is a tax resident.",
+   "dayCount": 180,
+   "sourceIds": [
+    "th-pwc-booklet"
+   ],
+   "confidence": "secondary"
+  },
+  "treatyWithAustralia": {
+   "status": "in_force",
+   "dividendRate": null,
+   "interestRate": "0.25",
+   "summary": "The treaty sets no limit on Australian tax on portfolio dividends, so the domestic rate applies to unfranked dividends. Interest is capped at 25%, and share gains stay under each country's own law.",
+   "sourceIds": [
+    "au-ato-th-treaty",
+    "au-treasury-treaties"
+   ],
+   "confidence": "primary",
+   "note": "There is no cap on dividends here: the 15% and 20% limits apply only to companies holding at least 25%. Australia's domestic interest withholding rate of 10% is lower than the 25% cap, so the domestic rate decides the result. Article 13 leaves capital gains law untouched except for land and land-rich companies. Thailand credits Australian tax under Article 24."
+  },
+  "routes": [
+   {
+    "id": "non-immigrant-b",
+    "name": "Non-Immigrant B visa with work permit",
+    "summary": "The standard route for a job with a Thai employer. The first stay is 90 days, then extensions of up to one year at a time with a work permit.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "th-mfa-nonb",
+     "th-boi-immigration",
+     "th-gov-pr"
+    ],
+    "confidence": "primary",
+    "note": "The visa checklist read was issued for applicants in Malaysia, so its fee is not shown. The employer needs registered capital of at least 2 million baht. Each extension costs 1,900 baht. The minimum salary for Australians was not confirmed. Holders can apply for the residence permit quota after three years."
+   },
+   {
+    "id": "ltr-skilled",
+    "name": "Long-Term Resident visa, Highly Skilled Professional",
+    "summary": "A visa of 5 years plus 5 more for skilled staff in targeted fields. It asks for income of at least US$80,000 a year over the past 2 years.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "100000",
+     "currency": "THB"
+    },
+    "minimumAnnualIncome": {
+     "amount": "80000",
+     "currency": "USD"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "th-boi-ltr"
+    ],
+    "confidence": "primary",
+    "note": "The fee is 50,000 baht a person when applying in Thailand, shown for two adults. A lower income of US$40,000 applies with a master's degree in science or technology. Health insurance or a deposit is also needed. A link to permanent residence was not confirmed."
+   },
+   {
+    "id": "ltr-remote",
+    "name": "Long-Term Resident visa, Work-from-Thailand Professional",
+    "summary": "A visa of 5 years plus 5 more for employees of listed or established foreign companies working remotely. It asks for income of at least US$80,000 a year over the past 2 years.",
+    "localWork": "conditional",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "100000",
+     "currency": "THB"
+    },
+    "minimumAnnualIncome": {
+     "amount": "80000",
+     "currency": "USD"
+    },
+    "basis": "income",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "th-boi-ltr"
+    ],
+    "confidence": "primary",
+    "note": "The employer must be listed, or have operated for 3 years with US$50 million combined revenue over 3 years. The fee is for two adults. A link to permanent residence was not confirmed."
+   },
+   {
+    "id": "ltr-wealthy",
+    "name": "Long-Term Resident visa, Wealthy Global Citizen",
+    "summary": "A visa of 5 years plus 5 more for people with at least US$1 million in assets who invest at least US$500,000 in Thailand.",
+    "localWork": "conditional",
+    "minimumCapital": {
+     "amount": "500000",
+     "currency": "USD"
+    },
+    "governmentFees": {
+     "amount": "100000",
+     "currency": "THB"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "th-boi-ltr"
+    ],
+    "confidence": "primary",
+    "note": "The investment can be Thai government bonds, companies or property. There is no income test. The fee is for two adults. A link to permanent residence was not confirmed."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 3,
+   "yearsToCitizenshipMin": 5,
+   "yearsToCitizenshipMax": 8,
+   "dualCitizenship": "restricted",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "A residence permit can be sought after three years of continuous annual stays, within a yearly quota. Naturalisation needs five years of domicile in Thailand and income of at least 80,000 baht a month.",
+   "sourceIds": [
+    "th-gov-pr",
+    "th-gov-nat",
+    "th-lawonline-cit"
+   ],
+   "confidence": "primary",
+   "note": "The residence permit costs 191,400 baht plus a 7,600 baht application fee, with a Thai language interview. The five years can count from a residence permit or a foreign worker certificate, so 8 years assumes the residence permit comes first. The income test falls to 40,000 baht with a Thai family link. A law firm says the law does not require renouncing another nationality, but Thai nationality can be revoked for using the former one. Military service was not confirmed on an official page."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "There are no exit tax rules.",
+   "sourceIds": [
+    "th-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "estateTax": {
+   "applies": true,
+   "summary": "Inheritance tax of 10%, or 5% for parents and children, applies to the part of an inheritance above 100 million baht per heir. Spouses are exempt.",
+   "sourceIds": [
+    "th-pwc-other",
+    "th-deloitte",
+    "th-pwc-booklet"
+   ],
+   "confidence": "secondary",
+   "note": "A 5% tax also applies to gifts above 20 million baht, or 10 million baht outside the immediate family."
+  },
+  "propertyForForeigners": {
+   "summary": "Foreigners can own apartments within a 49% limit per building, using money brought in from overseas. They generally cannot own land, except about 1,600 square metres with a 40 million baht investment and approval.",
+   "sourceIds": [
+    "th-gov-property",
+    "th-deloitte"
+   ],
+   "confidence": "primary",
+   "note": "The land limit is 1 rai. One government page measures the 49% by floor area and a related page by number of units. Annual land tax on homes runs from 0.02% to 0.1%."
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "Chulalongkorn University",
+     "rank": 212,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "Regent's International School Bangkok",
+    "low": "750000",
+    "high": "780000",
+    "currency": "THB",
+    "schoolYear": "2026-2027"
+   },
+   "sourceIds": [
+    "th-regents",
+    "th-pattayamail"
+   ],
+   "confidence": "secondary",
+   "note": "Fees are the school's own figures for Year 7 to Year 13, excluding exam entry costs. The rank is from a news report. Ranks of other Thai universities were not readable."
+  },
+  "watchOuts": [
+   "Foreign income earned since 1 January 2024 is taxed when brought into Thailand, even in a later year.",
+   "Residents with at least 120,000 baht of non-employment income face a minimum tax of 0.5% of that income.",
+   "Foreign tax is credited only where a tax treaty allows it."
+  ],
+  "pendingChanges": [
+   {
+    "change": "The monthly wage ceiling for social security rises from 17,500 to 20,000 baht, then to 23,000 baht from 2032.",
+    "effective": "1 January 2029",
+    "status": "enacted",
+    "sourceIds": [
+     "th-kpmg-157"
+    ]
+   },
+   {
+    "change": "A draft exemption would free foreign income brought into Thailand in the year it is earned or the following year.",
+    "effective": "Not set",
+    "status": "proposed",
+    "sourceIds": [
+     "th-lawonline"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Allowances for a spouse without income (60,000 baht), children (30,000 baht each), insurance and retirement savings",
+   "Minimum tax of 0.5% on non-employment income",
+   "Extra exemption from age 65",
+   "Thai-source interest, dividends and rent",
+   "17% rate for some staff of promoted zone businesses",
+   "Health insurance needed for the Long-Term Resident visa"
+  ],
+  "coupleFiling": "elective"
+ }
+}

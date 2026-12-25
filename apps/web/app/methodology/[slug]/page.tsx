@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { calculatorRegistry, routePath } from "@paymentcalcs/calculator-registry";
-import { allAuRulePacks } from "@paymentcalcs/rules-au";
+import { allRulePacks } from "../../../lib/all-rule-packs";
 import { MethodologyStructuredData } from "../../../components/structured-data";
 import { socialCard } from "../../../lib/calculator-metadata";
 import { calculatorEngineNote } from "../../../lib/engine-notes";
@@ -34,7 +34,7 @@ export default async function MethodologyPage({ params }: { params: Promise<{ sl
   const entry = calculatorRegistry.find((candidate) => candidate.slug === slug);
   if (!entry) notFound();
 
-  const packs = allAuRulePacks.filter((pack) => entry.rulePackDependencies.includes(pack.domain));
+  const packs = allRulePacks.filter((pack) => entry.rulePackDependencies.includes(pack.domain));
   const latest = latestRuleRetrievalDate(entry.id);
 
   return (

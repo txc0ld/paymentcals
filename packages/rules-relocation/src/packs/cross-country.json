@@ -1,0 +1,1771 @@
+{
+ "rulePackId": "relocation-cross-country",
+ "jurisdiction": "ZZ",
+ "subdivision": null,
+ "domain": "relocation-cross-country",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "at-dual",
+   "authority": "Austrian Government",
+   "title": "Dual citizenship",
+   "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/staatsbuergerschaft/Seite.260430.html",
+   "jurisdiction": "AT",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "au-citizenship-act-2002",
+   "authority": "Australian Government, Federal Register of Legislation",
+   "title": "Australian Citizenship Legislation Amendment Act 2002 (No. 5, 2002)",
+   "url": "https://www.legislation.gov.au/C2004A00942/asmade/2002-04-04/text/original/pdf",
+   "jurisdiction": "AU",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00",
+   "notes": "Repeals section 17 for foreign citizenships acquired after 4 April 2002."
+  },
+  {
+   "sourceId": "be-loss",
+   "authority": "Belgian Ministry of Foreign Affairs",
+   "title": "Losing, retaining and regaining Belgian citizenship",
+   "url": "https://diplomatie.belgium.be/en/belgians-abroad/nationality/losing-retaining-and-regaining-belgian-citizenship",
+   "jurisdiction": "BE",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "ca-dual",
+   "authority": "Immigration, Refugees and Citizenship Canada",
+   "title": "What is dual citizenship?",
+   "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=356",
+   "jurisdiction": "CA",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "cbcs-xcg",
+   "authority": "Centrale Bank van Curacao en Sint Maarten",
+   "title": "Caribbean guilder: frequently asked questions",
+   "url": "https://exch.centralbank.cw/functions/banknotes-coins/caribbean-guilder/frequently-asked-questions",
+   "jurisdiction": "SX",
+   "domain": "exchange-rates",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "cbuae-fx-2026-12-14",
+   "authority": "Central Bank of the UAE",
+   "title": "Exchange rates for 14 December 2026",
+   "url": "https://centralbank.ae/umbraco/Surface/Exchange/GetExchangeRateAllCurrencyDate?dateTime=2026-12-14",
+   "jurisdiction": "AE",
+   "domain": "exchange-rates",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "ch-dual",
+   "authority": "State Secretariat for Migration, Switzerland",
+   "title": "Dual nationality",
+   "url": "https://www.sem.admin.ch/en/dual-nationality",
+   "jurisdiction": "CH",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "de-nationality",
+   "authority": "German Federal Ministry of the Interior",
+   "title": "Nationality law",
+   "url": "https://bmi.bund.de/EN/topics/constitution/nationality/nationality-law/nationality-law.html",
+   "jurisdiction": "DE",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "dk-dual",
+   "authority": "Danish Ministry of Foreign Affairs",
+   "title": "Dual citizenship",
+   "url": "https://um.dk/australien/en/travel-and-residence/documents-and-fees/danish-citizenship/dual-citizenship/",
+   "jurisdiction": "DK",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "ec-free-movement",
+   "authority": "European Commission, Employment and Social Affairs",
+   "title": "Free movement of EU nationals",
+   "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/working-another-eu-country/free-movement-eu-nationals_en",
+   "jurisdiction": "INT",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T06:15:00+08:00",
+   "notes": "Says free movement of workers applies in general terms across the EEA, including Iceland, Liechtenstein and Norway."
+  },
+  {
+   "sourceId": "es-loss",
+   "authority": "Spanish Ministry of Justice",
+   "title": "¿Cómo se pierde la nacionalidad?",
+   "url": "https://www.mjusticia.gob.es/en/ciudadania/nacionalidad/que-es-nacionalidad/como-pierde-nacionalidad",
+   "jurisdiction": "ES",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "eu-work-permits",
+   "authority": "European Union, Your Europe",
+   "title": "Work permits",
+   "url": "https://europa.eu/youreurope/citizens/work/work-abroad/work-permits/",
+   "jurisdiction": "INT",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T06:15:00+08:00",
+   "notes": "Page last checked 3 September 2026. Covers EU nationals in the EU, most EU citizens in Switzerland, and Swiss nationals in the EU."
+  },
+  {
+   "sourceId": "fi-loss",
+   "authority": "Finnish Immigration Service",
+   "title": "Loss of citizenship",
+   "url": "https://migri.fi/loss-of-citizenship",
+   "jurisdiction": "FI",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "fi-three-year",
+   "authority": "Finnish Tax Administration",
+   "title": "Finnish citizens and the 3-year rule",
+   "url": "https://www.vero.fi/en/individuals/tax-cards-and-tax-returns/moving_away_from_finland/finnish_citizens_and_the_3year_rul/",
+   "jurisdiction": "FI",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "fr-dual",
+   "authority": "French Government, Service-Public",
+   "title": "Can we have several nationalities in France?",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F334?lang=en",
+   "jurisdiction": "FR",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "govtnz-dual",
+   "authority": "New Zealand Government",
+   "title": "Dual citizenship",
+   "url": "https://www.govt.nz/browse/passports-citizenship-and-identity/dual-citizenship",
+   "jurisdiction": "NZ",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "govuk-cta",
+   "authority": "UK Government",
+   "title": "Common Travel Area guidance",
+   "url": "https://www.gov.uk/government/publications/common-travel-area-guidance/common-travel-area-guidance",
+   "jurisdiction": "GB",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T06:15:00+08:00",
+   "notes": "British and Irish citizens can live and work in either country without permission. Work rights are described for the UK and Ireland only, not the Isle of Man."
+  },
+  {
+   "sourceId": "govuk-dual",
+   "authority": "UK Government",
+   "title": "Dual citizenship",
+   "url": "https://www.gov.uk/dual-citizenship",
+   "jurisdiction": "GB",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "homeaffairs-foi-citizenship",
+   "authority": "Department of Home Affairs, Australia",
+   "title": "FOI release FA 23/02/00089",
+   "url": "https://www.homeaffairs.gov.au/foi/files/2023/fa-230200089-document-released.PDF",
+   "jurisdiction": "AU",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00",
+   "notes": "Says the old Act had an automatic loss provision up to 4 April 2002."
+  },
+  {
+   "sourceId": "homeaffairs-nz",
+   "authority": "Department of Home Affairs, Australia",
+   "title": "New Zealand citizens: overview",
+   "url": "https://immi.homeaffairs.gov.au/entering-and-leaving-australia/new-zealand-citizens/overview",
+   "jurisdiction": "AU",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T06:15:00+08:00",
+   "notes": "New Zealand citizens do not apply for a visa before travelling; the Special Category Visa is granted on entry if criteria are met."
+  },
+  {
+   "sourceId": "hud-fmr-2027",
+   "authority": "US Department of Housing and Urban Development",
+   "title": "FY 2027 Schedule of Metropolitan and Non-Metropolitan Fair Market Rents",
+   "url": "https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY2027_FMR_Schedule.pdf",
+   "jurisdiction": "US",
+   "domain": "living-cost",
+   "retrievedAt": "2026-12-25T05:40:00+08:00",
+   "notes": "Federal fiscal year 2027 starts 1 October 2026. Text could be read only as far as Missouri."
+  },
+  {
+   "sourceId": "ie-dual",
+   "authority": "Irish Immigration Service",
+   "title": "Dual citizenship",
+   "url": "https://www.irishimmigration.ie/how-to-become-a-citizen/dual-citizenship/",
+   "jurisdiction": "IE",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "inz-australians",
+   "authority": "Immigration New Zealand",
+   "title": "Australian citizens and permanent residents travelling to New Zealand",
+   "url": "https://immigration.govt.nz/new-zealand-visas/already-have-a-visa/my-situation-has-changed/live/i-entered-nz-on-a-uk-passport-but-now-have-an-australian-resident-visa-can-i-get-my-nz-visa-status-updated",
+   "jurisdiction": "NZ",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T06:15:00+08:00",
+   "notes": "Australian citizens can usually live, work and study in New Zealand without applying for a visa."
+  },
+  {
+   "sourceId": "irs-abroad",
+   "authority": "US Internal Revenue Service",
+   "title": "US citizens and resident aliens abroad",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+   "jurisdiction": "US",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "it-citizenship",
+   "authority": "Italian Ministry of Foreign Affairs",
+   "title": "Citizenship",
+   "url": "https://www.esteri.it/en/servizi-opportunita/italiani-all-estero/cittadinanza/",
+   "jurisdiction": "IT",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "jp-nationality",
+   "authority": "Japanese Ministry of Justice",
+   "title": "Nationality Q&A",
+   "url": "https://www.moj.go.jp/EN/MINJI/minji78.html",
+   "jurisdiction": "JP",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "kr-nationality-act",
+   "authority": "Korea Legislation Research Institute",
+   "title": "Nationality Act (English translation)",
+   "url": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=61297",
+   "jurisdiction": "KR",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "mfat-scv",
+   "authority": "New Zealand Ministry of Foreign Affairs and Trade",
+   "title": "Immigration status: visa, residency and citizenship",
+   "url": "https://www.mfat.govt.nz/en/countries-and-regions/australia-and-pacific/australia/new-zealand-high-commission-to-australia/living-in-australia/moving-to-australia/immigration-status-visa-residency-and-citizenship",
+   "jurisdiction": "AU",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T06:15:00+08:00",
+   "notes": "The Special Category Visa lets New Zealand citizens live, study and work in Australia indefinitely."
+  },
+  {
+   "sourceId": "nl-loss",
+   "authority": "Dutch Immigration and Naturalisation Service",
+   "title": "Losing Dutch nationality",
+   "url": "https://ind.nl/en/dutch-citizenship/losing-dutch-nationality",
+   "jurisdiction": "NL",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "no-dual",
+   "authority": "Norwegian Directorate of Immigration",
+   "title": "I am Norwegian and wish to become a citizen of another country",
+   "url": "https://udi.no/en/important-messages/news-regarding-dual-citizenship/i-am-norwegian-and-wish-to-become-a-citizen-of-another-country",
+   "jurisdiction": "NO",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "oecd-pisa-2025",
+   "authority": "OECD",
+   "title": "PISA 2025 Results (Volume I), executive summary, Table I.1 snapshot of performance",
+   "url": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/executive-summary_3701b0ef.html",
+   "jurisdiction": "INT",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T05:40:00+08:00",
+   "notes": "Released September 2026. The licence is not stated on the page read; check the OECD terms before publishing."
+  },
+  {
+   "sourceId": "owid-price-level-2024",
+   "authority": "Our World in Data",
+   "title": "GDP price levels relative to the US, 2024 data file",
+   "url": "https://ourworldindata.org/grapher/gdp-price-levels-relative-to-the-us.csv?tab=map&csvType=filtered&time=2024&useColumnShortNames=true",
+   "jurisdiction": "INT",
+   "domain": "price-level",
+   "retrievedAt": "2026-12-25T04:22:00+08:00",
+   "notes": "World Bank data under CC BY 4.0 (licence read on the World Bank indicator page). OWID republishes it; credit World Bank, World Development Indicators (2026), processed by Our World in Data."
+  },
+  {
+   "sourceId": "owid-price-level-bm",
+   "authority": "Our World in Data",
+   "title": "GDP price levels relative to the US, Bermuda 2015 to 2024 data file",
+   "url": "https://ourworldindata.org/grapher/gdp-price-levels-relative-to-the-us.csv?csvType=filtered&time=2015..2024&country=~BMU",
+   "jurisdiction": "INT",
+   "domain": "price-level",
+   "retrievedAt": "2026-12-25T04:22:00+08:00",
+   "notes": "World Bank data under CC BY 4.0 (licence read on the World Bank indicator page). OWID republishes it; credit World Bank, World Development Indicators (2026), processed by Our World in Data."
+  },
+  {
+   "sourceId": "owid-price-level-ky",
+   "authority": "Our World in Data",
+   "title": "GDP price levels relative to the US, Cayman Islands 2015 to 2024 data file",
+   "url": "https://ourworldindata.org/grapher/gdp-price-levels-relative-to-the-us.csv?csvType=filtered&time=2015..2024&country=~CYM",
+   "jurisdiction": "INT",
+   "domain": "price-level",
+   "retrievedAt": "2026-12-25T04:22:00+08:00",
+   "notes": "World Bank data under CC BY 4.0 (licence read on the World Bank indicator page). OWID republishes it; credit World Bank, World Development Indicators (2026), processed by Our World in Data."
+  },
+  {
+   "sourceId": "owid-price-level-sx",
+   "authority": "Our World in Data",
+   "title": "GDP price levels relative to the US, Sint Maarten 2015 to 2024 data file",
+   "url": "https://ourworldindata.org/grapher/gdp-price-levels-relative-to-the-us.csv?csvType=filtered&time=2015..2024&country=~SXM",
+   "jurisdiction": "INT",
+   "domain": "price-level",
+   "retrievedAt": "2026-12-25T04:22:00+08:00",
+   "notes": "World Bank data under CC BY 4.0 (licence read on the World Bank indicator page). OWID republishes it; credit World Bank, World Development Indicators (2026), processed by Our World in Data."
+  },
+  {
+   "sourceId": "pt-nationality-law",
+   "authority": "Procuradoria-Geral Distrital de Lisboa",
+   "title": "Lei da Nacionalidade (consolidated text)",
+   "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=614&tabela=leis",
+   "jurisdiction": "PT",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00",
+   "notes": "Article 8 shown as last amended by Lei Orgânica 1/2026 of 18 May 2026."
+  },
+  {
+   "sourceId": "rba-fx-2026-12-24",
+   "authority": "Reserve Bank of Australia",
+   "title": "Exchange rates, 24 December 2026",
+   "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
+   "jurisdiction": "AU",
+   "domain": "exchange-rates",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "sem-eu-efta",
+   "authority": "State Secretariat for Migration, Switzerland",
+   "title": "EU/EFTA citizens: living and working in Switzerland",
+   "url": "https://www.sem.admin.ch/en/eu-efta-citizens-living-and-working-in-switzerland",
+   "jurisdiction": "CH",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T06:15:00+08:00",
+   "notes": "Published 15 January 2026. The Agreement on the Free Movement of Persons has not applied to the UK since 1 January 2021. The page does not list the member states."
+  },
+  {
+   "sourceId": "sg-ica-dual",
+   "authority": "Immigration & Checkpoints Authority, Singapore",
+   "title": "AskGov: dual citizenship",
+   "url": "https://ask.gov.sg/ica/questions/clxwhkixs006mdsotfnsbtfmf",
+   "jurisdiction": "SG",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "un-rpi-jun-2026",
+   "authority": "United Nations Statistics Division / International Civil Service Commission",
+   "title": "Retail price indices relating to living expenditures of United Nations officials (New York City = 100), June 2026",
+   "url": "https://unstats.un.org/Unsd/mbs/data_files/rpi.pdf",
+   "jurisdiction": "INT",
+   "domain": "living-cost",
+   "retrievedAt": "2026-12-25T05:40:00+08:00",
+   "notes": "Monthly Bulletin of Statistics table. Two columns: total, and excluding housing. No survey date is given per city, only the index date. Licence not stated in the text read, so check UN terms before publishing on a commercial site."
+  },
+  {
+   "sourceId": "us-dual",
+   "authority": "US Department of State",
+   "title": "Dual nationality",
+   "url": "https://travel.state.gov/content/travel/en/legal/travel-legal-considerations/Relinquishing-US-Nationality/Dual-Nationality.html",
+   "jurisdiction": "US",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00"
+  },
+  {
+   "sourceId": "us-state-lqa",
+   "authority": "US Department of State, Office of Allowances",
+   "title": "Annual Living Quarters Allowance in US dollars, DSSR 130, effective 13 December 2026",
+   "url": "https://allowances.state.gov/Web920/lqa_all.asp?MenuHide=1",
+   "jurisdiction": "US",
+   "domain": "living-cost",
+   "retrievedAt": "2026-12-25T05:40:00+08:00",
+   "publicationDate": "2026-12-13",
+   "notes": "US federal government publication. The text that could be read stops at Bern, so later posts are missing."
+  },
+  {
+   "sourceId": "wb-price-level",
+   "authority": "World Bank",
+   "title": "Price level ratio of PPP conversion factor (GDP) to market exchange rate (PA.NUS.PPPC.RF)",
+   "url": "https://data.worldbank.org/indicator/PA.NUS.PPPC.RF?end=2022",
+   "jurisdiction": "INT",
+   "domain": "price-level",
+   "retrievedAt": "2026-12-25T04:22:00+08:00",
+   "notes": "Licence CC BY 4.0. Values did not render on this page, and the World Bank API failed or said the indicator was archived. Values were read from the Our World in Data copy."
+  },
+  {
+   "sourceId": "za-court",
+   "authority": "South African Government",
+   "title": "Minister Leon Schreiber welcomes Constitutional Court ruling",
+   "url": "https://www.gov.za/news/media-statements/minister-leon-schreiber-welcomes-constitutional-court-ruling-and-announces-0",
+   "jurisdiction": "ZA",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T06:15:00+08:00",
+   "notes": "Judgment handed down 6 May 2025."
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "exchangeRates": {
+   "date": "2026-12-24",
+   "perAud": [
+    {
+     "currency": "USD",
+     "rate": "0.6519",
+     "basis": "rba"
+    },
+    {
+     "currency": "SGD",
+     "rate": "0.8469",
+     "basis": "rba"
+    },
+    {
+     "currency": "HKD",
+     "rate": "5.1084",
+     "basis": "rba"
+    },
+    {
+     "currency": "NZD",
+     "rate": "1.2110",
+     "basis": "rba"
+    },
+    {
+     "currency": "JPY",
+     "rate": "105.51",
+     "basis": "rba"
+    },
+    {
+     "currency": "CHF",
+     "rate": "0.5634",
+     "basis": "rba"
+    },
+    {
+     "currency": "EUR",
+     "rate": "0.6102",
+     "basis": "rba"
+    },
+    {
+     "currency": "GBP",
+     "rate": "0.5105",
+     "basis": "rba"
+    },
+    {
+     "currency": "MYR",
+     "rate": "2.7067",
+     "basis": "rba"
+    },
+    {
+     "currency": "THB",
+     "rate": "22.15",
+     "basis": "rba"
+    },
+    {
+     "currency": "AED",
+     "rate": "2.3941",
+     "basis": "cross"
+    },
+    {
+     "currency": "SAR",
+     "rate": "2.4471",
+     "basis": "cross"
+    },
+    {
+     "currency": "QAR",
+     "rate": "2.3768",
+     "basis": "cross"
+    },
+    {
+     "currency": "BHD",
+     "rate": "0.2458",
+     "basis": "cross"
+    },
+    {
+     "currency": "MUR",
+     "rate": "30.54",
+     "basis": "cross"
+    },
+    {
+     "currency": "UYU",
+     "rate": "27.02",
+     "basis": "cross"
+    },
+    {
+     "currency": "BSD",
+     "rate": "0.6519",
+     "basis": "peg"
+    },
+    {
+     "currency": "BMD",
+     "rate": "0.6519",
+     "basis": "peg"
+    },
+    {
+     "currency": "PAB",
+     "rate": "0.6519",
+     "basis": "peg"
+    },
+    {
+     "currency": "KYD",
+     "rate": "0.5433",
+     "basis": "peg"
+    },
+    {
+     "currency": "XCG",
+     "rate": "1.1669",
+     "basis": "peg"
+    },
+    {
+     "currency": "AUD",
+     "rate": "1",
+     "basis": "rba"
+    }
+   ],
+   "sourceIds": [
+    "rba-fx-2026-12-24",
+    "cbuae-fx-2026-12-14",
+    "cbcs-xcg"
+   ],
+   "note": "Reserve Bank of Australia rates where published. Others are crossed through the US dollar or a currency peg."
+  },
+  "places": [
+   {
+    "code": "au",
+    "dailyCostRatio": "1.000",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Sydney",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "65300",
+    "familyRentBasis": "us_quarters_allowance",
+    "familyRentSourceIds": [
+     "us-state-lqa"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 478,
+     "reading": 491,
+     "science": 509,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "ad",
+    "dailyCostRatio": "0.734",
+    "dailyCostBasis": "price_level",
+    "dailyCostPlace": "National average",
+    "dailyCostSourceIds": [
+     "owid-price-level-2024",
+     "wb-price-level"
+    ],
+    "familyRentUsd": "48000",
+    "familyRentBasis": "scaled_from_sydney",
+    "familyRentSourceIds": [
+     "us-state-lqa",
+     "owid-price-level-2024",
+     "wb-price-level"
+    ],
+    "pisa": null
+   },
+   {
+    "code": "ae",
+    "dailyCostRatio": "1.030",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Abu Dhabi",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "46300",
+    "familyRentBasis": "scaled_from_sydney",
+    "familyRentSourceIds": [
+     "us-state-lqa",
+     "owid-price-level-2024",
+     "wb-price-level"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 453,
+     "reading": 433,
+     "science": 458,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "bh",
+    "dailyCostRatio": "0.870",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Manama",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "47300",
+    "familyRentBasis": "us_quarters_allowance",
+    "familyRentSourceIds": [
+     "us-state-lqa"
+    ],
+    "pisa": null
+   },
+   {
+    "code": "bm",
+    "dailyCostRatio": "1.283",
+    "dailyCostBasis": "price_level",
+    "dailyCostPlace": "National average",
+    "dailyCostSourceIds": [
+     "owid-price-level-bm",
+     "wb-price-level"
+    ],
+    "familyRentUsd": "83800",
+    "familyRentBasis": "scaled_from_sydney",
+    "familyRentSourceIds": [
+     "us-state-lqa",
+     "owid-price-level-bm",
+     "wb-price-level"
+    ],
+    "pisa": null
+   },
+   {
+    "code": "bs",
+    "dailyCostRatio": "1.020",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Nassau",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "49700",
+    "familyRentBasis": "us_quarters_allowance",
+    "familyRentSourceIds": [
+     "us-state-lqa"
+    ],
+    "pisa": null
+   },
+   {
+    "code": "ch",
+    "dailyCostRatio": "1.194",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Geneva",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "78600",
+    "familyRentBasis": "scaled_from_sydney",
+    "familyRentSourceIds": [
+     "us-state-lqa",
+     "owid-price-level-2024",
+     "wb-price-level"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 499,
+     "reading": 470,
+     "science": 501,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "cy",
+    "dailyCostRatio": "0.927",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Nicosia",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "44700",
+    "familyRentBasis": "scaled_from_sydney",
+    "familyRentSourceIds": [
+     "us-state-lqa",
+     "owid-price-level-2024",
+     "wb-price-level"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 412,
+     "reading": 379,
+     "science": 411,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "es",
+    "dailyCostRatio": "0.904",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Madrid",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "42600",
+    "familyRentBasis": "us_quarters_allowance",
+    "familyRentSourceIds": [
+     "us-state-lqa"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 457,
+     "reading": 451,
+     "science": 477,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "gb",
+    "dailyCostRatio": "1.052",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "London",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "61900",
+    "familyRentBasis": "scaled_from_sydney",
+    "familyRentSourceIds": [
+     "us-state-lqa",
+     "owid-price-level-2024",
+     "wb-price-level"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 488,
+     "reading": 494,
+     "science": 511,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "gr",
+    "dailyCostRatio": "0.934",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Athens",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "33300",
+    "familyRentBasis": "us_quarters_allowance",
+    "familyRentSourceIds": [
+     "us-state-lqa"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 424,
+     "reading": 423,
+     "science": 434,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "hk",
+    "dailyCostRatio": "1.018",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Hong Kong",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "103900",
+    "familyRentBasis": "us_quarters_allowance",
+    "familyRentSourceIds": [
+     "us-state-lqa"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 522,
+     "reading": 480,
+     "science": 496,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "ie",
+    "dailyCostRatio": "0.918",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Dublin",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "35700",
+    "familyRentBasis": "us_quarters_allowance",
+    "familyRentSourceIds": [
+     "us-state-lqa"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 480,
+     "reading": 500,
+     "science": 500,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "im",
+    "dailyCostRatio": "1.052",
+    "dailyCostBasis": "proxy",
+    "dailyCostPlace": "London, used as a stand-in",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "61900",
+    "familyRentBasis": "scaled_from_sydney",
+    "familyRentSourceIds": [
+     "us-state-lqa",
+     "owid-price-level-2024",
+     "wb-price-level"
+    ],
+    "pisa": null
+   },
+   {
+    "code": "it",
+    "dailyCostRatio": "0.918",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Rome",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "42600",
+    "familyRentBasis": "us_quarters_allowance",
+    "familyRentSourceIds": [
+     "us-state-lqa"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 468,
+     "reading": 474,
+     "science": 483,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "jp",
+    "dailyCostRatio": "0.855",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Tokyo",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "61300",
+    "familyRentBasis": "us_quarters_allowance",
+    "familyRentSourceIds": [
+     "us-state-lqa"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 525,
+     "reading": 503,
+     "science": 538,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "ky",
+    "dailyCostRatio": "1.251",
+    "dailyCostBasis": "price_level",
+    "dailyCostPlace": "National average",
+    "dailyCostSourceIds": [
+     "owid-price-level-ky",
+     "wb-price-level"
+    ],
+    "familyRentUsd": "81700",
+    "familyRentBasis": "scaled_from_sydney",
+    "familyRentSourceIds": [
+     "us-state-lqa",
+     "owid-price-level-ky",
+     "wb-price-level"
+    ],
+    "pisa": null
+   },
+   {
+    "code": "mc",
+    "dailyCostRatio": null,
+    "dailyCostBasis": "none",
+    "dailyCostPlace": "No official figure found",
+    "dailyCostSourceIds": [],
+    "familyRentUsd": null,
+    "familyRentBasis": "none",
+    "familyRentSourceIds": [],
+    "pisa": null
+   },
+   {
+    "code": "mt",
+    "dailyCostRatio": "0.970",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Valletta",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "50500",
+    "familyRentBasis": "us_quarters_allowance",
+    "familyRentSourceIds": [
+     "us-state-lqa"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 439,
+     "reading": 415,
+     "science": 453,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "mu",
+    "dailyCostRatio": "0.882",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Port Louis",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "27400",
+    "familyRentBasis": "scaled_from_sydney",
+    "familyRentSourceIds": [
+     "us-state-lqa",
+     "owid-price-level-2024",
+     "wb-price-level"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 407,
+     "reading": 405,
+     "science": 438,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "my",
+    "dailyCostRatio": "1.063",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Kuala Lumpur",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "39000",
+    "familyRentBasis": "us_quarters_allowance",
+    "familyRentSourceIds": [
+     "us-state-lqa"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 397,
+     "reading": 393,
+     "science": 419,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "nz",
+    "dailyCostRatio": "0.989",
+    "dailyCostBasis": "price_level",
+    "dailyCostPlace": "National average",
+    "dailyCostSourceIds": [
+     "owid-price-level-2024",
+     "wb-price-level"
+    ],
+    "familyRentUsd": "64600",
+    "familyRentBasis": "scaled_from_sydney",
+    "familyRentSourceIds": [
+     "us-state-lqa",
+     "owid-price-level-2024",
+     "wb-price-level"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 480,
+     "reading": 497,
+     "science": 509,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "pa",
+    "dailyCostRatio": "0.946",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Panama City",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "36000",
+    "familyRentBasis": "us_quarters_allowance",
+    "familyRentSourceIds": [
+     "us-state-lqa"
+    ],
+    "pisa": null
+   },
+   {
+    "code": "pt",
+    "dailyCostRatio": "0.928",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Lisbon",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "34700",
+    "familyRentBasis": "us_quarters_allowance",
+    "familyRentSourceIds": [
+     "us-state-lqa"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 460,
+     "reading": 462,
+     "science": 482,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "qa",
+    "dailyCostRatio": "1.013",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Doha",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "29500",
+    "familyRentBasis": "us_quarters_allowance",
+    "familyRentSourceIds": [
+     "us-state-lqa"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 416,
+     "reading": 418,
+     "science": 434,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "sa",
+    "dailyCostRatio": "0.938",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Riyadh",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "35900",
+    "familyRentBasis": "scaled_from_sydney",
+    "familyRentSourceIds": [
+     "us-state-lqa",
+     "owid-price-level-2024",
+     "wb-price-level"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 390,
+     "reading": 387,
+     "science": 413,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "sg",
+    "dailyCostRatio": "1.024",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Singapore",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "79900",
+    "familyRentBasis": "us_quarters_allowance",
+    "familyRentSourceIds": [
+     "us-state-lqa"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 563,
+     "reading": 535,
+     "science": 560,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "sx",
+    "dailyCostRatio": "0.861",
+    "dailyCostBasis": "price_level",
+    "dailyCostPlace": "National average",
+    "dailyCostSourceIds": [
+     "owid-price-level-sx",
+     "wb-price-level"
+    ],
+    "familyRentUsd": "56200",
+    "familyRentBasis": "scaled_from_sydney",
+    "familyRentSourceIds": [
+     "us-state-lqa",
+     "owid-price-level-sx",
+     "wb-price-level"
+    ],
+    "pisa": null
+   },
+   {
+    "code": "th",
+    "dailyCostRatio": "0.939",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Bangkok",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "21700",
+    "familyRentBasis": "scaled_from_sydney",
+    "familyRentSourceIds": [
+     "us-state-lqa",
+     "owid-price-level-2024",
+     "wb-price-level"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 407,
+     "reading": 392,
+     "science": 432,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "us-ca",
+    "dailyCostRatio": "1.116",
+    "dailyCostBasis": "price_level",
+    "dailyCostPlace": "National average",
+    "dailyCostSourceIds": [
+     "owid-price-level-2024",
+     "wb-price-level"
+    ],
+    "familyRentUsd": "45120",
+    "familyRentBasis": "us_fair_market_rent",
+    "familyRentSourceIds": [
+     "hud-fmr-2027"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 463,
+     "reading": 490,
+     "science": 502,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "us-fl",
+    "dailyCostRatio": "1.116",
+    "dailyCostBasis": "price_level",
+    "dailyCostPlace": "National average",
+    "dailyCostSourceIds": [
+     "owid-price-level-2024",
+     "wb-price-level"
+    ],
+    "familyRentUsd": "39324",
+    "familyRentBasis": "us_fair_market_rent",
+    "familyRentSourceIds": [
+     "hud-fmr-2027"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 463,
+     "reading": 490,
+     "science": 502,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "us-ny",
+    "dailyCostRatio": "1.121",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "New York City",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "72900",
+    "familyRentBasis": "scaled_from_sydney",
+    "familyRentSourceIds": [
+     "us-state-lqa",
+     "owid-price-level-2024",
+     "wb-price-level"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 463,
+     "reading": 490,
+     "science": 502,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   },
+   {
+    "code": "uy",
+    "dailyCostRatio": "0.947",
+    "dailyCostBasis": "un_index",
+    "dailyCostPlace": "Montevideo",
+    "dailyCostSourceIds": [
+     "un-rpi-jun-2026"
+    ],
+    "familyRentUsd": "47800",
+    "familyRentBasis": "scaled_from_sydney",
+    "familyRentSourceIds": [
+     "us-state-lqa",
+     "owid-price-level-2024",
+     "wb-price-level"
+    ],
+    "pisa": {
+     "year": 2025,
+     "mathematics": 405,
+     "reading": 423,
+     "science": 445,
+     "sourceIds": [
+      "oecd-pisa-2025"
+     ]
+    }
+   }
+  ],
+  "citizenships": [
+   {
+    "code": "au",
+    "name": "Australia",
+    "rightToLive": [
+     "nz"
+    ],
+    "rightToLiveSourceIds": [
+     "inz-australians"
+    ],
+    "secondCitizenship": "kept",
+    "note": "Acquiring another citizenship after 4 April 2002 does not end Australian citizenship. The rule that caused loss was repealed from that date.",
+    "sourceIds": [
+     "au-citizenship-act-2002",
+     "homeaffairs-foi-citizenship"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "nz",
+    "name": "New Zealand",
+    "rightToLive": [
+     "nz"
+    ],
+    "rightToLiveSourceIds": [
+     "mfat-scv",
+     "homeaffairs-nz"
+    ],
+    "secondCitizenship": "kept",
+    "note": "New Zealand allows dual and multiple citizenship. Giving up New Zealand citizenship is a separate, optional step.",
+    "sourceIds": [
+     "govtnz-dual"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "gb",
+    "name": "United Kingdom",
+    "rightToLive": [
+     "gb",
+     "ie"
+    ],
+    "rightToLiveSourceIds": [
+     "govuk-cta"
+    ],
+    "secondCitizenship": "kept",
+    "note": "A British citizen can take a foreign citizenship and stay British.",
+    "sourceIds": [
+     "govuk-dual"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "ie",
+    "name": "Ireland",
+    "rightToLive": [
+     "gb",
+     "ie",
+     "it",
+     "gr",
+     "pt",
+     "es",
+     "cy",
+     "mt",
+     "ch"
+    ],
+    "rightToLiveSourceIds": [
+     "eu-work-permits",
+     "ec-free-movement",
+     "sem-eu-efta",
+     "govuk-cta"
+    ],
+    "secondCitizenship": "kept",
+    "note": "Irish law does not require giving up Irish citizenship to become a citizen of another country. The page does not discuss special rules for naturalised Irish citizens.",
+    "sourceIds": [
+     "ie-dual"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "us",
+    "name": "United States",
+    "rightToLive": [
+     "us"
+    ],
+    "rightToLiveSourceIds": [],
+    "secondCitizenship": "kept",
+    "note": "A US citizen can naturalise elsewhere without risk to US citizenship.",
+    "sourceIds": [
+     "us-dual",
+     "irs-abroad"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "ca",
+    "name": "Canada",
+    "rightToLive": [],
+    "rightToLiveSourceIds": [],
+    "secondCitizenship": "kept",
+    "note": "Canadians can take a foreign citizenship and stay Canadian.",
+    "sourceIds": [
+     "ca-dual"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "at",
+    "name": "Austria",
+    "rightToLive": [
+     "ie",
+     "it",
+     "gr",
+     "pt",
+     "es",
+     "cy",
+     "mt",
+     "ch"
+    ],
+    "rightToLiveSourceIds": [
+     "eu-work-permits",
+     "ec-free-movement",
+     "sem-eu-efta"
+    ],
+    "secondCitizenship": "permission",
+    "note": "Citizenship is lost on voluntarily acquiring another, unless written approval to keep it is granted before the new citizenship is acquired.",
+    "sourceIds": [
+     "at-dual"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "be",
+    "name": "Belgium",
+    "rightToLive": [
+     "ie",
+     "it",
+     "gr",
+     "pt",
+     "es",
+     "cy",
+     "mt",
+     "ch"
+    ],
+    "rightToLiveSourceIds": [
+     "eu-work-permits",
+     "ec-free-movement",
+     "sem-eu-efta"
+    ],
+    "secondCitizenship": "kept",
+    "note": "No loss since 28 April 2008. Separately, a dual national born abroad can lose Belgian nationality at 28 unless they meet conditions such as a timely declaration.",
+    "sourceIds": [
+     "be-loss"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "dk",
+    "name": "Denmark",
+    "rightToLive": [
+     "ie",
+     "it",
+     "gr",
+     "pt",
+     "es",
+     "cy",
+     "mt",
+     "ch"
+    ],
+    "rightToLiveSourceIds": [
+     "eu-work-permits",
+     "ec-free-movement",
+     "sem-eu-efta"
+    ],
+    "secondCitizenship": "kept",
+    "note": "The Danish embassy in Australia says Danes can acquire Australian or New Zealand citizenship and stay Danish, and no longer need to report another citizenship.",
+    "sourceIds": [
+     "dk-dual"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "fi",
+    "name": "Finland",
+    "rightToLive": [
+     "ie",
+     "it",
+     "gr",
+     "pt",
+     "es",
+     "cy",
+     "mt",
+     "ch"
+    ],
+    "rightToLiveSourceIds": [
+     "eu-work-permits",
+     "ec-free-movement",
+     "sem-eu-efta"
+    ],
+    "secondCitizenship": "kept",
+    "note": "Acquiring another citizenship does not end Finnish citizenship. A dual national can lose it at 22 if they lack a sufficient connection to Finland.",
+    "sourceIds": [
+     "fi-loss",
+     "fi-three-year"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "fr",
+    "name": "France",
+    "rightToLive": [
+     "ie",
+     "it",
+     "gr",
+     "pt",
+     "es",
+     "cy",
+     "mt",
+     "ch"
+    ],
+    "rightToLiveSourceIds": [
+     "eu-work-permits",
+     "ec-free-movement",
+     "sem-eu-efta"
+    ],
+    "secondCitizenship": "kept",
+    "note": "A French national who acquires another nationality does not have to give up French nationality.",
+    "sourceIds": [
+     "fr-dual"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "de",
+    "name": "Germany",
+    "rightToLive": [
+     "ie",
+     "it",
+     "gr",
+     "pt",
+     "es",
+     "cy",
+     "mt",
+     "ch"
+    ],
+    "rightToLiveSourceIds": [
+     "eu-work-permits",
+     "ec-free-movement",
+     "sem-eu-efta"
+    ],
+    "secondCitizenship": "kept",
+    "note": "Since the 2024 reform, acquiring a foreign citizenship no longer ends German citizenship.",
+    "sourceIds": [
+     "de-nationality"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "il",
+    "name": "Israel",
+    "rightToLive": [],
+    "rightToLiveSourceIds": [],
+    "secondCitizenship": "unknown",
+    "note": "Not confirmed. The official page read covers only people naturalising in Israel, not Israelis who acquire another citizenship.",
+    "sourceIds": [],
+    "confidence": "unverified"
+   },
+   {
+    "code": "it",
+    "name": "Italy",
+    "rightToLive": [
+     "ie",
+     "it",
+     "gr",
+     "pt",
+     "es",
+     "cy",
+     "mt",
+     "ch"
+    ],
+    "rightToLiveSourceIds": [
+     "eu-work-permits",
+     "ec-free-movement",
+     "sem-eu-efta"
+    ],
+    "secondCitizenship": "kept",
+    "note": "Since 16 August 1992, acquiring another citizenship does not end Italian citizenship unless it is formally renounced or an international agreement says otherwise.",
+    "sourceIds": [
+     "it-citizenship"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "jp",
+    "name": "Japan",
+    "rightToLive": [
+     "jp"
+    ],
+    "rightToLiveSourceIds": [],
+    "secondCitizenship": "lost",
+    "note": "Japanese nationality is lost automatically when a foreign nationality is acquired by choice, including by naturalisation.",
+    "sourceIds": [
+     "jp-nationality"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "nl",
+    "name": "Netherlands",
+    "rightToLive": [
+     "ie",
+     "it",
+     "gr",
+     "pt",
+     "es",
+     "cy",
+     "mt",
+     "ch"
+    ],
+    "rightToLiveSourceIds": [
+     "eu-work-permits",
+     "ec-free-movement",
+     "sem-eu-efta"
+    ],
+    "secondCitizenship": "lost",
+    "note": "Dutch nationality is lost automatically on voluntarily acquiring another. Exceptions include taking a spouse's or registered partner's nationality, being born in and living in the other country, or living there for five straight years before adulthood.",
+    "sourceIds": [
+     "nl-loss"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "no",
+    "name": "Norway",
+    "rightToLive": [
+     "ie",
+     "it",
+     "gr",
+     "pt",
+     "es",
+     "cy",
+     "mt",
+     "ch"
+    ],
+    "rightToLiveSourceIds": [
+     "ec-free-movement",
+     "sem-eu-efta"
+    ],
+    "secondCitizenship": "kept",
+    "note": "Since 1 January 2020 Norwegians can become citizens of another country and stay Norwegian, with no application needed.",
+    "sourceIds": [
+     "no-dual"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "pt",
+    "name": "Portugal",
+    "rightToLive": [
+     "ie",
+     "it",
+     "gr",
+     "pt",
+     "es",
+     "cy",
+     "mt",
+     "ch"
+    ],
+    "rightToLiveSourceIds": [
+     "eu-work-permits",
+     "ec-free-movement",
+     "sem-eu-efta"
+    ],
+    "secondCitizenship": "kept",
+    "note": "Loss requires a declaration that the person does not want to be Portuguese. Acquiring another nationality alone does not cause it.",
+    "sourceIds": [
+     "pt-nationality-law"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "sg",
+    "name": "Singapore",
+    "rightToLive": [
+     "sg"
+    ],
+    "rightToLiveSourceIds": [],
+    "secondCitizenship": "lost",
+    "note": "Adult dual citizenship is not allowed. The page says a person who acquires another citizenship is expected to give up Singapore citizenship promptly, so loss is not described as automatic.",
+    "sourceIds": [
+     "sg-ica-dual"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "za",
+    "name": "South Africa",
+    "rightToLive": [],
+    "rightToLiveSourceIds": [],
+    "secondCitizenship": "kept",
+    "note": "The Constitutional Court ruled on 6 May 2025 that automatic loss without ministerial permission is unconstitutional. Any later replacement law was not checked.",
+    "sourceIds": [
+     "za-court"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "kr",
+    "name": "South Korea",
+    "rightToLive": [],
+    "rightToLiveSourceIds": [],
+    "secondCitizenship": "lost",
+    "note": "Korean nationality is lost when a foreign nationality is acquired voluntarily. People who gain one through marriage or adoption can declare within six months that they intend to keep Korean nationality.",
+    "sourceIds": [
+     "kr-nationality-act"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "es",
+    "name": "Spain",
+    "rightToLive": [
+     "ie",
+     "it",
+     "gr",
+     "pt",
+     "es",
+     "cy",
+     "mt",
+     "ch"
+    ],
+    "rightToLiveSourceIds": [
+     "eu-work-permits",
+     "ec-free-movement",
+     "sem-eu-efta"
+    ],
+    "secondCitizenship": "permission",
+    "note": "For Spaniards living abroad, nationality is kept if they declare within three years that they want to keep it. Acquiring the nationality of Ibero-American countries, Andorra, the Philippines, Equatorial Guinea or Portugal is not enough on its own to cause loss.",
+    "sourceIds": [
+     "es-loss"
+    ],
+    "confidence": "primary"
+   },
+   {
+    "code": "se",
+    "name": "Sweden",
+    "rightToLive": [
+     "ie",
+     "it",
+     "gr",
+     "pt",
+     "es",
+     "cy",
+     "mt",
+     "ch"
+    ],
+    "rightToLiveSourceIds": [
+     "eu-work-permits",
+     "ec-free-movement",
+     "sem-eu-efta"
+    ],
+    "secondCitizenship": "unknown",
+    "note": "Not confirmed. The government page read covers only people becoming Swedish.",
+    "sourceIds": [],
+    "confidence": "unverified"
+   },
+   {
+    "code": "ch",
+    "name": "Switzerland",
+    "rightToLive": [
+     "ch",
+     "ie",
+     "it",
+     "gr",
+     "pt",
+     "es",
+     "cy",
+     "mt"
+    ],
+    "rightToLiveSourceIds": [
+     "eu-work-permits"
+    ],
+    "secondCitizenship": "kept",
+    "note": "Dual nationality has been accepted without restriction since 1 January 1992.",
+    "sourceIds": [
+     "ch-dual"
+    ],
+    "confidence": "primary"
+   }
+  ]
+ }
+}

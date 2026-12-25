@@ -1,0 +1,596 @@
+{
+ "rulePackId": "dest-cy-2026",
+ "jurisdiction": "CY",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "cy-pwc-income",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Cyprus: taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/cyprus/individual/taxes-on-personal-income",
+   "jurisdiction": "CY",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:24:00+08:00",
+   "publicationDate": "2026-08-04"
+  },
+  {
+   "sourceId": "cy-kpmg-reform",
+   "authority": "KPMG Cyprus",
+   "title": "Cyprus tax reform 2026",
+   "url": "https://assets.kpmg.com/content/dam/kpmg/cy/pdf/2026/cyprus-tax-reform.pdf",
+   "jurisdiction": "CY",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:04:00+08:00"
+  },
+  {
+   "sourceId": "cy-kpmg-nondom",
+   "authority": "KPMG Cyprus",
+   "title": "Cyprus tax residency and non-dom rules, April 2026",
+   "url": "https://assets.kpmg.com/content/dam/kpmgsites/cy/pdf/2026/cyprus-tax-residency-and-non-dom-rules-04-26.pdf.coredownload.inline.pdf",
+   "jurisdiction": "CY",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T05:04:00+08:00"
+  },
+  {
+   "sourceId": "cy-pwc-other",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Cyprus: other taxes",
+   "url": "https://taxsummaries.pwc.com/cyprus/individual/other-taxes",
+   "jurisdiction": "CY",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:34:00+08:00",
+   "publicationDate": "2026-08-04"
+  },
+  {
+   "sourceId": "cy-pwc-deductions",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Cyprus: deductions",
+   "url": "https://taxsummaries.pwc.com/cyprus/individual/deductions",
+   "jurisdiction": "CY",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:53:00+08:00"
+  },
+  {
+   "sourceId": "cy-pwc-determination",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Cyprus: income determination",
+   "url": "https://taxsummaries.pwc.com/cyprus/individual/income-determination",
+   "jurisdiction": "CY",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:53:00+08:00",
+   "publicationDate": "2026-08-04"
+  },
+  {
+   "sourceId": "cy-chambers-wealth",
+   "authority": "Chambers and Partners",
+   "title": "Private Wealth 2026: Cyprus",
+   "url": "https://chambers.com/practice-guides/guides/private-wealth-2026/cyprus/law-and-practice",
+   "jurisdiction": "CY",
+   "domain": "wealth",
+   "retrievedAt": "2026-12-25T05:12:00+08:00"
+  },
+  {
+   "sourceId": "cy-mail-ceiling",
+   "authority": "Cyprus Mail",
+   "title": "Social insurance earnings ceiling rises to EUR 6,084 a month",
+   "url": "https://cyprus-mail.com/2026/12/11/social-insurance-earnings-ceiling-rises-to-e6084-a-month",
+   "jurisdiction": "CY",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:34:00+08:00",
+   "publicationDate": "2026-12-11"
+  },
+  {
+   "sourceId": "cy-treasury",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:32:00+08:00"
+  },
+  {
+   "sourceId": "cy-pwc-au",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Australia: foreign tax relief and tax treaties",
+   "url": "https://taxsummaries.pwc.com/australia/individual/foreign-tax-relief-and-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:34:00+08:00",
+   "publicationDate": "2026-10-12"
+  },
+  {
+   "sourceId": "cy-mof-strategy",
+   "authority": "Cyprus Ministry of Finance",
+   "title": "Strategy for attracting businesses, July 2023",
+   "url": "https://mof.gov.cy/assets/modules/wnp/articles/202111/1012/docs/presbusattrstra13072023.pdf",
+   "jurisdiction": "CY",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:18:00+08:00"
+  },
+  {
+   "sourceId": "cy-ec-work",
+   "authority": "European Commission",
+   "title": "Highly qualified worker in Cyprus",
+   "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/highly-qualified-worker-cyprus_en?prefLang=de",
+   "jurisdiction": "CY",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:05:00+08:00"
+  },
+  {
+   "sourceId": "cy-kpmg-bluecard",
+   "authority": "KPMG Cyprus",
+   "title": "EU Blue Card implementation",
+   "url": "https://kpmg.com/cy/en/home/insights/2025/07/european-union-eu-blue-card-implementation.html",
+   "jurisdiction": "CY",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:12:00+08:00"
+  },
+  {
+   "sourceId": "cy-moi-62",
+   "authority": "Cyprus Ministry of Interior",
+   "title": "Immigration permit under Regulation 6(2)",
+   "url": "https://moi.gov.cy/moi/CRMD/crmd.nsf/immigrationpfi_en/immigrationpfi_en",
+   "jurisdiction": "CY",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:04:00+08:00"
+  },
+  {
+   "sourceId": "cy-deloitte-nomad",
+   "authority": "Deloitte Cyprus",
+   "title": "Digital nomad visa",
+   "url": "https://www.deloitte.com/cy/en/services/tax/perspectives/introduction-of-the-digital-nomad-visa-in-the-republic-of-cyprus.html",
+   "jurisdiction": "CY",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:12:00+08:00"
+  },
+  {
+   "sourceId": "cy-kpmg-citizenship",
+   "authority": "KPMG Cyprus",
+   "title": "Revised rules for citizenship based on years of residence",
+   "url": "https://kpmg.com/cy/en/insights/tax-alerts/revised-rules-for-cyprus-citizenship-based-on-years-of-residence.html",
+   "jurisdiction": "CY",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:05:00+08:00"
+  },
+  {
+   "sourceId": "cy-cclex-dual",
+   "authority": "CCLEX",
+   "title": "Dual citizenship in Cyprus",
+   "url": "https://cclex.com/publications/dual-citizenship-in-cyprus",
+   "jurisdiction": "CY",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:14:00+08:00"
+  },
+  {
+   "sourceId": "cy-chambers-property",
+   "authority": "Chambers and Partners",
+   "title": "Real Estate 2026: Cyprus trends and developments",
+   "url": "https://chambers.com/practice-guides/guides/real-estate-2026/cyprus/trends-and-developments",
+   "jurisdiction": "CY",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T05:12:00+08:00"
+  },
+  {
+   "sourceId": "cy-mail-property",
+   "authority": "Cyprus Mail",
+   "title": "Government moves to restrict foreign property purchases",
+   "url": "https://cyprus-mail.com/2026/09/03/government-moves-to-restrict-foreign-property-purchases",
+   "jurisdiction": "CY",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T05:12:00+08:00",
+   "publicationDate": "2026-09-03"
+  },
+  {
+   "sourceId": "cy-cna-qs",
+   "authority": "Cyprus News Agency",
+   "title": "University of Cyprus in the QS World University Rankings",
+   "url": "https://cna.org.cy/en/article/10469958/ucy-cut-among-world-s-leading-universities-according-to-qs-world-university-rankings",
+   "jurisdiction": "CY",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:33:00+08:00"
+  },
+  {
+   "sourceId": "cy-mail-qs",
+   "authority": "Cyprus Mail",
+   "title": "University of Nicosia in the QS World University Rankings 2027",
+   "url": "https://cyprus-mail.com/2026/06/25/unic-positioned-among-top-unis-in-qs-world-university-rankings-2027",
+   "jurisdiction": "CY",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:33:00+08:00",
+   "publicationDate": "2026-06-25"
+  },
+  {
+   "sourceId": "cy-heritage",
+   "authority": "The Heritage Private School",
+   "title": "Secondary school fees 2025-26",
+   "url": "https://www.heritageschool.ac.cy/_files/ugd/db7817_5c89941076374fd2a96b11ab343016b5.pdf",
+   "jurisdiction": "CY",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T05:12:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "cy",
+  "name": "Cyprus",
+  "region": "europe",
+  "referencePlace": "Limassol",
+  "currency": "EUR",
+  "taxYear": {
+   "label": "2026",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "worldwide",
+   "summary": "Cyprus taxes residents on worldwide income, but dividends, interest and share gains are outside income tax. New residents whose domicile is elsewhere are also exempt from the defence contribution on dividends and interest for up to 17 years.",
+   "sourceIds": [
+    "cy-pwc-income",
+    "cy-pwc-determination",
+    "cy-kpmg-nondom"
+   ],
+   "confidence": "secondary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Personal income tax",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "22000",
+       "rate": "0"
+      },
+      {
+       "over": "22000",
+       "upTo": "32000",
+       "rate": "0.20"
+      },
+      {
+       "over": "32000",
+       "upTo": "42000",
+       "rate": "0.25"
+      },
+      {
+       "over": "42000",
+       "upTo": "72000",
+       "rate": "0.30"
+      },
+      {
+       "over": "72000",
+       "upTo": null,
+       "rate": "0.35"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "cy-pwc-income",
+    "cy-kpmg-reform"
+   ],
+   "confidence": "secondary",
+   "note": "Rates apply from 1 January 2026. PwC and KPMG give the same bands; the law and tax department pages were not read."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Social insurance",
+     "rate": "0.088",
+     "floor": "0",
+     "ceiling": "68904"
+    },
+    {
+     "name": "General Healthcare System",
+     "rate": "0.0265",
+     "floor": "0",
+     "ceiling": "180000"
+    }
+   ],
+   "deductibleFromIncomeTax": true,
+   "sourceIds": [
+    "cy-pwc-other",
+    "cy-pwc-deductions"
+   ],
+   "confidence": "secondary",
+   "note": "The deduction for these contributions, together with life insurance and pension payments, is limited to one fifth of taxable income."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "flat",
+    "rate": "0.0265",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignInterest": {
+    "kind": "flat",
+    "rate": "0.0265",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignRent": {
+    "kind": "ordinary",
+    "includedShare": "0.8",
+    "annualExempt": "0"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "cy-pwc-determination",
+    "cy-kpmg-nondom",
+    "cy-chambers-wealth",
+    "cy-kpmg-reform"
+   ],
+   "confidence": "secondary",
+   "note": "Assumes a new resident not domiciled in Cyprus, which is the usual position on arrival. The 2.65% is the healthcare contribution. It counts towards the EUR 180,000 yearly base, though KPMG's table is unclear on that for passive income. Rent has a 20% allowance for buildings; the pages read describe rent in general, not foreign rent. Healthcare contributions on rent are not included."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "Cyprus has no annual tax on net wealth.",
+   "sourceIds": [
+    "cy-chambers-wealth"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [
+   {
+    "id": "first-employment-50",
+    "name": "50% exemption for first employment in Cyprus",
+    "years": 17,
+    "eligibility": "People starting their first job in Cyprus with pay above EUR 55,000 a year who were not Cyprus tax residents for at least 15 years in a row beforehand.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "0.5",
+    "investment": {
+     "foreignDividends": null,
+     "foreignInterest": null,
+     "foreignRent": null,
+     "foreignShareGains": null
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "cy-pwc-determination",
+     "cy-kpmg-nondom"
+    ],
+    "confidence": "secondary",
+    "note": "The exemption covers income tax only, so social contributions still apply to full pay. It can be used once in a lifetime. Pay must exceed EUR 55,000 for each spouse who claims it."
+   }
+  ],
+  "taxResidence": {
+   "summary": "A person is resident after more than 183 days in Cyprus in a year. A 60-day test also applies to people with a home and a job or business in Cyprus who spend no more than 183 days in any other single country.",
+   "dayCount": 183,
+   "sourceIds": [
+    "cy-kpmg-nondom",
+    "cy-kpmg-reform"
+   ],
+   "confidence": "secondary",
+   "note": "From 2026 the 60-day test no longer requires that the person is not tax resident elsewhere."
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "Australia has no income tax treaty with Cyprus. Australian domestic withholding applies in full, and Cyprus gives credit for foreign tax under its own law.",
+   "sourceIds": [
+    "cy-treasury",
+    "cy-pwc-au",
+    "cy-chambers-wealth"
+   ],
+   "confidence": "primary",
+   "note": "Treasury's list has no entry for Cyprus."
+  },
+  "routes": [
+   {
+    "id": "foreign-interest-company",
+    "name": "Permit to work for a company of foreign interests",
+    "summary": "A residence and work permit for skilled staff of registered international companies in Cyprus.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": {
+     "amount": "30000",
+     "currency": "EUR"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "cy-mof-strategy",
+     "cy-ec-work"
+    ],
+    "confidence": "primary",
+    "note": "Based on EUR 2,500 gross a month in the ministry's 2023 strategy paper. A European Commission page still shows older role-based amounts. A spouse has free access to work. Permits last up to two years at a time and fees were not confirmed."
+   },
+   {
+    "id": "eu-blue-card",
+    "name": "EU Blue Card",
+    "summary": "A permit of up to three years for highly qualified jobs in technology, pharmaceutical research and shipping.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": {
+     "amount": "43632",
+     "currency": "EUR"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "cy-kpmg-bluecard",
+     "cy-ec-work"
+    ],
+    "confidence": "secondary",
+    "note": "Threshold as reported in July 2025. Family can apply at the same time and a spouse may work freely. Fees were not confirmed."
+   },
+   {
+    "id": "regulation-6-2",
+    "name": "Immigration permit under Regulation 6(2)",
+    "summary": "Permanent residence for an investment of at least EUR 300,000 in new housing, other property, a Cyprus company or a Cyprus fund.",
+    "localWork": "no",
+    "minimumCapital": {
+     "amount": "300000",
+     "currency": "EUR"
+    },
+    "governmentFees": {
+     "amount": "640",
+     "currency": "EUR"
+    },
+    "minimumAnnualIncome": {
+     "amount": "65000",
+     "currency": "EUR"
+    },
+    "basis": "investment",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "cy-moi-62"
+    ],
+    "confidence": "primary",
+    "note": "Income of EUR 50,000 plus EUR 15,000 for a spouse, and EUR 10,000 for each minor child on top. Fees are EUR 500 plus EUR 70 a person for registration of two adults. Holders may not take a job but may be directors of the company they invest in."
+   },
+   {
+    "id": "digital-nomad",
+    "name": "Digital nomad visa",
+    "summary": "A one-year permit to work remotely for employers or clients abroad, renewable for two more years.",
+    "localWork": "no",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": {
+     "amount": "42000",
+     "currency": "EUR"
+    },
+    "basis": "income",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "cy-deloitte-nomad"
+    ],
+    "confidence": "secondary",
+    "note": "Income is EUR 3,500 a month after tax and contributions. The scheme began with a cap of 500 permits, and whether places are open now was not confirmed. That it does not lead to permanent residence is inferred from its three-year limit."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 5,
+   "yearsToCitizenshipMin": 4,
+   "yearsToCitizenshipMax": 8,
+   "dualCitizenship": "allowed",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Long-term residence can be sought after five years. Citizenship usually takes eight years including the final 12 months, or about four to five for staff of companies in the business attraction scheme.",
+   "sourceIds": [
+    "cy-kpmg-citizenship",
+    "cy-ec-work",
+    "cy-cclex-dual",
+    "cy-moi-62"
+   ],
+   "confidence": "secondary",
+   "note": "The rule is seven years in the last 10 plus the 12 months before applying. The shorter track is three years with Greek at B1 or four at A2, plus the same 12 months. A test on Cypriot society also applies. The Regulation 6(2) permit lapses after a two-year absence. Military service for children who become citizens was not checked."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "Cyprus does not generally tax individuals on leaving.",
+   "sourceIds": [
+    "cy-chambers-wealth"
+   ],
+   "confidence": "secondary"
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "Cyprus has no estate, inheritance or gift tax. Transfer fees can apply to property.",
+   "sourceIds": [
+    "cy-chambers-wealth"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "Non-EU buyers need approval, which is applied for by form and decided by the Council of Ministers. Tighter limits on the type and size of property are being drafted.",
+   "sourceIds": [
+    "cy-chambers-property",
+    "cy-mail-property"
+   ],
+   "confidence": "secondary",
+   "note": "The size and number limits in current law were not confirmed."
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "University of Cyprus",
+     "rank": 525,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "University of Nicosia",
+     "rank": 711,
+     "ranking": "QS World University Rankings 2027 (band 711 to 720)"
+    }
+   ],
+   "schoolFee": {
+    "school": "The Heritage Private School, Limassol",
+    "low": "10545",
+    "high": "12285",
+    "currency": "EUR",
+    "schoolYear": "2025-26"
+   },
+   "sourceIds": [
+    "cy-cna-qs",
+    "cy-mail-qs",
+    "cy-heritage"
+   ],
+   "confidence": "secondary",
+   "note": "School fees are from the school, for Years 7 to 13. The 2026-27 sheet was not found and the school may raise fees by up to 10% a year. Ranks are as reported in the press."
+  },
+  "watchOuts": [
+   "There is no tax treaty with Australia, so Australian withholding is not reduced and both countries may treat a person as resident.",
+   "The healthcare contribution of 2.65% applies to dividends and interest even where the defence contribution does not.",
+   "Exemption from the defence contribution ends after 17 years of residence out of 20.",
+   "Holders of the Regulation 6(2) permit cannot take a job in Cyprus."
+  ],
+  "pendingChanges": [
+   {
+    "change": "The monthly ceiling for social insurance rises to EUR 6,084, about EUR 73,000 a year. The press report gives January 2026 as the start, which appears to be a misprint for January 2027.",
+    "effective": "2027-01-01",
+    "status": "announced",
+    "sourceIds": [
+     "cy-mail-ceiling"
+    ]
+   },
+   {
+    "change": "Limits on property purchases by buyers from outside the EU are under discussion in parliament.",
+    "effective": "Not set",
+    "status": "proposed",
+    "sourceIds": [
+     "cy-mail-property",
+     "cy-chambers-property"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Child deductions of EUR 1,000 to EUR 1,500 per child for each parent, subject to a family income limit",
+   "Deductions for rent or mortgage interest on the main home",
+   "Healthcare contribution on rent",
+   "One-fifth limit on the deduction for contributions",
+   "Defence contribution for people domiciled in Cyprus"
+  ],
+  "coupleFiling": "elective"
+ }
+}

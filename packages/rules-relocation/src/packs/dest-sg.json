@@ -1,0 +1,559 @@
+{
+ "rulePackId": "dest-sg-2026",
+ "jurisdiction": "SG",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "sg-iras-rates",
+   "authority": "Inland Revenue Authority of Singapore",
+   "title": "Individual income tax rates",
+   "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+   "jurisdiction": "SG",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-iras-earned",
+   "authority": "Inland Revenue Authority of Singapore",
+   "title": "Earned income relief",
+   "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/earned-income-relief",
+   "jurisdiction": "SG",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-iras-residency",
+   "authority": "Inland Revenue Authority of Singapore",
+   "title": "Working out my tax residency",
+   "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/working-out-my-tax-residency",
+   "jurisdiction": "SG",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-iras-overseas",
+   "authority": "Inland Revenue Authority of Singapore",
+   "title": "Income received from overseas",
+   "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/what-is-taxable-what-is-not/income-received-from-overseas",
+   "jurisdiction": "SG",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-iras-dividends",
+   "authority": "Inland Revenue Authority of Singapore",
+   "title": "Dividends",
+   "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/what-is-taxable-what-is-not/dividends",
+   "jurisdiction": "SG",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-iras-gains",
+   "authority": "Inland Revenue Authority of Singapore",
+   "title": "Gains from sale of property, shares and financial instruments",
+   "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/what-is-taxable-what-is-not/gains-from-sale-of-property-shares-and-financial-instruments",
+   "jurisdiction": "SG",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-iras-estate",
+   "authority": "Inland Revenue Authority of Singapore",
+   "title": "Estate duty",
+   "url": "https://www.iras.gov.sg/taxes/other-taxes/estate-duty/estate-duty",
+   "jurisdiction": "SG",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-iras-stamp",
+   "authority": "Inland Revenue Authority of Singapore",
+   "title": "Stamp duty rates",
+   "url": "https://www.iras.gov.sg/quick-links/tax-rates/stamp-duty",
+   "jurisdiction": "SG",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-pwc-income",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Singapore - Individual - Income determination",
+   "url": "https://taxsummaries.pwc.com/singapore/individual/income-determination",
+   "jurisdiction": "SG",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:20:00+08:00",
+   "notes": "Page shows last reviewed 2 July 2026."
+  },
+  {
+   "sourceId": "sg-cpf-foreign",
+   "authority": "Central Provident Fund Board",
+   "title": "CPF contributions for foreign employees",
+   "url": "https://www.cpf.gov.sg/service/article/if-my-foreign-employees-request-to-contribute-to-cpf-can-i-make-cpf-contributions-for-them",
+   "jurisdiction": "SG",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-mom-ep",
+   "authority": "Ministry of Manpower",
+   "title": "Key facts on Employment Pass",
+   "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/key-facts",
+   "jurisdiction": "SG",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-mom-2027",
+   "authority": "Ministry of Manpower",
+   "title": "Factsheet: foreign workforce policy announcements at COS 2026",
+   "url": "https://www.mom.gov.sg/-/media/mom/documents/press-releases/2026/factsheet-on-foreign-workforce-policies-03032026.pdf-3",
+   "jurisdiction": "SG",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00",
+   "publicationDate": "2026-03-03"
+  },
+  {
+   "sourceId": "sg-mom-dp",
+   "authority": "Ministry of Manpower",
+   "title": "Eligibility for Dependant's Pass",
+   "url": "https://www.mom.gov.sg/passes-and-permits/dependants-pass/eligibility",
+   "jurisdiction": "SG",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-mom-one-elig",
+   "authority": "Ministry of Manpower",
+   "title": "Eligibility for Overseas Networks & Expertise Pass",
+   "url": "https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass/eligibility",
+   "jurisdiction": "SG",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-mom-one-facts",
+   "authority": "Ministry of Manpower",
+   "title": "Key facts on Overseas Networks & Expertise Pass",
+   "url": "https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass/key-facts",
+   "jurisdiction": "SG",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-ica-pr",
+   "authority": "Immigration & Checkpoints Authority",
+   "title": "Permanent residence application",
+   "url": "https://www.ica.gov.sg/reside/PR",
+   "jurisdiction": "SG",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-ica-citizen",
+   "authority": "Immigration & Checkpoints Authority",
+   "title": "Singapore citizenship application",
+   "url": "https://www.ica.gov.sg/reside/citizenship",
+   "jurisdiction": "SG",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-ica-oath",
+   "authority": "Immigration & Checkpoints Authority",
+   "title": "Oath of renunciation, allegiance and loyalty",
+   "url": "https://www.ica.gov.sg/docs/default-source/ica/forms/oath-form.pdf?sfvrsn=ae54922c_2",
+   "jurisdiction": "SG",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-mha-rep",
+   "authority": "Ministry of Home Affairs",
+   "title": "Revisions to permanent resident Re-Entry Permit application process from 1 December 2025",
+   "url": "https://www.mha.gov.sg/media-room/newsroom/revisions-to-permanent-resident-re-entry-permit-application-process-from-1-december-2025/",
+   "jurisdiction": "SG",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-ato-treaty",
+   "authority": "Australian Taxation Office",
+   "title": "Synthesised text of the MLI and the Australia-Singapore agreement",
+   "url": "https://www.ato.gov.au/law/view/pdf/mli/singapore.pdf",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "The Treasury (Australia)",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-qs-2027",
+   "authority": "QS Quacquarelli Symonds",
+   "title": "QS World University Rankings 2027 results",
+   "url": "https://www.qs.com/en-us/insights/qs-world-university-rankings",
+   "jurisdiction": "SG",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-sutd-qs",
+   "authority": "Singapore University of Technology and Design",
+   "title": "SUTD ranks 266th in QS World University Rankings 2027",
+   "url": "https://www.sutd.edu.sg/media-releases-listing/sutd-rises-253-places-to-rank-266th-globally-in-qs-world-university-rankings-2027/",
+   "jurisdiction": "SG",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "sg-ais-fees",
+   "authority": "Australian International School Singapore",
+   "title": "Fee schedule 2027",
+   "url": "https://www.ais.com.sg/wp-content/uploads/sites/17/2022/05/2027-AIS-Fee-Schedule-2027.pdf",
+   "jurisdiction": "SG",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "sg",
+  "name": "Singapore",
+  "region": "asia-pacific",
+  "referencePlace": "Singapore",
+  "currency": "SGD",
+  "taxYear": {
+   "label": "Income earned in 2026 (Year of Assessment 2027), using rates in force since Year of Assessment 2024",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "territorial",
+   "summary": "Income sourced in Singapore is taxed. Foreign income received by an individual is generally exempt, even when banked in Singapore.",
+   "sourceIds": [
+    "sg-iras-overseas"
+   ],
+   "confidence": "primary",
+   "note": "Exceptions include foreign income received through a Singapore partnership, overseas work incidental to a Singapore job, and working in Singapore for a foreign employer."
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "National income tax (residents)",
+     "allowance": "1000",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "20000",
+       "rate": "0"
+      },
+      {
+       "over": "20000",
+       "upTo": "30000",
+       "rate": "0.02"
+      },
+      {
+       "over": "30000",
+       "upTo": "40000",
+       "rate": "0.035"
+      },
+      {
+       "over": "40000",
+       "upTo": "80000",
+       "rate": "0.07"
+      },
+      {
+       "over": "80000",
+       "upTo": "120000",
+       "rate": "0.115"
+      },
+      {
+       "over": "120000",
+       "upTo": "160000",
+       "rate": "0.15"
+      },
+      {
+       "over": "160000",
+       "upTo": "200000",
+       "rate": "0.18"
+      },
+      {
+       "over": "200000",
+       "upTo": "240000",
+       "rate": "0.19"
+      },
+      {
+       "over": "240000",
+       "upTo": "280000",
+       "rate": "0.195"
+      },
+      {
+       "over": "280000",
+       "upTo": "320000",
+       "rate": "0.2"
+      },
+      {
+       "over": "320000",
+       "upTo": "500000",
+       "rate": "0.22"
+      },
+      {
+       "over": "500000",
+       "upTo": "1000000",
+       "rate": "0.23"
+      },
+      {
+       "over": "1000000",
+       "upTo": null,
+       "rate": "0.24"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "sg-iras-rates",
+    "sg-iras-earned"
+   ],
+   "confidence": "primary",
+   "note": "The allowance is the earned income relief of S$1,000 for people under 55. It is S$6,000 at 55 to 59 and S$8,000 from 60. The rebate for Year of Assessment 2025 is not carried forward."
+  },
+  "socialContributions": {
+   "items": [],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "sg-cpf-foreign"
+   ],
+   "confidence": "primary",
+   "note": "Central Provident Fund contributions apply to citizens and permanent residents only, so a foreign work pass holder pays none. Contributions start if permanent residence is granted."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "exempt"
+   },
+   "foreignInterest": {
+    "kind": "exempt"
+   },
+   "foreignRent": {
+    "kind": "exempt"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "sg-iras-overseas",
+    "sg-iras-dividends",
+    "sg-iras-gains",
+    "sg-pwc-income"
+   ],
+   "confidence": "primary",
+   "note": "The tax authority's gains page speaks of sales in Singapore. PwC confirms the general exemption of foreign income for individuals. Frequent trading that amounts to a business can be taxed."
+  },
+  "creditsForeignTax": false,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "No annual net wealth tax is modelled for Singapore.",
+   "sourceIds": [],
+   "confidence": "unverified",
+   "note": "No page stating outright that there is no net wealth tax was opened. None of the tax authority pages read mention one."
+  },
+  "regimes": [],
+  "taxResidence": {
+   "summary": "A foreigner is generally tax resident after staying or working in Singapore for at least 183 days in the calendar year. Concessions cover work spanning two or three years.",
+   "dayCount": 183,
+   "sourceIds": [
+    "sg-iras-residency"
+   ],
+   "confidence": "primary",
+   "note": "A holder of a work pass valid for at least one year is also treated as resident, subject to review at tax clearance."
+  },
+  "treatyWithAustralia": {
+   "status": "in_force",
+   "dividendRate": "0.15",
+   "interestRate": "0.1",
+   "summary": "The treaty caps Australian tax at 15% on dividends and 10% on interest. Outside land, land-rich companies and business assets, each country's own law on capital gains is unaffected, so Australia can still tax a deferred share gain it has a domestic right to tax.",
+   "sourceIds": [
+    "sg-ato-treaty",
+    "au-treasury-treaties"
+   ],
+   "confidence": "primary",
+   "note": "Where Singapore taxes income only when remitted, treaty relief is limited to the amount remitted or received there (Article 2(3)). The gains rule is Article 10A."
+  },
+  "routes": [
+   {
+    "id": "employment-pass",
+    "name": "Employment Pass",
+    "summary": "A work pass for professionals with a job offer. The minimum salary starts at S$5,600 a month and rises with age to S$10,700 in the mid 40s, with higher levels in financial services.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": {
+     "amount": "138000",
+     "currency": "SGD"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "sg-mom-ep",
+     "sg-mom-2027",
+     "sg-mom-dp",
+     "sg-ica-pr"
+    ],
+    "confidence": "primary",
+    "note": "The income figure is the 1 January 2027 minimum of S$11,500 a month at age 45 and over, times 12. Before then it is S$10,700 a month in the mid 40s. The new range is S$6,000 to S$11,500 (S$6,600 to S$12,700 in financial services). A points test also applies, with exemptions not checked. Bringing a spouse and children needs a salary of at least S$6,000 a month. The pass lasts up to 2 years at first. The fee was not on the page read."
+   },
+   {
+    "id": "one-pass",
+    "name": "Overseas Networks & Expertise Pass",
+    "summary": "A personal pass for high earners, not tied to one employer. The usual test is a fixed salary of at least S$30,000 a month, and a spouse can work with a letter of consent.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": {
+     "amount": "360000",
+     "currency": "SGD"
+    },
+    "basis": "income",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "sg-mom-one-elig",
+     "sg-mom-one-facts"
+    ],
+    "confidence": "primary",
+    "note": "Income is S$30,000 a month times 12. The pass lasts up to 5 years and is renewable. A track for technology professionals with a fixed salary of at least S$22,500 a month opens on 28 January 2027. The permanent residence page read names Employment Pass and S Pass holders, not this pass."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": null,
+   "yearsToCitizenshipMin": 2,
+   "yearsToCitizenshipMax": null,
+   "dualCitizenship": "renounce",
+   "languageOrCivicsTest": null,
+   "militaryService": true,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Employment Pass holders can apply for permanent residence with no stated minimum stay, and approval is discretionary. Citizenship can be sought after 2 years as a permanent resident, and new citizens renounce other nationalities.",
+   "sourceIds": [
+    "sg-ica-pr",
+    "sg-ica-citizen",
+    "sg-ica-oath",
+    "sg-mha-rep"
+   ],
+   "confidence": "primary",
+   "note": "The 2 years run from the grant of permanent residence, not from arrival. National Service applies to male citizens and permanent residents, including sons sponsored by a parent. A permanent resident overseas without a valid Re-Entry Permit has 180 days to apply for one before losing the status."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "No departure tax on unrealised share gains is modelled. Gains on personal shareholdings are generally not taxable in Singapore.",
+   "sourceIds": [
+    "sg-iras-gains"
+   ],
+   "confidence": "primary",
+   "note": "Inferred from the general exemption of share gains. Tax clearance and unvested employee share awards on leaving are not covered."
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "Estate duty does not apply to deaths on or after 15 February 2008.",
+   "sourceIds": [
+    "sg-iras-estate"
+   ],
+   "confidence": "primary"
+  },
+  "propertyForForeigners": {
+   "summary": "Foreign buyers pay an additional buyer's stamp duty of 60% on any residential property, on top of ordinary buyer's stamp duty of up to 6%. Permanent residents pay an additional 5% on a first home.",
+   "sourceIds": [
+    "sg-iras-stamp"
+   ],
+   "confidence": "primary",
+   "note": "Rates apply from 27 April 2023. Separate approval rules for foreigners buying landed homes were not checked."
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "National University of Singapore",
+     "rank": 10,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "Nanyang Technological University",
+     "rank": 12,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "Singapore University of Technology and Design",
+     "rank": 266,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "Australian International School Singapore",
+    "low": "51912",
+    "high": "54744",
+    "currency": "SGD",
+    "schoolYear": "2027"
+   },
+   "sourceIds": [
+    "sg-qs-2027",
+    "sg-sutd-qs",
+    "sg-ais-fees"
+   ],
+   "confidence": "primary",
+   "note": "Ranks come from the ranking body and the university itself, and fees from the school. Fees include 9% GST and cover Years 6 to 12. A one-off facility fee of S$6,200 and a technology fee of S$370 a year are extra."
+  },
+  "watchOuts": [
+   "Male children who become permanent residents are liable for National Service.",
+   "A foreign buyer pays 60% additional stamp duty on a home, which makes buying costly before permanent residence.",
+   "Working in Singapore for a foreign employer is taxed as Singapore income."
+  ],
+  "pendingChanges": [
+   {
+    "change": "Minimum Employment Pass salary rises to S$6,000 a month, and to S$11,500 at age 45 and over. The financial services range is S$6,600 to S$12,700.",
+    "effective": "1 January 2027 for new applications, 1 January 2028 for renewals",
+    "status": "announced",
+    "sourceIds": [
+     "sg-mom-2027"
+    ]
+   },
+   {
+    "change": "A technology track opens for the Overseas Networks & Expertise Pass, with a fixed salary of at least S$22,500 a month.",
+    "effective": "28 January 2027",
+    "status": "announced",
+    "sourceIds": [
+     "sg-mom-one-elig"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Reliefs for a spouse, children, insurance and retirement savings",
+   "Central Provident Fund contributions after permanent residence",
+   "Property tax and tax on Singapore rent",
+   "Tax on employer-provided housing and other benefits",
+   "Flat 15% employment rate for non-residents",
+   "Credit for foreign tax, because foreign income is generally exempt"
+  ],
+  "coupleFiling": "elective"
+ }
+}

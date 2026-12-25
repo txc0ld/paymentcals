@@ -1,0 +1,437 @@
+{
+ "rulePackId": "dest-ad-2026",
+ "jurisdiction": "AD",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "ad-guide-irpf",
+   "authority": "Government of Andorra",
+   "title": "Guia practica de l'IRPF (Renda 2025)",
+   "url": "https://www.govern.ad/documents/d/guest/guia_irpf",
+   "jurisdiction": "AD",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "ad-law-5-2014",
+   "authority": "Consell General d'Andorra",
+   "title": "Llei 5/2014, impost sobre la renda de les persones fisiques",
+   "url": "https://www.consellgeneral.ad/ca/arxiu/arxiu-de-lleis-i-textos-aprovats-en-legislatures-anteriors/vi-legislatura-2011-2015/copy_of_lleis-aprovades/llei-5-2014-del-24-d2019abril-de-l2019impost-sobre-la-renda-de-les-persones-fisiques/at_download/PDF",
+   "jurisdiction": "AD",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:33:00+08:00"
+  },
+  {
+   "sourceId": "ad-cass",
+   "authority": "Caixa Andorrana de Seguretat Social",
+   "title": "Fitxa: titular de la llar, serveis domestics",
+   "url": "https://www.cass.ad/sites/default/files/arxius/CASS_TITULAR%20DE%20LA%20LLAR-SERVEIS%20DOM%C3%88STICS%20fitxa%2009-07-2026.pdf",
+   "jurisdiction": "AD",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:38:00+08:00",
+   "publicationDate": "2026-07-09"
+  },
+  {
+   "sourceId": "ad-bdo-general",
+   "authority": "BDO Andorra",
+   "title": "General Andorra",
+   "url": "https://www.bdo.es/getmedia/534e18eb-b396-4ed8-b73e-d5b0009a3da6/General-Andorra-catalan.pdf",
+   "jurisdiction": "AD",
+   "domain": "wealth",
+   "retrievedAt": "2026-12-25T04:30:00+08:00"
+  },
+  {
+   "sourceId": "ad-bdo-law2",
+   "authority": "BDO Andorra",
+   "title": "New Law 2/2026 introduces major changes in immigration, foreign investment and taxation",
+   "url": "https://www.bdo.es/en-gb/microsites/andorra-actualitat/publicaciones/nova-llei-2-2026-canvis-clau-en-materia-d%E2%80%99immigracio,-inversio-estrangera-i-fiscalitat",
+   "jurisdiction": "AD",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "ad-law-9-2012",
+   "authority": "Consell General d'Andorra",
+   "title": "Llei 9/2012, qualificada d'immigracio",
+   "url": "https://www.consellgeneral.ad/fitxers/documents/lleis-2012/llei-9-2012.pdf",
+   "jurisdiction": "AD",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:42:00+08:00"
+  },
+  {
+   "sourceId": "ad-work-note",
+   "authority": "Government of Andorra",
+   "title": "Nota informativa: autoritzacio extracomunitaris",
+   "url": "https://www.govern.ad/documents/d/guest/nota-informativa-autoritzacio-extracomunitaris-1",
+   "jurisdiction": "AD",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:39:00+08:00"
+  },
+  {
+   "sourceId": "ad-envoy-quota",
+   "authority": "Envoy Global",
+   "title": "Andorra approves reduced 2026 immigration quota of 800 permits",
+   "url": "https://www.envoyglobal.com/news-alert/andorra-approves-reduced-2026-immigration-quota-of-800-permits/",
+   "jurisdiction": "AD",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:40:00+08:00",
+   "publicationDate": "2026-05-07"
+  },
+  {
+   "sourceId": "ad-nationality-law",
+   "authority": "Consell General d'Andorra",
+   "title": "Llei qualificada de la nacionalitat",
+   "url": "https://www.consellgeneral.ad/fitxers/documents/lleis-1989-2002/llei-qualificada-de-la-nacionalitat.pdf",
+   "jurisdiction": "AD",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:28:00+08:00"
+  },
+  {
+   "sourceId": "ad-nationality-note",
+   "authority": "Government of Andorra (published by Altaveu)",
+   "title": "Nota de premsa: adquisicions de nacionalitat, segon trimestre 2026",
+   "url": "https://www.altaveu.com/uploads/s1/25/76/13/4/a009-20260727-a.pdf",
+   "jurisdiction": "AD",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:38:00+08:00",
+   "publicationDate": "2026-07-27"
+  },
+  {
+   "sourceId": "ad-alto-nationality",
+   "authority": "ALTO",
+   "title": "Andorra Council approves revised nationality law easing residency rules",
+   "url": "https://www.alto.ad/politics/2026/05/andorra-citizenship-law-reforms-party-divid",
+   "jurisdiction": "AD",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:38:00+08:00"
+  },
+  {
+   "sourceId": "ad-bca",
+   "authority": "The British College of Andorra",
+   "title": "School fees 2026-27",
+   "url": "https://britishcollegeandorra.com/sites/default/files/26-27%20FEES%20ENG.pdf",
+   "jurisdiction": "AD",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:33:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:24:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-tiea",
+   "authority": "Australian Treasury",
+   "title": "Tax information exchange agreements",
+   "url": "https://treasury.gov.au/tax-treaties/tax-information-exchange-agreements",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:22:00+08:00"
+  },
+  {
+   "sourceId": "qs-2027",
+   "authority": "QS Quacquarelli Symonds",
+   "title": "QS World University Rankings 2027",
+   "url": "https://www.topuniversities.com/world-university-rankings?page=-3",
+   "jurisdiction": "GB",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-06-18",
+   "notes": "The country rows were not readable, so the absence of local universities was not checked against the full table."
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "ad",
+  "name": "Andorra",
+  "region": "europe",
+  "referencePlace": "Andorra la Vella",
+  "currency": "EUR",
+  "taxYear": {
+   "label": "2025 tax year rules (latest published guide)",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "worldwide",
+   "summary": "Residents are taxed on worldwide income at a flat 10%, after a tax-free minimum. Most gains on shares are exempt.",
+   "sourceIds": [
+    "ad-law-5-2014",
+    "ad-guide-irpf"
+   ],
+   "confidence": "primary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Personal income tax (IRPF)",
+     "allowance": "24000",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "16000",
+       "rate": "0.05"
+      },
+      {
+       "over": "16000",
+       "upTo": null,
+       "rate": "0.1"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": null,
+   "employmentDeduction": {
+    "rate": "0.03",
+    "minimum": "0",
+    "maximum": "2500"
+   },
+   "sourceIds": [
+    "ad-guide-irpf",
+    "ad-law-5-2014"
+   ],
+   "confidence": "primary",
+   "note": "The statutory rate is a single 10%. A credit equal to half the tax, up to EUR 800, is modelled as a 5% rate on the first EUR 16,000 above the minimum, which gives the same result. A 2026 guide was not found; the 2025 figures match the law."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Social security (CASS), employee share",
+     "rate": "0.065",
+     "floor": "0",
+     "ceiling": null
+    }
+   ],
+   "deductibleFromIncomeTax": true,
+   "sourceIds": [
+    "ad-cass",
+    "ad-guide-irpf"
+   ],
+   "confidence": "primary",
+   "note": "The 6.5% is 3% for the general branch and 3.5% for retirement, on gross salary. It was read on a CASS sheet for household employers dated July 2026. The sheet mentions no ceiling, and the absence of one was not confirmed elsewhere."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "flat",
+    "rate": "0.1",
+    "includedShare": "1",
+    "annualExempt": "3000"
+   },
+   "foreignInterest": {
+    "kind": "flat",
+    "rate": "0.1",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignRent": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "ad-law-5-2014",
+    "ad-guide-irpf"
+   ],
+   "confidence": "primary",
+   "note": "One exemption of EUR 3,000 a year covers all savings income together. It is placed on dividends so that it is not counted twice, so someone with interest only is shown up to EUR 300 too much tax. Share gains are exempt when the holder, with related parties, owned no more than 25% of the entity in the previous 12 months, or had held the shares for at least 10 years. The exemption for investment funds names Andorran funds, and how overseas funds are treated was not confirmed. Rent falls in the general base."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "There is no wealth tax.",
+   "sourceIds": [
+    "ad-bdo-general"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [],
+  "taxResidence": {
+   "summary": "A person is resident after more than 183 days in Andorra in a calendar year, or if their main economic base is there. Residence is also presumed when a spouse and minor children live there.",
+   "dayCount": 183,
+   "sourceIds": [
+    "ad-law-5-2014"
+   ],
+   "confidence": "primary"
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "Andorra is not on the Treasury list of income tax treaties. A tax information exchange agreement has been in force since 3 December 2012, but it does not cap Australian withholding tax or allocate taxing rights over deferred share gains.",
+   "sourceIds": [
+    "au-treasury-treaties",
+    "au-treasury-tiea"
+   ],
+   "confidence": "primary",
+   "note": "The Treasury list shows no last-updated date. The information exchange agreement was signed on 24 September 2011."
+  },
+  "routes": [
+   {
+    "id": "work-and-residence",
+    "name": "Residence and work authorisation",
+    "summary": "An Andorran employer offers a permanent contract, and the worker needs higher education or about six years of experience in the job. Places are limited by an annual quota, and the first authorisation lasts one year.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "ad-work-note",
+     "ad-envoy-quota",
+     "ad-law-9-2012"
+    ],
+    "confidence": "primary",
+    "note": "The government note is undated. The 2026 general quota was 800 places, of which 624 were for residence and work, as reported by Envoy Global. Fees were not confirmed."
+   },
+   {
+    "id": "passive-residence",
+    "name": "Residence without lucrative activity",
+    "summary": "Aimed at people living on their own means, with EUR 1 million invested in Andorran assets and a payment that is not refunded. At least 90 days a year in Andorra are required.",
+    "localWork": "no",
+    "minimumCapital": {
+     "amount": "1000000",
+     "currency": "EUR"
+    },
+    "governmentFees": {
+     "amount": "62000",
+     "currency": "EUR"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "ad-bdo-law2",
+     "ad-law-9-2012"
+    ],
+    "confidence": "secondary",
+    "note": "The fee is EUR 50,000 for the main applicant and EUR 12,000 for a spouse. Law 9/2012 leaves the test of sufficient income to regulations, and the current figure was not confirmed on a government page, so none is shown. The 90-day rule was read in the 2012 text."
+   },
+   {
+    "id": "self-employed",
+    "name": "Residence for self-employed work",
+    "summary": "People running their own Andorran business can apply, with a payment of EUR 50,000 that is not refunded. Some digital, innovation and technology projects are exempt from it.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "50000",
+     "currency": "EUR"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "ad-bdo-law2"
+    ],
+    "confidence": "secondary",
+    "note": "The amount for dependants on this route and the ownership conditions were not confirmed."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 7,
+   "yearsToCitizenshipMin": 20,
+   "yearsToCitizenshipMax": 20,
+   "dualCitizenship": "renounce",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": 90,
+   "summary": "Permits are renewed for three years at a time, and for ten years once held for at least seven. Naturalisation generally takes 20 years of residence, a test of integration including Catalan, and giving up other nationalities.",
+   "sourceIds": [
+    "ad-law-9-2012",
+    "ad-nationality-note",
+    "ad-nationality-law",
+    "ad-alto-nationality"
+   ],
+   "confidence": "secondary",
+   "note": "The ten-year permit is used as the closest equivalent of permanent residence. The 90-day figure is for passive residents only. A shorter 10-year path exists for people schooled in Andorra. Military service was not checked."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "No tax on unrealised gains was found for people who leave. Income already earned but not yet taxed is brought into the final return.",
+   "sourceIds": [
+    "ad-law-5-2014"
+   ],
+   "confidence": "unverified",
+   "note": "The final part of the law, which holds the transitional provisions, was not read, and later amendments were not checked for an exit charge."
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "There is no inheritance or gift tax.",
+   "sourceIds": [
+    "ad-bdo-general"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "Buyers who cannot show three years of effective residence in the past ten pay a foreign investment tax on real estate. The rate is 6% for a first home and 10% for investments above that limit.",
+   "sourceIds": [
+    "ad-bdo-law2"
+   ],
+   "confidence": "secondary",
+   "note": "Property transfer tax and the authorisation process were not confirmed."
+  },
+  "education": {
+   "universities": [],
+   "schoolFee": {
+    "school": "The British College of Andorra",
+    "low": "14574",
+    "high": "15718.50",
+    "currency": "EUR",
+    "schoolYear": "2026-27"
+   },
+   "sourceIds": [
+    "ad-bca",
+    "qs-2027"
+   ],
+   "confidence": "secondary",
+   "note": "Fees for years 7 to 13 are from the school's own fee sheet. No Andorran university was found in the QS 2027 ranking, but the full table was not readable."
+  },
+  "watchOuts": [
+   "Naturalisation requires giving up Australian citizenship.",
+   "The passive residence investment rose from EUR 600,000 to EUR 1 million in 2026, and the old refundable deposit became a payment that is not refunded.",
+   "Work permits for people from outside the EU depend on an annual quota."
+  ],
+  "pendingChanges": [
+   {
+    "change": "A revised nationality law keeps the 20-year requirement but allows periods of residence that are not continuous, and sets Catalan level A1 for applicants under 70.",
+    "effective": "Approved in May 2026; start date not confirmed",
+    "status": "announced",
+    "sourceIds": [
+     "ad-alto-nationality"
+    ]
+   }
+  ],
+  "notModelled": [
+   "The higher minimum of EUR 40,000 when a resident spouse has no general income",
+   "Reductions for children, housing and pension contributions",
+   "The EUR 3,000 savings exemption for people with interest only",
+   "Property transfer and foreign investment taxes",
+   "Capital gains on Australian real estate, which are exempt after 10 years"
+  ],
+  "coupleFiling": "elective"
+ }
+}

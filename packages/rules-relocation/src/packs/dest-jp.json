@@ -1,0 +1,695 @@
+{
+ "rulePackId": "dest-jp-2026",
+ "jurisdiction": "JP",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "pwc-jp-pit",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Japan: Individual, taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/japan/individual/taxes-on-personal-income",
+   "jurisdiction": "JP",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "notes": "Page last reviewed 7 August 2026."
+  },
+  {
+   "sourceId": "nta-2260",
+   "authority": "National Tax Agency",
+   "title": "No. 2260 Income tax rates (Japanese)",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm?id=kp334",
+   "jurisdiction": "JP",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nta-surtax-2027",
+   "authority": "National Tax Agency",
+   "title": "Withholding of the special defence income tax and special reconstruction income tax from January 2027 (Japanese)",
+   "url": "https://www.nta.go.jp/publication/pamph/pdf/0026005-024_02.pdf",
+   "jurisdiction": "JP",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "mof-2026-explain",
+   "authority": "Ministry of Finance",
+   "title": "Explanation of the 2026 income tax amendments (Japanese)",
+   "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2026/explanation/PDF/p0089-0140.pdf",
+   "jurisdiction": "JP",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nta-nencho-2026",
+   "authority": "National Tax Agency",
+   "title": "2026 year-end adjustment guide: changes to the basic deduction (Japanese)",
+   "url": "https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/102.pdf",
+   "jurisdiction": "JP",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nta-guide-2025",
+   "authority": "National Tax Agency",
+   "title": "2025 Income Tax and Special Income Tax for Reconstruction Guide (English)",
+   "url": "https://www.nta.go.jp/english/taxes/individual/pdf/incometax_2025/01.pdf",
+   "jurisdiction": "JP",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "tokyo-guide",
+   "authority": "Tokyo Metropolitan Government Bureau of Taxation",
+   "title": "Guide to Metropolitan Taxes 2024 (English)",
+   "url": "https://www.tax.metro.tokyo.lg.jp/documents/d/tax/guidebook2024e",
+   "jurisdiction": "JP",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "kenpo-r08",
+   "authority": "Japan Health Insurance Association (Kyokai Kenpo)",
+   "title": "Fiscal 2026 premium rates by prefecture (Japanese)",
+   "url": "https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r08/index.html",
+   "jurisdiction": "JP",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "pwc-jp-other",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Japan: Individual, other taxes",
+   "url": "https://taxsummaries.pwc.com/japan/individual/other-taxes",
+   "jurisdiction": "JP",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "pwc-jp-income",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Japan: Individual, income determination",
+   "url": "https://taxsummaries.pwc.com/japan/individual/income-determination",
+   "jurisdiction": "JP",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "pwc-jp-ftc",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Japan: Individual, foreign tax relief and tax treaties",
+   "url": "https://taxsummaries.pwc.com/japan/individual/foreign-tax-relief-and-tax-treaties",
+   "jurisdiction": "JP",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nta-circular-7",
+   "authority": "National Tax Agency",
+   "title": "Income tax basic circular on Article 7: scope of taxable income (Japanese)",
+   "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/02/01.htm",
+   "jurisdiction": "JP",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "mofa-treaty",
+   "authority": "Ministry of Foreign Affairs of Japan",
+   "title": "Convention between Japan and Australia for the avoidance of double taxation (2008)",
+   "url": "https://www.mofa.go.jp/region/asia-paci/australia/agree0801.pdf",
+   "jurisdiction": "JP",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "publicationDate": "2008-01-31"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "The Treasury (Australia)",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "jetro-status",
+   "authority": "Japan External Trade Organization (JETRO)",
+   "title": "Types of working statuses",
+   "url": "https://www.jetro.go.jp/en/invest/setting_up/section2/page4.html",
+   "jurisdiction": "JP",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "isa-hsp-faq",
+   "authority": "Immigration Services Agency",
+   "title": "Points-based system for highly skilled foreign professionals: Q&A",
+   "url": "https://www.moj.go.jp/isa/content/001422763.pdf",
+   "jurisdiction": "JP",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "isa-business-manager",
+   "authority": "Immigration Services Agency",
+   "title": "Changes to the Business Manager landing criteria (Japanese)",
+   "url": "https://www.moj.go.jp/isa/applications/resources/10_00237.html",
+   "jurisdiction": "JP",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "isa-fees-2026",
+   "authority": "Immigration Services Agency",
+   "title": "Revised residence procedure fees from 1 October 2026 (Japanese)",
+   "url": "https://www.moj.go.jp/isa/content/001465649.pdf",
+   "jurisdiction": "JP",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "moj-nationality",
+   "authority": "Ministry of Justice",
+   "title": "Nationality Q&A",
+   "url": "https://www.moj.go.jp/EN/MINJI/minji78.html",
+   "jurisdiction": "JP",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "vialto-jp-2026",
+   "authority": "Vialto Partners",
+   "title": "Japan: immigration reform 2026-2029, key changes",
+   "url": "https://vialtopartners.com/regional-alerts/japan-immigration-immigration-reform-2026-2029-key-changes-and-what-they-mean-for-employers-and-individuals",
+   "jurisdiction": "JP",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "publicationDate": "2026-05-08"
+  },
+  {
+   "sourceId": "nta-1478",
+   "authority": "National Tax Agency",
+   "title": "No. 1478 Special rule for capital gains on moving overseas (Japanese)",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1478.htm",
+   "jurisdiction": "JP",
+   "domain": "exit",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "nta-exit-faq",
+   "authority": "National Tax Agency",
+   "title": "Exit tax questions and answers (Japanese)",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/shinkoku/kokugai/pdf/02.pdf",
+   "jurisdiction": "JP",
+   "domain": "exit",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "mof-real-property",
+   "authority": "Ministry of Finance",
+   "title": "Report on acquisition of real property in Japan by a non-resident",
+   "url": "https://www.mof.go.jp/english/policy/international_policy/real_property/index.html",
+   "jurisdiction": "JP",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "asij-fees",
+   "authority": "The American School in Japan",
+   "title": "Tuition and fees",
+   "url": "https://www.asij.ac.jp/admissions/tuition-fees",
+   "jurisdiction": "JP",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "qs-2027",
+   "authority": "QS Quacquarelli Symonds",
+   "title": "QS World University Rankings 2027",
+   "url": "https://www.topuniversities.com/qs-top-uni-wur?year=2025",
+   "jurisdiction": "JP",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "mhlw-pension-cap",
+   "authority": "Ministry of Health, Labour and Welfare (Japan)",
+   "title": "Employees' pension insurance: raising the cap on standard monthly remuneration",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000147284_00024.html",
+   "jurisdiction": "JP",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "jp",
+  "name": "Japan",
+  "region": "asia-pacific",
+  "referencePlace": "Tokyo",
+  "currency": "JPY",
+  "taxYear": {
+   "label": "2027 calendar year (2026 reform as enacted; 2026-27 social insurance rates)",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "worldwide",
+   "summary": "Long-term residents are taxed on worldwide income. Foreign nationals with five years or less in Japan in the past ten are taxed on overseas income only when it is paid in or sent to Japan.",
+   "sourceIds": [
+    "nta-guide-2025",
+    "pwc-jp-pit"
+   ],
+   "confidence": "primary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "National income tax, with 2.1% combined reconstruction and defence surtaxes",
+     "allowance": "620000",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "1950000",
+       "rate": "0.05"
+      },
+      {
+       "over": "1950000",
+       "upTo": "3300000",
+       "rate": "0.1"
+      },
+      {
+       "over": "3300000",
+       "upTo": "6950000",
+       "rate": "0.2"
+      },
+      {
+       "over": "6950000",
+       "upTo": "9000000",
+       "rate": "0.23"
+      },
+      {
+       "over": "9000000",
+       "upTo": "18000000",
+       "rate": "0.33"
+      },
+      {
+       "over": "18000000",
+       "upTo": "40000000",
+       "rate": "0.4"
+      },
+      {
+       "over": "40000000",
+       "upTo": null,
+       "rate": "0.45"
+      }
+     ],
+     "multiplier": "1.021",
+     "credit": "0"
+    },
+    {
+     "name": "Local inhabitant tax (Tokyo: 4% metropolitan, 6% ward)",
+     "allowance": "430000",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": null,
+       "rate": "0.1"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": null,
+   "employmentDeduction": {
+    "rate": "0.25",
+    "minimum": "740000",
+    "maximum": "1950000"
+   },
+   "sourceIds": [
+    "pwc-jp-pit",
+    "nta-2260",
+    "nta-surtax-2027",
+    "mof-2026-explain",
+    "nta-nencho-2026",
+    "nta-guide-2025",
+    "tokyo-guide"
+   ],
+   "confidence": "secondary",
+   "note": "From January 2027 the reconstruction surtax falls from 2.1% to 1.1% and a 1% defence surtax starts, so the total stays 2.1%. The full bracket table was read on the PwC summary. The employment deduction is a sliding scale; 25% with a floor of 740,000 yen and a cap of 1,950,000 yen is an approximation that is exact from 8.5 million yen of salary. The 620,000 yen basic deduction is higher below about 6.55 million yen of net income in 2026 and 2027 and phases out above 23.5 million yen. The 430,000 yen local deduction is from the 2024 Tokyo guide; a later figure was not confirmed."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Employees' pension",
+     "rate": "0.0915",
+     "floor": "0",
+     "ceiling": "7920000"
+    },
+    {
+     "name": "Health insurance (Tokyo, Kyokai Kenpo)",
+     "rate": "0.04925",
+     "floor": "0",
+     "ceiling": "16680000"
+    },
+    {
+     "name": "Long-term care insurance (ages 40 to 64)",
+     "rate": "0.0081",
+     "floor": "0",
+     "ceiling": "16680000"
+    },
+    {
+     "name": "Child support levy",
+     "rate": "0.00115",
+     "floor": "0",
+     "ceiling": "16680000"
+    },
+    {
+     "name": "Employment insurance",
+     "rate": "0.005",
+     "floor": "0",
+     "ceiling": null
+    }
+   ],
+   "deductibleFromIncomeTax": true,
+   "sourceIds": [
+    "kenpo-r08",
+    "pwc-jp-other",
+    "mhlw-pension-cap"
+   ],
+   "confidence": "secondary",
+   "note": "Employee half of each rate, 2026-27. Ceilings are the monthly caps (650,000 yen pension, 1,390,000 yen health) times 12 and assume no bonus; bonuses have their own caps. Company health funds set different rates. Long-term care insurance does not apply under 40. The pension ceiling entered is the 2027 blend: 650,000 yen a month to August and 680,000 yen from September."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "flat",
+    "rate": "0.20315",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignInterest": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignRent": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignShareGains": {
+    "kind": "flat",
+    "rate": "0.20315",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "sourceIds": [
+    "pwc-jp-income",
+    "nta-guide-2025",
+    "pwc-jp-ftc"
+   ],
+   "confidence": "secondary",
+   "note": "Foreign income tax can be credited against national and local tax within limits. This is the treatment after non-permanent resident status ends. Dividends and gains on listed shares can be taxed separately at 20.315% (15.315% national, 5% local); dividends can also be taxed at ordinary rates. Interest from overseas banks and net rent are added to ordinary income."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "Japan has no annual net wealth tax. Local fixed assets tax applies to real estate.",
+   "sourceIds": [
+    "pwc-jp-other"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [
+   {
+    "id": "non-permanent-resident",
+    "name": "Non-permanent resident",
+    "years": 5,
+    "eligibility": "Residents without Japanese nationality who have lived in Japan for five years or less in total over the past ten years. It applies automatically.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": {
+      "kind": "remittance"
+     },
+     "foreignInterest": {
+      "kind": "remittance"
+     },
+     "foreignRent": {
+      "kind": "remittance"
+     },
+     "foreignShareGains": {
+      "kind": "remittance"
+     }
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "nta-guide-2025",
+     "nta-circular-7",
+     "pwc-jp-pit"
+    ],
+    "confidence": "primary",
+    "note": "For share gains, the remittance basis covers securities bought before becoming a non-permanent resident (or more than ten years before sale). Gains on shares bought after arrival can be taxed even if the money stays overseas. Money sent to Japan is matched first with other overseas-paid income under detailed rules that are not modelled."
+   }
+  ],
+  "taxResidence": {
+   "summary": "A person is resident with a domicile in Japan, or after living there continuously for a year or more. A job that normally needs a stay of a year or more is presumed to create a domicile from arrival.",
+   "dayCount": null,
+   "sourceIds": [
+    "nta-guide-2025"
+   ],
+   "confidence": "primary"
+  },
+  "treatyWithAustralia": {
+   "status": "in_force",
+   "dividendRate": "0.1",
+   "interestRate": "0.1",
+   "summary": "Australian tax on portfolio dividends and interest is capped at 10%. Article 13(6) leaves other gains, including ordinary portfolio share gains, to the country of residence, and no separate rule for gains deferred on departure was found. Article 24 limits relief to the amount sent to Japan where Japan taxes only remitted income.",
+   "sourceIds": [
+    "au-treasury-treaties",
+    "mofa-treaty"
+   ],
+   "confidence": "primary",
+   "note": "The treaty has carve-outs for real property, land-rich entities and holdings of 25% or more. How Article 24 applies to gains deferred on leaving Australia was not confirmed."
+  },
+  "routes": [
+   {
+    "id": "engineer-humanities",
+    "name": "Engineer, Specialist in Humanities, International Services",
+    "summary": "The main work status for office and technical jobs, based on a contract with an organisation in Japan. It generally needs a relevant degree or long experience, and pay equal to a Japanese worker in the same job.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "jetro-status",
+     "isa-fees-2026"
+    ],
+    "confidence": "primary",
+    "note": "Initial visa fees were not confirmed. Since 1 October 2026 an extension costs 33,000 yen for one year and 75,000 yen for five years at the counter."
+   },
+   {
+    "id": "highly-skilled-professional",
+    "name": "Highly Skilled Professional",
+    "summary": "Points for education, experience, salary and age, with 70 or more needed. Permanent residence can be sought after three years with 70 points or one year with 80.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": {
+     "amount": "3000000",
+     "currency": "JPY"
+    },
+    "basis": "points",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "isa-hsp-faq",
+     "jetro-status"
+    ],
+    "confidence": "primary",
+    "note": "The 3 million yen salary floor was read for the business management category. Initial visa fees were not confirmed."
+   },
+   {
+    "id": "intra-company-transferee",
+    "name": "Intra-company Transferee",
+    "summary": "For staff moved for a limited time from an overseas office to the same organisation's office in Japan.",
+    "localWork": "conditional",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "jetro-status"
+    ],
+    "confidence": "primary",
+    "note": "Initial visa fees and prior service requirements were not confirmed."
+   },
+   {
+    "id": "business-manager",
+    "name": "Business Manager",
+    "summary": "For running a business in Japan. Since 16 October 2025 it needs 30 million yen of capital, at least one full-time local employee, advanced Japanese ability in the applicant or an employee, and a relevant degree or three years of management experience.",
+    "localWork": "conditional",
+    "minimumCapital": {
+     "amount": "30000000",
+     "currency": "JPY"
+    },
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "isa-business-manager"
+    ],
+    "confidence": "primary"
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 10,
+   "yearsToCitizenshipMin": 5,
+   "yearsToCitizenshipMax": 10,
+   "dualCitizenship": "renounce",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Permanent residence generally needs 10 years, or one to three years for highly skilled people. The law sets five years for citizenship, but since April 2026 the practice is 10 years in principle, and other citizenships must generally be given up.",
+   "sourceIds": [
+    "isa-hsp-faq",
+    "moj-nationality",
+    "vialto-jp-2026",
+    "isa-fees-2026"
+   ],
+   "confidence": "secondary",
+   "note": "The 10-year citizenship practice and the everyday Japanese expected were read on a professional summary. A permanent residence application costs 200,000 yen since 1 October 2026. Military service was not checked on an official page."
+  },
+  "exitTax": {
+   "applies": true,
+   "summary": "People leaving with 100 million yen or more of shares and similar assets are taxed on unrealised gains if resident for more than five of the past ten years. Time on a work visa listed in Table 1 of the immigration law does not count, so it mainly reaches permanent residents and spouses of Japanese nationals.",
+   "sourceIds": [
+    "nta-1478",
+    "nta-exit-faq"
+   ],
+   "confidence": "primary"
+  },
+  "estateTax": {
+   "applies": true,
+   "summary": "Inheritance tax is charged on the people who receive assets, above 30 million yen plus 6 million yen per statutory heir. Overseas assets of foreign nationals on work-type visas are generally exempt if they have lived in Japan for less than 10 of the past 15 years; assets in Japan are always covered.",
+   "sourceIds": [
+    "pwc-jp-other"
+   ],
+   "confidence": "secondary",
+   "note": "The rate scale was not confirmed."
+  },
+  "propertyForForeigners": {
+   "summary": "The finance ministry page sets a reporting duty, not a purchase ban: a non-resident who acquires real estate must report it within 20 days.",
+   "sourceIds": [
+    "mof-real-property"
+   ],
+   "confidence": "primary",
+   "note": "Rules for land near sensitive sites and any later limits on foreign buyers were not checked."
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "The University of Tokyo",
+     "rank": 39,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "Kyoto University",
+     "rank": 64,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "The University of Osaka",
+     "rank": 95,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "The American School in Japan",
+    "low": "3699000",
+    "high": "3826000",
+    "currency": "JPY",
+    "schoolYear": "2026-27"
+   },
+   "sourceIds": [
+    "qs-2027",
+    "asij-fees"
+   ],
+   "confidence": "secondary",
+   "note": "Ranks come from the publisher's own list; tuition from the school's own page."
+  },
+  "watchOuts": [
+   "Local inhabitant tax is based on the previous year's income and on living in Japan on 1 January, so there is usually none in the first year and a full bill after leaving. The estimate shows a normal year.",
+   "While overseas income is taxed only when sent to Japan, the treaty's 10% caps on Australian withholding may not apply to amounts kept outside Japan.",
+   "Shares bought after arrival fall outside the remittance basis when sold, even if the sale happens overseas.",
+   "How Japan taxes an Australian super payout is not covered by this estimate."
+  ],
+  "pendingChanges": [
+   {
+    "change": "A 1% defence surtax starts and the reconstruction surtax falls to 1.1%, extended to the end of 2047. The combined rate stays at 2.1%.",
+    "effective": "1 January 2027",
+    "status": "enacted",
+    "sourceIds": [
+     "nta-surtax-2027"
+    ]
+   },
+   {
+    "change": "The minimum tax on very high incomes rises to 30% and its threshold falls from 330 million to 165 million yen.",
+    "effective": "2027 income",
+    "status": "enacted",
+    "sourceIds": [
+     "pwc-jp-pit"
+    ]
+   },
+   {
+    "change": "Permanent residence applicants will generally need to hold a five-year period of stay; three years will generally no longer be enough.",
+    "effective": "1 April 2027",
+    "status": "announced",
+    "sourceIds": [
+     "vialto-jp-2026"
+    ]
+   },
+   {
+    "change": "The monthly pay cap for employees' pension contributions rises from 650,000 to 680,000 yen, then to 710,000 yen in September 2028 and 750,000 yen in September 2029.",
+    "effective": "September 2027",
+    "status": "enacted",
+    "sourceIds": [
+     "mhlw-pension-cap"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Spouse, dependant, life insurance and other personal deductions",
+   "Per person local levy of about 5,000 yen a year and the small local adjustment credit",
+   "Higher basic deduction at lower incomes and its phase-out above 23.5 million yen",
+   "Exact sliding scale of the employment deduction below 8.5 million yen",
+   "Separate caps for bonuses",
+   "Order in which money sent to Japan is taxed",
+   "Minimum tax on very high incomes"
+  ],
+  "coupleFiling": "elective"
+ }
+}

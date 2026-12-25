@@ -403,6 +403,28 @@ const entries: RegistryEntry[] = [
       "Calculate Australian income tax by year and residency, and slide a salary along the marginal-rate curve to see the tax at every step, from official rule packs.",
   }),
   zRegistryEntry.parse({
+    id: "AU-PAY-017",
+    slug: "leaving-australia-calculator",
+    displayName: "Leaving Australia Calculator",
+    category: "pay-tax",
+    jurisdictionScope: "au",
+    releasePriority: "P1",
+    calculationClass: "D",
+    engineDependencies: ["E25"],
+    rulePackDependencies: ["income-tax", "medicare", "departure-tax", "relocation-cross-country", "relocation-destination"],
+    supportedModes: ["simple", "advanced", "compare"],
+    inputSchemaVersion: "1",
+    resultSchemaVersion: "1",
+    disclosureSet: ["universal-footer-v2.0"],
+    sourceSet: [],
+    seo: {
+      title: "Leaving Australia Calculator: Exit Tax and Moving Overseas",
+      description:
+        "Estimate your Australian exit tax (CGT event I1) and what moving overseas does to your net wealth after tax, rent and school costs in 32 destinations.",
+    },
+    ownership: { owner: "tmayorx@gmail.com", reviewCadence: "quarterly + pre-1-July watch" },
+  }),
+  zRegistryEntry.parse({
     id: "AU-BIZ-001",
     slug: "gst-calculator",
     displayName: "GST Calculator",

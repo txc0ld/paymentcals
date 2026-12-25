@@ -1,0 +1,328 @@
+{
+  "rulePackId": "au-departure-tax",
+  "jurisdiction": "AU",
+  "subdivision": null,
+  "domain": "departure-tax",
+  "effectiveFrom": "2026-07-01",
+  "effectiveTo": null,
+  "status": "in_review",
+  "schemaVersion": 1,
+  "rulesVersion": "0.1.0",
+  "sources": [
+    {
+      "sourceId": "au-act-49-2026",
+      "authority": "Federal Register of Legislation",
+      "title": "Treasury Laws Amendment (Tax Reform No. 1) Act 2026",
+      "url": "https://www.legislation.gov.au/C2026A00049/asmade/2026-06-26/text/original/epub/OEBPS/document_1/document_1.html",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "au-act-112-2026",
+      "authority": "Federal Register of Legislation",
+      "title": "Treasury Laws Amendment (Tax Reform No. 3) Act 2026",
+      "url": "https://www.legislation.gov.au/C2026A00112/asmade/2026-12-02/text/original/epub/OEBPS/document_1/document_1.html",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00",
+      "notes": "The end of Schedule 4, with the enacted resident-day indexation formula, was not readable. The formula used follows the exposure draft and commentary on the explanatory memorandum."
+    },
+    {
+      "sourceId": "au-cgt-apportioning-2026",
+      "authority": "Federal Register of Legislation",
+      "title": "Income Tax Assessment (Methods for Apportioning Capital Gains and Capital Losses) Determination 2026",
+      "url": "https://www.legislation.gov.au/F2026L01736/asmade/2026-12-14/text/original/epub/OEBPS/document_1/document_1.html",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00",
+      "notes": "Registered 14 December 2026 and still open to disallowance."
+    },
+    {
+      "sourceId": "au-rates-act",
+      "authority": "Federal Register of Legislation",
+      "title": "Income Tax Rates Act 1986, compilation 66",
+      "url": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "ato-foreign-resident-rates-2026",
+      "authority": "Australian Taxation Office",
+      "title": "Tax rates: foreign residents",
+      "url": "https://www.ato.gov.au/tax-rates-and-codes/tax-rates-foreign-residents",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "ato-cgt-reform",
+      "authority": "Australian Taxation Office",
+      "title": "Capital gains tax reform",
+      "url": "https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/capital-gains-tax-reform",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "ato-changing-residency",
+      "authority": "Australian Taxation Office",
+      "title": "How changing residency affects CGT",
+      "url": "https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/foreign-residents-and-capital-gains-tax/how-changing-residency-affects-cgt",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "au-s104-160",
+      "authority": "Australian Taxation Office",
+      "title": "ITAA 1997 s 104-160: CGT event I1",
+      "url": "https://www.ato.gov.au/law/view/document?docid=PAC/19970038/104-160",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "au-s104-165",
+      "authority": "Australian Taxation Office",
+      "title": "ITAA 1997 s 104-165: choice to disregard",
+      "url": "https://www.ato.gov.au/law/view/document?docid=PAC/19970038/104-165",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "ato-cgt-discount-foreign",
+      "authority": "Australian Taxation Office",
+      "title": "CGT discount for foreign residents",
+      "url": "https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/foreign-residents-and-capital-gains-tax/cgt-discount-for-foreign-residents",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "ato-main-residence-foreign",
+      "authority": "Australian Taxation Office",
+      "title": "Main residence exemption for foreign residents",
+      "url": "https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/foreign-residents-and-capital-gains-tax/main-residence-exemption-for-foreign-residents",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "au-s118-145",
+      "authority": "Australian Taxation Office",
+      "title": "ITAA 1997 s 118-145: absences from a main residence",
+      "url": "https://www.ato.gov.au/law/view/document?docid=PAC/19970038/118-145",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "ato-becoming-foreign-resident",
+      "authority": "Australian Taxation Office",
+      "title": "Living overseas and becoming a foreign tax resident",
+      "url": "https://www.ato.gov.au/individuals-and-families/coming-to-australia-or-going-overseas/living-overseas-and-becoming-a-foreign-tax-resident",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "ato-nonresident-income",
+      "authority": "Australian Taxation Office",
+      "title": "Interest, unfranked dividends and royalties",
+      "url": "https://www.ato.gov.au/individuals-and-families/investments-and-assets/foreign-resident-investments/interest-unfranked-dividends-and-royalties",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "ato-cgt-withholding",
+      "authority": "Australian Taxation Office",
+      "title": "Foreign resident capital gains withholding",
+      "url": "https://www.ato.gov.au/api/public/content/0-2f5524ea-eb96-464a-b5e5-b3779f4e2379",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "ato-new-individual-measures",
+      "authority": "Australian Taxation Office",
+      "title": "New legislation for individuals",
+      "url": "https://www.ato.gov.au/api/public/content/0-307bd737-ce3a-4500-8a3d-77b5fd2a774a",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "nsw-land-tax-2027",
+      "authority": "Revenue NSW",
+      "title": "Land tax thresholds and rates",
+      "url": "https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/land-tax/understanding-land-tax/thresholds-and-rates",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "nsw-lt082",
+      "authority": "Revenue NSW",
+      "title": "Ruling LT 082v6: principal place of residence, absences",
+      "url": "https://www.revenue.nsw.gov.au/help-centre/resources-library/rulings/land/lt082v6",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "au-uk-treaty",
+      "authority": "GOV.UK",
+      "title": "Australia-UK double taxation convention, synthesised text",
+      "url": "https://www.gov.uk/government/publications/australia-tax-treaties/synthesised-text-of-the-multilateral-instrument-and-the-2003-australia-uk-double-taxation-convention-in-force",
+      "jurisdiction": "GB",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "au-tr-2023-1",
+      "authority": "Australian Taxation Office",
+      "title": "TR 2023/1: residency tests for individuals",
+      "url": "https://www.ato.gov.au/law/view/document?DocID=TXR%2FTR20231%2FNAT%2FATO%2F00001",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "ato-division-296",
+      "authority": "Australian Taxation Office",
+      "title": "Division 296 tax",
+      "url": "https://www.ato.gov.au/api/public/content/0-691f1a2e-a379-4561-b3d0-f0179b4c0faa",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    },
+    {
+      "sourceId": "ato-trust-minimum-tax",
+      "authority": "Australian Taxation Office",
+      "title": "Minimum tax on discretionary trusts",
+      "url": "https://www.ato.gov.au/businesses-and-organisations/trusts/minimum-tax-on-discretionary-trusts-new-law-update",
+      "jurisdiction": "AU",
+      "domain": "tax",
+      "retrievedAt": "2026-12-25T05:30:00+08:00"
+    }
+  ],
+  "review": {
+    "preparedBy": "build-agent",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "verifiedAt": null,
+  "rules": {
+    "residentFrom2027": [
+      {
+        "over": "0",
+        "upTo": "18200",
+        "rate": "0"
+      },
+      {
+        "over": "18200",
+        "upTo": "45000",
+        "rate": "0.14"
+      },
+      {
+        "over": "45000",
+        "upTo": "135000",
+        "rate": "0.30"
+      },
+      {
+        "over": "135000",
+        "upTo": "190000",
+        "rate": "0.37"
+      },
+      {
+        "over": "190000",
+        "upTo": null,
+        "rate": "0.45"
+      }
+    ],
+    "foreignResident": [
+      {
+        "over": "0",
+        "upTo": "135000",
+        "rate": "0.30"
+      },
+      {
+        "over": "135000",
+        "upTo": "190000",
+        "rate": "0.37"
+      },
+      {
+        "over": "190000",
+        "upTo": null,
+        "rate": "0.45"
+      }
+    ],
+    "partYearThreshold": {
+      "base": "13464",
+      "fullYearExtra": "4736"
+    },
+    "capitalGains": {
+      "reformDate": "2027-07-01",
+      "discountRate": "0.50",
+      "minimumTaxRate": "0.30",
+      "minimumMonthsHeld": 12,
+      "indexFactorDecimals": 3
+    },
+    "withholding": {
+      "unfrankedDividend": "0.30",
+      "frankedDividend": "0",
+      "interest": "0.10"
+    },
+    "companyTaxRateForFranking": "0.30",
+    "foreignResidentCapitalGainsWithholding": "0.15",
+    "workDeductionMaximum": "1000",
+    "workOffset": {
+      "maximum": "250",
+      "from": "2027-07-01"
+    },
+    "landTaxNsw": {
+      "threshold": "1075000",
+      "baseAmount": "100",
+      "rate": "0.016",
+      "premiumThreshold": "6571000",
+      "premiumBaseAmount": "88036",
+      "premiumRate": "0.02",
+      "foreignOwnerSurchargeRate": "0.05"
+    },
+    "mainResidenceAbsenceYears": 6,
+    "deferredShareTreaties": [
+      {
+        "countries": [
+          "GB"
+        ],
+        "years": 0,
+        "basis": "Australia-UK convention, Article 13(5)"
+      },
+      {
+        "countries": [
+          "US"
+        ],
+        "years": 0,
+        "basis": "Australia-US convention, Article 13(6), added by the 2001 protocol"
+      },
+      {
+        "countries": [
+          "NZ"
+        ],
+        "years": 6,
+        "basis": "Australia-New Zealand convention, Article 13(7)"
+      },
+      {
+        "countries": [
+          "CH"
+        ],
+        "years": 4,
+        "basis": "Australia-Switzerland convention, protocol item 10"
+      }
+    ]
+  }
+}

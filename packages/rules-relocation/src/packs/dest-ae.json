@@ -1,0 +1,411 @@
+{
+ "rulePackId": "dest-ae-2026",
+ "jurisdiction": "AE",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "ae-gov-tax",
+   "authority": "UAE Government portal",
+   "title": "Taxation",
+   "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation",
+   "jurisdiction": "AE",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "ae-pwc-pit",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "United Arab Emirates: Taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/united-arab-emirates/individual/taxes-on-personal-income",
+   "jurisdiction": "AE",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-09-09"
+  },
+  {
+   "sourceId": "ae-pwc-dev",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "United Arab Emirates: Significant developments",
+   "url": "https://taxsummaries.pwc.com/united-arab-emirates/individual/significant-developments",
+   "jurisdiction": "AE",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-09-09"
+  },
+  {
+   "sourceId": "ae-pwc-other",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "United Arab Emirates: Other taxes",
+   "url": "https://taxsummaries.pwc.com/united-arab-emirates/individual/other-taxes",
+   "jurisdiction": "AE",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-09-09"
+  },
+  {
+   "sourceId": "ae-pwc-res",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "United Arab Emirates: Residence",
+   "url": "https://taxsummaries.pwc.com/united-arab-emirates/individual/residence",
+   "jurisdiction": "AE",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-09-09"
+  },
+  {
+   "sourceId": "ae-gov-work",
+   "authority": "UAE Government portal",
+   "title": "Residence visa for working in the UAE",
+   "url": "https://beta.government.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-working-in-the-uae",
+   "jurisdiction": "AE",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "ae-gov-golden",
+   "authority": "UAE Government portal",
+   "title": "Golden visa",
+   "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
+   "jurisdiction": "AE",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-07-28"
+  },
+  {
+   "sourceId": "ae-dubai-remote",
+   "authority": "Government of Dubai (dubai.ae)",
+   "title": "Virtual work residence visa",
+   "url": "https://www.dubai.ae/living/residency/virtual-work-residence-visa",
+   "jurisdiction": "AE",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "ae-gov-absence",
+   "authority": "UAE Government portal",
+   "title": "Visa rules for UAE residence visa holders travelling abroad",
+   "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/visa-rules-for-uae-residence-visa-holders-travelling-abroad",
+   "jurisdiction": "AE",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "ae-gov-nationality",
+   "authority": "UAE Government portal",
+   "title": "Emirati nationality",
+   "url": "https://beta.government.ae/en/information-and-services/passports-and-traveling/emirati-nationality",
+   "jurisdiction": "AE",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "ae-gov-property",
+   "authority": "UAE Government portal",
+   "title": "Buying property in Dubai",
+   "url": "https://u.ae/information-and-services/moving-to-the-uae/expatriates-buying-a-property-in-the-uae/buying-property-in-dubai",
+   "jurisdiction": "AE",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "ae-kt-qs",
+   "authority": "Khaleej Times",
+   "title": "UAE universities in the QS World University Rankings 2027",
+   "url": "https://www.khaleejtimes.com/uae/education/uae-universities-global-qs-rankings-khalifa-university",
+   "jurisdiction": "AE",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "notes": "Press report of the QS table."
+  },
+  {
+   "sourceId": "ae-ecd-fees",
+   "authority": "The English College Dubai",
+   "title": "Tuition fees 2026-27",
+   "url": "https://www.englishcollegedubai.com/admissions/tuition-fees",
+   "jurisdiction": "AE",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "notes": "The table lists 47 partners. No date is shown on the page."
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "ae",
+  "name": "United Arab Emirates",
+  "region": "middle-east",
+  "referencePlace": "Dubai",
+  "currency": "AED",
+  "taxYear": {
+   "label": "2026 (no personal income tax)",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "none",
+   "summary": "There is no federal or emirate income tax on individuals. Salary, personal investments and personal property income fall outside the 9% business tax.",
+   "sourceIds": [
+    "ae-gov-tax",
+    "ae-pwc-pit",
+    "ae-pwc-dev"
+   ],
+   "confidence": "primary",
+   "note": "The government portal states that individuals pay no income tax. PwC, reviewed 9 September 2026, reports no plans to introduce one."
+  },
+  "incomeTax": {
+   "layers": [],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "ae-gov-tax",
+    "ae-pwc-pit"
+   ],
+   "confidence": "primary"
+  },
+  "socialContributions": {
+   "items": [],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "ae-pwc-other"
+   ],
+   "confidence": "secondary",
+   "note": "Nationals of countries outside the GCC are not subject to social security. Employees do pay compulsory unemployment insurance of AED 5 a month, or AED 10 a month where basic salary is above AED 16,000. It is a flat fee, so it is left out of the estimate."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "exempt"
+   },
+   "foreignInterest": {
+    "kind": "exempt"
+   },
+   "foreignRent": {
+    "kind": "exempt"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "ae-gov-tax",
+    "ae-pwc-pit"
+   ],
+   "confidence": "primary",
+   "note": "The portal's statement covers income of individuals generally. PwC adds that personal investment and real estate investment income do not count towards the business tax."
+  },
+  "creditsForeignTax": false,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "There is no wealth tax on individuals.",
+   "sourceIds": [
+    "ae-pwc-other"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [],
+  "taxResidence": {
+   "summary": "An individual is tax resident with 183 days of presence in 12 months, or 90 days with a residence permit plus a home or job there. Having the main home and centre of interests there also counts.",
+   "dayCount": 183,
+   "sourceIds": [
+    "ae-pwc-res"
+   ],
+   "confidence": "secondary",
+   "note": "Cabinet Decision No. 85 of 2022, as described by PwC."
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "Australia has no income tax treaty with the United Arab Emirates, so Australian non-treaty withholding rates apply and no treaty article limits Australian tax on gains deferred at departure.",
+   "sourceIds": [
+    "au-treasury-treaties"
+   ],
+   "confidence": "primary",
+   "note": "Status rests on the United Arab Emirates not appearing in the Treasury list."
+  },
+  "routes": [
+   {
+    "id": "employment-visa",
+    "name": "Employer-sponsored work visa",
+    "summary": "A residence visa tied to a job in the private, government or free zone sector, usually for two years.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "ae-gov-work"
+    ],
+    "confidence": "primary",
+    "note": "Government fees were not confirmed."
+   },
+   {
+    "id": "green-visa-skilled",
+    "name": "Green visa for skilled employees",
+    "summary": "A five-year self-sponsored visa for degree holders in skilled jobs earning at least AED 15,000 a month.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": {
+     "amount": "180000",
+     "currency": "AED"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "ae-gov-work"
+    ],
+    "confidence": "primary",
+    "note": "AED 15,000 a month times 12. Government fees were not confirmed."
+   },
+   {
+    "id": "golden-visa-property",
+    "name": "Golden visa through property",
+    "summary": "A renewable long-term visa for owners of property worth at least AED 2 million. The federal portal lists five years for real estate investors.",
+    "localWork": "conditional",
+    "minimumCapital": {
+     "amount": "2000000",
+     "currency": "AED"
+    },
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "ae-gov-golden"
+    ],
+    "confidence": "primary",
+    "note": "The capital and term were read on the federal portal, updated 28 July 2026. Government fees and the work permit position of holders were not confirmed."
+   },
+   {
+    "id": "virtual-work",
+    "name": "Virtual work residence visa",
+    "summary": "A one-year visa for people employed remotely by an organisation outside the UAE and earning at least US$3,500 a month.",
+    "localWork": "no",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": {
+     "amount": "42000",
+     "currency": "USD"
+    },
+    "basis": "income",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "ae-dubai-remote"
+    ],
+    "confidence": "primary",
+    "note": "US$3,500 a month times 12. The page ties the visa to work for a foreign employer and does not spell out a ban on local work. Fees were not listed."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": null,
+   "yearsToCitizenshipMin": null,
+   "yearsToCitizenshipMax": null,
+   "dualCitizenship": "allowed",
+   "languageOrCivicsTest": null,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Residence stays temporary and renewable. Citizenship is by official nomination only, and those granted it may keep their original nationality. An ordinary residence visa lapses after more than six months abroad in a row.",
+   "sourceIds": [
+    "ae-gov-nationality",
+    "ae-gov-absence",
+    "ae-gov-golden"
+   ],
+   "confidence": "primary",
+   "note": "No waiting period for citizenship is stated for the nomination route. Golden visa holders are exempt from the six-month rule. Language and military service rules for naturalised people were not confirmed."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "There is no personal income tax, so no exit tax arises on leaving.",
+   "sourceIds": [
+    "ae-pwc-pit"
+   ],
+   "confidence": "secondary",
+   "note": "Follows from the absence of personal income tax; no page addresses an exit tax by name."
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "There are no inheritance, estate or gift taxes on individuals.",
+   "sourceIds": [
+    "ae-pwc-other"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "Foreigners, resident or not, may buy freehold in Dubai's designated areas. Dubai charges a 4% registration fee on sales, usually paid by the buyer.",
+   "sourceIds": [
+    "ae-gov-property",
+    "ae-pwc-other"
+   ],
+   "confidence": "secondary",
+   "note": "Ownership rules were read on the government portal. The 4% fee is from PwC."
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "Khalifa University",
+     "rank": 147,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "United Arab Emirates University",
+     "rank": 217,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "American University of Sharjah",
+     "rank": 258,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "The English College Dubai",
+    "low": "56982",
+    "high": "68265",
+    "currency": "AED",
+    "schoolYear": "2026-27"
+   },
+   "sourceIds": [
+    "ae-kt-qs",
+    "ae-ecd-fees"
+   ],
+   "confidence": "secondary",
+   "note": "Fees are for Years 7 to 13 from the school's own page. Ranks are from a press report of the QS table."
+  },
+  "watchOuts": [
+   "Without a tax treaty, nothing overrides Australian domestic tax on Australian income or on gains deferred at departure.",
+   "A residence visa and tax residence are separate tests, and visa status alone does not settle the Australian residency question.",
+   "The Australian Government's Smartraveller regional alert of 12 August 2026 describes the Middle East security situation as unpredictable."
+  ],
+  "pendingChanges": [],
+  "notModelled": [
+   "Unemployment insurance of AED 60 or AED 120 a year",
+   "9% corporate tax on business income of individuals with turnover above AED 1 million",
+   "Dubai municipality charge of 5% of annual rental value",
+   "Visa, Emirates ID and health insurance costs"
+  ],
+  "coupleFiling": "elective"
+ }
+}

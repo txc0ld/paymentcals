@@ -1,0 +1,515 @@
+{
+ "rulePackId": "dest-uy-2026",
+ "jurisdiction": "UY",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "tsy-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:25:00+08:00",
+   "notes": "The copy read shows no last-updated date."
+  },
+  {
+   "sourceId": "tsy-tiea",
+   "authority": "Australian Treasury",
+   "title": "Tax information exchange agreements",
+   "url": "https://treasury.gov.au/tax-treaties/tax-information-exchange-agreements",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:25:00+08:00"
+  },
+  {
+   "sourceId": "pwc-uy-income",
+   "authority": "PwC",
+   "title": "Uruguay: taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/uruguay/individual/taxes-on-personal-income",
+   "jurisdiction": "UY",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:25:00+08:00",
+   "publicationDate": "2026-09-02"
+  },
+  {
+   "sourceId": "pwc-uy-other",
+   "authority": "PwC",
+   "title": "Uruguay: other taxes",
+   "url": "https://taxsummaries.pwc.com/uruguay/individual/other-taxes",
+   "jurisdiction": "UY",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "pwc-uy-dev",
+   "authority": "PwC",
+   "title": "Uruguay: significant developments",
+   "url": "https://taxsummaries.pwc.com/uruguay/individual/significant-developments",
+   "jurisdiction": "UY",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "pwc-uy-ded",
+   "authority": "PwC",
+   "title": "Uruguay: deductions",
+   "url": "https://taxsummaries.pwc.com/uruguay/individual/deductions",
+   "jurisdiction": "UY",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "pwc-uy-res",
+   "authority": "PwC",
+   "title": "Uruguay: residence",
+   "url": "https://taxsummaries.pwc.com/uruguay/individual/residence",
+   "jurisdiction": "UY",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "dtt-uy",
+   "authority": "Deloitte",
+   "title": "Uruguay highlights 2026",
+   "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-uruguayhighlights-2026.pdf",
+   "jurisdiction": "UY",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "impo-dec-95",
+   "authority": "IMPO (official gazette)",
+   "title": "Decree 95/2026 on foreign-source income",
+   "url": "https://www.impo.com.uy/bases/decretos-originales/95-2026",
+   "jurisdiction": "UY",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T05:55:00+08:00",
+   "publicationDate": "2026-05-21"
+  },
+  {
+   "sourceId": "impo-t7-37",
+   "authority": "IMPO (official gazette)",
+   "title": "Tax code 2023, Title 7, article 37 (rates)",
+   "url": "https://impo.com.uy/bases/todgi2023/101-2024/37_T7",
+   "jurisdiction": "UY",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "impo-t7-24bis",
+   "authority": "IMPO (official gazette)",
+   "title": "Tax code 2023, Title 7, article 24 bis (new residents)",
+   "url": "https://impo.com.uy/bases/todgi2023/101-2024/24_BIST7",
+   "jurisdiction": "UY",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "dgi-post-irnr",
+   "authority": "DGI (tax authority)",
+   "title": "Taxation after the non-resident option ends",
+   "url": "https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/tributacion-vez-finalizado-plazo-opcion-irnr",
+   "jurisdiction": "UY",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "impo-t14",
+   "authority": "IMPO (official gazette)",
+   "title": "Tax code 2023, Title 14, wealth tax",
+   "url": "https://www.impo.com.uy/bases/todgi-2023/14-2024",
+   "jurisdiction": "UY",
+   "domain": "wealth",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "dgi-ipat-2025",
+   "authority": "DGI (tax authority)",
+   "title": "Wealth tax for individuals 2025",
+   "url": "https://www.gub.uy/direccion-general-impositiva/sites/direccion-general-impositiva/files/documentos/publicaciones/PATRIMONIO%20PF%202025.pdf",
+   "jurisdiction": "UY",
+   "domain": "wealth",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "impo-fonasa",
+   "authority": "IMPO (official gazette)",
+   "title": "Law 18,211, article 61 (health contributions)",
+   "url": "https://impo.com.uy/bases/leyes/18211-2007/61",
+   "jurisdiction": "UY",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "uy-res-perm",
+   "authority": "Uruguay government (gub.uy)",
+   "title": "Permanent legal residence",
+   "url": "https://www.gub.uy/tramites/residencia-legal-permanente",
+   "jurisdiction": "UY",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "uy-res-temp",
+   "authority": "Uruguay government (gub.uy)",
+   "title": "Temporary legal residence",
+   "url": "https://www.gub.uy/tramites/residencia-legal-temporaria",
+   "jurisdiction": "UY",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "impo-const-75",
+   "authority": "IMPO (official gazette)",
+   "title": "Constitution, article 75",
+   "url": "https://impo.com.uy/bases/constitucion/1967-1967/75",
+   "jurisdiction": "UY",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "uy-cit",
+   "authority": "Uruguay government (gub.uy)",
+   "title": "Legal citizenship",
+   "url": "https://www.gub.uy/tramites/carta-ciudadania-ciudadania-legal-uruguaya",
+   "jurisdiction": "UY",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  },
+  {
+   "sourceId": "gpg-uy",
+   "authority": "Global Property Guide",
+   "title": "Uruguay buying guide",
+   "url": "https://www.globalpropertyguide.com/latin-america/uruguay/buying-guide",
+   "jurisdiction": "UY",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T05:55:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "uy",
+  "name": "Uruguay",
+  "region": "americas",
+  "referencePlace": "Montevideo",
+  "currency": "UYU",
+  "taxYear": {
+   "label": "2026",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "territorial",
+   "summary": "Work income is taxed when it is earned in Uruguay. Since 1 January 2026 residents are also taxed on foreign dividends, interest, rent and investment gains.",
+   "sourceIds": [
+    "pwc-uy-income",
+    "pwc-uy-dev",
+    "impo-dec-95"
+   ],
+   "confidence": "secondary",
+   "note": "The label is territorial because foreign work income stays outside the tax. Foreign interest and similar returns have been covered since 2011. Law 20,446 added foreign property income and investment gains."
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Personal income tax (IRPF, work income)",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "576576",
+       "rate": "0"
+      },
+      {
+       "over": "576576",
+       "upTo": "823680",
+       "rate": "0.1"
+      },
+      {
+       "over": "823680",
+       "upTo": "1235520",
+       "rate": "0.15"
+      },
+      {
+       "over": "1235520",
+       "upTo": "2471040",
+       "rate": "0.24"
+      },
+      {
+       "over": "2471040",
+       "upTo": "4118400",
+       "rate": "0.25"
+      },
+      {
+       "over": "4118400",
+       "upTo": "6177600",
+       "rate": "0.27"
+      },
+      {
+       "over": "6177600",
+       "upTo": "9472320",
+       "rate": "0.31"
+      },
+      {
+       "over": "9472320",
+       "upTo": null,
+       "rate": "0.36"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "pwc-uy-income",
+    "pwc-uy-ded"
+   ],
+   "confidence": "secondary",
+   "note": "PwC labels this table 31 December 2025, but its steps match the 2026 reference unit of UYU 6,864. A credit of 8% of social contributions and of a child allowance (14% on monthly pay below 15 units) is left out, which overstates tax. A family-unit election exists, but PwC's joint tables use inconsistent steps, so it is not modelled."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Pension contribution",
+     "rate": "0.15",
+     "floor": "0",
+     "ceiling": "3465912"
+    },
+    {
+     "name": "Health fund (FONASA, with children)",
+     "rate": "0.06",
+     "floor": "0",
+     "ceiling": null
+    },
+    {
+     "name": "Labour retraining fund",
+     "rate": "0.001",
+     "floor": "0",
+     "ceiling": null
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "pwc-uy-other",
+    "impo-fonasa"
+   ],
+   "confidence": "secondary",
+   "note": "The pension ceiling is UYU 288,826 a month for 2026, multiplied by 12. The 6% health rate is set in law for employees with children who earn above 2.5 reference units a month. It is 4.5% without children. PwC gives up to 8% where a spouse is also covered."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "flat",
+    "rate": "0.12",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignInterest": {
+    "kind": "flat",
+    "rate": "0.12",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignRent": {
+    "kind": "flat",
+    "rate": "0.12",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignShareGains": {
+    "kind": "flat",
+    "rate": "0.12",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "sourceIds": [
+    "impo-t7-37",
+    "impo-dec-95",
+    "pwc-uy-dev"
+   ],
+   "confidence": "primary",
+   "note": "The 12% rate is the general rate for capital income not listed elsewhere in the tax code, and the 2026 decree uses it for foreign income. Listed shares bought before 31 December 2025 take their market value on that date as cost. A seller can instead pay on 20% of the sale price. Losses on listed assets cannot offset other income."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "The annual wealth tax covers only assets located in Uruguay, so Australian assets are outside it. The rate for resident individuals is 0.1% above an exempt amount.",
+   "sourceIds": [
+    "impo-t14",
+    "pwc-uy-other",
+    "dgi-ipat-2025"
+   ],
+   "confidence": "primary",
+   "note": "No brackets are entered because foreign assets are outside the base set by law. The 0.1% rate is from PwC. The exempt amount at the end of 2025 was UYU 6,653,000 a person, doubled for a family. Debts count only to the extent they exceed foreign assets."
+  },
+  "regimes": [
+   {
+    "id": "new-resident-holiday",
+    "name": "New-resident tax holiday on foreign income",
+    "years": 11,
+    "eligibility": "People becoming tax residents from 2026 who were not resident in the previous two years. In years without more than 183 days in Uruguay, a set investment is needed.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": {
+      "kind": "exempt"
+     },
+     "foreignInterest": {
+      "kind": "exempt"
+     },
+     "foreignRent": {
+      "kind": "exempt"
+     },
+     "foreignShareGains": {
+      "kind": "exempt"
+     }
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "impo-t7-24bis",
+     "dgi-post-irnr",
+     "pwc-uy-dev"
+    ],
+    "confidence": "primary",
+    "note": "The option covers the year of the move and the next ten, and can be used once. The investment test is real estate above 12.5 million indexed units, or 625,000 units a year in approved funds. Afterwards a resident can choose half the usual rate for five years with an investment, or a fixed yearly amount of 1.875 million units (1.25 million in years of physical presence)."
+   }
+  ],
+  "taxResidence": {
+   "summary": "A person is resident with more than 183 days in the year, or with their main activities or vital interests in Uruguay. A spouse and minor children living there create a presumption, and large investments can also count.",
+   "dayCount": 183,
+   "sourceIds": [
+    "pwc-uy-res"
+   ],
+   "confidence": "secondary",
+   "note": "Property of over 3.5 million indexed units (about USD 560,000) bought since July 2020 counts with 60 days of presence."
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "There is no income tax treaty. A tax information exchange agreement has been in force since 1 July 2014, and it does not limit Australian tax on deferred share gains.",
+   "sourceIds": [
+    "tsy-treaties",
+    "tsy-tiea"
+   ],
+   "confidence": "primary",
+   "note": "The copies read are undated."
+  },
+  "routes": [
+   {
+    "id": "legal-residence",
+    "name": "Permanent legal residence",
+    "summary": "Residence granted on proof of enough monthly income, a clean criminal record and health documents. Income from a job, a business, a pension or an employer abroad is accepted.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "income",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "uy-res-perm"
+    ],
+    "confidence": "primary",
+    "note": "No fixed income figure is published. The fee is 557.30 indexed units plus 55.70 for the identity certificate. The page accepts proof of a local job but does not set out work rights separately."
+   },
+   {
+    "id": "temporary-work-residence",
+    "name": "Temporary residence for work",
+    "summary": "Residence for six months to two years, renewable, with a letter from an employer paying at least the national minimum wage.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "uy-res-temp"
+    ],
+    "confidence": "primary",
+    "note": "The fee is 557.30 indexed units. The move from temporary to permanent residence is not described on the page read."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 0,
+   "yearsToCitizenshipMin": 3,
+   "yearsToCitizenshipMax": 5,
+   "dualCitizenship": "unknown",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Permanent residence can be requested from the start. Citizenship takes three years of residence with a family established there, or five years without.",
+   "sourceIds": [
+    "uy-res-perm",
+    "impo-const-75",
+    "uy-cit"
+   ],
+   "confidence": "primary",
+   "note": "Applicants for citizenship must understand and speak Spanish. An absence of more than six months in a row restarts the count. Voting and other citizen rights start three years after the grant. Dual citizenship and military service are not confirmed."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "No exit tax on individuals was found, but this has not been confirmed.",
+   "sourceIds": [
+    "dtt-uy"
+   ],
+   "confidence": "unverified",
+   "note": "Deloitte's 2026 summary says there is no exit tax in its business section and does not address individuals."
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "Uruguay has no inheritance or estate tax.",
+   "sourceIds": [
+    "dtt-uy"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "A property market guide says foreigners can buy on the same terms as citizens and pay a 2% transfer tax. This has not been confirmed with an official source.",
+   "sourceIds": [
+    "gpg-uy"
+   ],
+   "confidence": "unverified",
+   "note": "Ownership rights and the 2% tax were read only in a property market guide."
+  },
+  "education": {
+   "universities": [],
+   "schoolFee": null,
+   "sourceIds": [],
+   "confidence": "unverified",
+   "note": "University ranks were not found. The British Schools' fee page gives payment terms but no amounts."
+  },
+  "watchOuts": [
+   "Foreign rent and investment gains became taxable for residents from 1 January 2026.",
+   "The tax holiday can be used once, and the investment test applies in years without more than 183 days in Uruguay.",
+   "Without an income tax treaty, Australian domestic withholding rates apply in full."
+  ],
+  "pendingChanges": [],
+  "notModelled": [
+   "Credit for social contributions, children and housing",
+   "Family-unit election",
+   "Higher health rate where a spouse is covered through the employee",
+   "Year-end bonus rules",
+   "Option to pay on 20% of the sale price, or a fixed yearly amount",
+   "Any income tax changes in Law 20,531 of October 2026, which was not read"
+  ],
+  "coupleFiling": "elective"
+ }
+}

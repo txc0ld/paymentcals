@@ -15,6 +15,7 @@ export const ENGINE_NOTES: Record<string, { name: string; method: string; formul
   E19: { name: "Contractor economics engine", method: "Billable capacity from weekdays minus leave, holidays and non-billable days times utilisation; day rate covers income, super replacement, overheads and the chosen margin. GST is quoted on top and never treated as revenue.", formulas: ["§12.16 capacity"] },
   E20: { name: "Business arithmetic engine", method: "GST arithmetic per §13.18 with explicit rounding levels and largest-remainder allocation so invoice lines always reconcile to totals.", formulas: ["F-GST-001", "F-GST-002"] },
   E24: { name: "Financial solver", method: "Monotonic bisection with §13.28 safeguards: bounds, tolerances, iteration caps, discontinuity detection and unattainable-target reporting.", formulas: ["§13.28 bisection"] },
+  E25: { name: "Relocation engine", method: "Two households start on the departure date with the same assets, one staying in Sydney and one leaving. Each year adds pay, investment income, tax in both countries, living costs and asset growth in today's dollars. Both sell up at the same closing date, and the result is the difference in net wealth. Capital gains are split at 1 July 2027: the earlier part keeps the discount, and the later part is indexed and faces the minimum tax. Every component must add up to the result, or no result is shown.", formulas: ["CGT event I1", "1 July 2027 split", "Division 119 minimum tax", "resident-day apportionment"] },
 };
 
 const INFLATION_NOTE = {

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { calculatorRegistry } from "@paymentcalcs/calculator-registry";
-import { allAuRulePacks } from "@paymentcalcs/rules-au";
+import { allRulePacks } from "../lib/all-rule-packs";
 import { StrataCanvas } from "../components/strata-canvas";
 import { StatCounter } from "../components/stat-counter";
 
@@ -41,7 +41,7 @@ const CAPABILITIES = [
 
 /* Real build counts, never typed by hand: the pack figure drifts every time
  * a pack is authored, so it is read from the same array /sources renders. */
-const ACTIVE_PACK_COUNT = allAuRulePacks.filter((pack) => pack.status === "active").length;
+const ACTIVE_PACK_COUNT = allRulePacks.filter((pack) => pack.status === "active").length;
 
 export default function HomePage() {
   return (

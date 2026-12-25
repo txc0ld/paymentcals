@@ -1,0 +1,457 @@
+{
+ "rulePackId": "dest-sa-2026",
+ "jurisdiction": "SA",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "sa-pwc-pit",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Saudi Arabia: Taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/saudi-arabia/individual/taxes-on-personal-income",
+   "jurisdiction": "SA",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-07-29"
+  },
+  {
+   "sourceId": "sa-pwc-dev",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Saudi Arabia: Significant developments",
+   "url": "https://taxsummaries.pwc.com/saudi-arabia/individual/significant-developments",
+   "jurisdiction": "SA",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-07-29"
+  },
+  {
+   "sourceId": "sa-pwc-other",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Saudi Arabia: Other taxes",
+   "url": "https://taxsummaries.pwc.com/saudi-arabia/individual/other-taxes",
+   "jurisdiction": "SA",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-07-29"
+  },
+  {
+   "sourceId": "sa-pwc-res",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Saudi Arabia: Residence",
+   "url": "https://taxsummaries.pwc.com/saudi-arabia/individual/residence",
+   "jurisdiction": "SA",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-07-29"
+  },
+  {
+   "sourceId": "sa-zatca-regs",
+   "authority": "Zakat, Tax and Customs Authority (ZATCA)",
+   "title": "Implementing Regulations of the Income Tax Law",
+   "url": "https://zatca.gov.sa/en/RulesRegulations/Taxes/Documents/Regulations_of_Income_Tax.pdf",
+   "jurisdiction": "SA",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "notes": "Arabic text, partly garbled in extraction."
+  },
+  {
+   "sourceId": "sa-deloitte-2026",
+   "authority": "Deloitte",
+   "title": "Saudi Arabia Highlights 2026",
+   "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-saudiarabiahighlights-2026.pdf",
+   "jurisdiction": "SA",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "notes": "Updated January 2026."
+  },
+  {
+   "sourceId": "sa-kpmg-natural",
+   "authority": "KPMG",
+   "title": "ZATCA publishes tax bulletin on resident natural persons subject to income tax",
+   "url": "https://kpmg.com/sa/en/insights/tax-insights/tax-alert-zatca-publishes-tax-bulletin-on-resident-natural-persons-subject-to-income-tax.html",
+   "jurisdiction": "SA",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "sa-frag-country",
+   "authority": "Fragomen",
+   "title": "About Saudi Arabia",
+   "url": "https://www.fragomen.com/countries/saudi-arabia.html",
+   "jurisdiction": "SA",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "sa-frag-prp",
+   "authority": "Fragomen",
+   "title": "Five new premium residency permit categories introduced",
+   "url": "https://www.fragomen.com/insights/Saudi-Arabia-five-new-premium-residency-permit-categories-introduced.html",
+   "jurisdiction": "SA",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "sa-frag-prp-2026",
+   "authority": "Fragomen",
+   "title": "Saudi premium residency and property",
+   "url": "https://www.fragomen.com/insights/saudi-premium-residency-property-compensation.html",
+   "jurisdiction": "SA",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-05-22"
+  },
+  {
+   "sourceId": "sa-kpmg-155",
+   "authority": "KPMG",
+   "title": "GMS Flash Alert 2026-155: work permit for Premium Residency holders",
+   "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-155.html",
+   "jurisdiction": "SA",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-06-22"
+  },
+  {
+   "sourceId": "sa-nationality-regs",
+   "authority": "Gulf Labour Markets and Migration programme",
+   "title": "Implementing Regulations of Saudi Arabian Nationality Law",
+   "url": "https://gulfmigration.grc.net/implementing-regulations-of-saudi-arabian-nationality-law-2/?print=pdf",
+   "jurisdiction": "SA",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "notes": "English text of the regulations hosted by a research programme."
+  },
+  {
+   "sourceId": "sa-nationality-law",
+   "authority": "Saudi Arabian nationality regulations (copy hosted by ecoi.net)",
+   "title": "Saudi Arabian Nationality Regulations",
+   "url": "https://www.ecoi.net/en/file/local/1098597/1504_1217587365_saudi-arabian-nationality-regulations.pdf",
+   "jurisdiction": "SA",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "sa-deloitte-property",
+   "authority": "Deloitte",
+   "title": "Implementing regulations to the non-Saudi real estate ownership law",
+   "url": "https://www.deloitte.com/middle-east/en/services/tax/perspectives/implementing-regulations-to-the-non-saudi-real-estate-ownership-law.html",
+   "jurisdiction": "SA",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "sa-gazette-qs",
+   "authority": "Saudi Gazette",
+   "title": "22 Saudi universities secure a place in QS World University Rankings 2027",
+   "url": "https://saudigazette.com.sa/article/662403/saudi-arabia/22-saudi-universities-secure-a-place-in-qs-world-university-rankings-2027",
+   "jurisdiction": "SA",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "sa-bisr-fees",
+   "authority": "British International School Riyadh",
+   "title": "School fees 2026/2027",
+   "url": "https://bisr.com.sa/fees",
+   "jurisdiction": "SA",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:50:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "notes": "The table lists 47 partners. No date is shown on the page."
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "sa",
+  "name": "Saudi Arabia",
+  "region": "middle-east",
+  "referencePlace": "Riyadh",
+  "currency": "SAR",
+  "taxYear": {
+   "label": "2026 (no personal income tax)",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "none",
+   "summary": "There is no personal income tax scheme and salaries are not taxed. Non-Saudis who run a business there pay business tax on Saudi-source profit.",
+   "sourceIds": [
+    "sa-pwc-pit",
+    "sa-pwc-dev",
+    "sa-deloitte-2026"
+   ],
+   "confidence": "secondary"
+  },
+  "incomeTax": {
+   "layers": [],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "sa-pwc-pit",
+    "sa-deloitte-2026"
+   ],
+   "confidence": "secondary"
+  },
+  "socialContributions": {
+   "items": [],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "sa-pwc-other",
+    "sa-deloitte-2026"
+   ],
+   "confidence": "secondary",
+   "note": "The only contribution for non-Saudi staff is 2% occupational hazard cover, paid by the employer."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "exempt"
+   },
+   "foreignInterest": {
+    "kind": "exempt"
+   },
+   "foreignRent": {
+    "kind": "exempt"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "sa-pwc-pit",
+    "sa-kpmg-natural"
+   ],
+   "confidence": "secondary",
+   "note": "KPMG's account of the tax authority's bulletin says resident individuals are taxed only on business activity with a Saudi source. Its silence on foreign passive income is read here as no tax."
+  },
+  "creditsForeignTax": false,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "There is no net wealth tax.",
+   "sourceIds": [
+    "sa-pwc-other",
+    "sa-deloitte-2026"
+   ],
+   "confidence": "secondary",
+   "note": "Zakat applies in certain cases and is not modelled."
+  },
+  "regimes": [],
+  "taxResidence": {
+   "summary": "An individual is resident with 183 days of presence in the tax year, or with a permanent home there and at least 30 days of presence.",
+   "dayCount": 183,
+   "sourceIds": [
+    "sa-zatca-regs",
+    "sa-pwc-res"
+   ],
+   "confidence": "primary"
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "Australia has no income tax treaty with Saudi Arabia, so Australian non-treaty withholding rates apply and no treaty article limits Australian tax on gains deferred at departure.",
+   "sourceIds": [
+    "au-treasury-treaties"
+   ],
+   "confidence": "primary",
+   "note": "Status rests on Saudi Arabia not appearing in the Treasury list."
+  },
+  "routes": [
+   {
+    "id": "work-permit-iqama",
+    "name": "Employer-sponsored work permit and iqama",
+    "summary": "A work permit and resident ID tied to a Saudi employer, valid for up to one year at a time and extendable.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "sa-frag-country",
+     "sa-deloitte-2026"
+    ],
+    "confidence": "secondary",
+    "note": "An annual levy of SAR 4,800 applies for each dependant living there. Other government fees were not confirmed."
+   },
+   {
+    "id": "premium-special-talent",
+    "name": "Premium Residency: Special Talent",
+    "summary": "A five-year permit, renewable once, for senior executives earning SAR 80,000 a month. Lower pay thresholds apply to health, science and research roles.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "4000",
+     "currency": "SAR"
+    },
+    "minimumAnnualIncome": {
+     "amount": "960000",
+     "currency": "SAR"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "sa-frag-prp",
+     "sa-frag-prp-2026",
+     "sa-kpmg-155"
+    ],
+    "confidence": "secondary",
+    "note": "The income shown is the executive threshold times 12. Health and scientific roles need SAR 35,000 a month and researchers SAR 14,000. Holders have needed a SAR 100 work permit since June 2026."
+   },
+   {
+    "id": "premium-real-estate",
+    "name": "Premium Residency: Real Estate Owner",
+    "summary": "Residence for owners of Saudi residential property worth at least SAR 4 million, lasting while the property is held.",
+    "localWork": "conditional",
+    "minimumCapital": {
+     "amount": "4000000",
+     "currency": "SAR"
+    },
+    "governmentFees": {
+     "amount": "4000",
+     "currency": "SAR"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "sa-frag-prp",
+     "sa-frag-prp-2026",
+     "sa-kpmg-155"
+    ],
+    "confidence": "secondary",
+    "note": "Working needs a separate SAR 100 permit. The source does not address a path from this category to permanent residence."
+   },
+   {
+    "id": "premium-unlimited",
+    "name": "Premium Residency: Unlimited Duration",
+    "summary": "Permanent residence for a one-off fee of SAR 800,000. A one-year renewable version costs SAR 100,000 a year.",
+    "localWork": "conditional",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "800000",
+     "currency": "SAR"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "discretion",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "sa-frag-prp",
+     "sa-frag-prp-2026",
+     "sa-kpmg-155"
+    ],
+    "confidence": "secondary",
+    "note": "Applicants must also show sufficient financial resources; no figure was found. Working needs a separate SAR 100 permit."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": null,
+   "yearsToCitizenshipMin": 10,
+   "yearsToCitizenshipMax": null,
+   "dualCitizenship": "unknown",
+   "languageOrCivicsTest": null,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Work-based residence is temporary, while Premium Residency can be permanent. Citizenship needs at least 10 continuous years of lawful residence, a points score and ministerial approval.",
+   "sourceIds": [
+    "sa-nationality-regs",
+    "sa-nationality-law",
+    "sa-frag-prp-2026"
+   ],
+   "confidence": "secondary",
+   "note": "The nationality texts opened are older English copies and may not show later amendments. They do not say whether an applicant must give up an existing nationality, so the dual citizenship rule is not confirmed."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "There is no personal income tax, so no exit tax arises on leaving.",
+   "sourceIds": [
+    "sa-pwc-pit"
+   ],
+   "confidence": "secondary",
+   "note": "Follows from the absence of personal income tax; no page addresses an exit tax by name."
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "There are no inheritance, estate or gift taxes.",
+   "sourceIds": [
+    "sa-pwc-other",
+    "sa-deloitte-2026"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "Since January 2026 non-Saudis may buy in designated zones, and residents may own one home for personal use elsewhere. Makkah and Madinah are limited to Muslims.",
+   "sourceIds": [
+    "sa-deloitte-property"
+   ],
+   "confidence": "secondary",
+   "note": "A 5% real estate transaction tax applies to transfers. Non-Saudis also pay a 2% fee on disposals in Riyadh, Jeddah, Makkah and Madinah, under a 5% legal ceiling."
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "King Fahd University of Petroleum and Minerals",
+     "rank": 63,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "King Saud University",
+     "rank": 107,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "King Abdulaziz University",
+     "rank": 200,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "British International School Riyadh",
+    "low": "86134",
+    "high": "111172",
+    "currency": "SAR",
+    "schoolYear": "2026/2027"
+   },
+   "sourceIds": [
+    "sa-gazette-qs",
+    "sa-bisr-fees"
+   ],
+   "confidence": "secondary",
+   "note": "Fees are for Years 7 to 13, include VAT and come from the school's own page. Ranks are from a press report of the QS table."
+  },
+  "watchOuts": [
+   "Without a tax treaty, nothing overrides Australian domestic tax on Australian income or on gains deferred at departure.",
+   "The dependants levy is SAR 4,800 a year for each family member, or SAR 14,400 for a spouse and two children, unless an employer covers it. Premium Residency holders are exempt.",
+   "The Australian Government's Smartraveller regional alert of 12 August 2026 describes the Middle East security situation as unpredictable."
+  ],
+  "pendingChanges": [],
+  "notModelled": [
+   "Dependants levy of SAR 4,800 a year for each family member",
+   "Income tax on non-Saudis' Saudi business profits",
+   "Zakat",
+   "White land and vacant property taxes",
+   "Real estate transaction tax and the non-Saudi disposal fee"
+  ],
+  "coupleFiling": "elective"
+ }
+}

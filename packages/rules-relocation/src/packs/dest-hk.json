@@ -1,0 +1,571 @@
+{
+ "rulePackId": "dest-hk-2026",
+ "jurisdiction": "HK",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "hk-ird-examples",
+   "authority": "Inland Revenue Department",
+   "title": "Salaries tax examples 2026/27",
+   "url": "https://www.ird.gov.hk/eng/pdf/2026/example2627.pdf",
+   "jurisdiction": "HK",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "hk-ird-budget-faq",
+   "authority": "Inland Revenue Department",
+   "title": "FAQ on 2026-27 Budget",
+   "url": "https://www.ird.gov.hk/eng/faq/budget2026_27.htm",
+   "jurisdiction": "HK",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "hk-gov-passage",
+   "authority": "Hong Kong SAR Government",
+   "title": "Passage of the Inland Revenue (Amendment) (Tax Concessions, Concessionary Deductions and Allowances) Bill 2026",
+   "url": "https://www.info.gov.hk/gia/general/202605/13/P2026051300280.htm",
+   "jurisdiction": "HK",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:20:00+08:00",
+   "publicationDate": "2026-05-13"
+  },
+  {
+   "sourceId": "hk-pwc-income-tax",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Hong Kong SAR - Individual - Taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/hong-kong-sar/individual/taxes-on-personal-income",
+   "jurisdiction": "HK",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:20:00+08:00",
+   "notes": "Page shows last reviewed 22 July 2026."
+  },
+  {
+   "sourceId": "hk-pwc-determination",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Hong Kong SAR - Individual - Income determination",
+   "url": "https://taxsummaries.pwc.com/hong-kong-sar/individual/income-determination",
+   "jurisdiction": "HK",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:20:00+08:00",
+   "notes": "Page shows last reviewed 22 July 2026."
+  },
+  {
+   "sourceId": "hk-fstb-policy",
+   "authority": "Financial Services and the Treasury Bureau",
+   "title": "Prevailing tax policy",
+   "url": "https://www.fstb.gov.hk/en/treasury/general/prevailing-tax-policy.htm",
+   "jurisdiction": "HK",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "hk-mpfa-employees",
+   "authority": "Mandatory Provident Fund Schemes Authority",
+   "title": "Mandatory contributions: employees",
+   "url": "https://www.mpfa.org.hk/en/mpf-system/mandatory-contributions/employees",
+   "jurisdiction": "HK",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "hk-immd-gep",
+   "authority": "Immigration Department",
+   "title": "General Employment Policy",
+   "url": "https://www.immd.gov.hk/eng/services/visas/GEP.html",
+   "jurisdiction": "HK",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "hk-immd-ttps",
+   "authority": "Immigration Department",
+   "title": "Top Talent Pass Scheme",
+   "url": "https://www.immd.gov.hk/eng/services/visas/TTPS.html",
+   "jurisdiction": "HK",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "hk-immd-fees",
+   "authority": "Immigration Department",
+   "title": "New fee structure for visa applications under specified schemes",
+   "url": "https://www.immd.gov.hk/eng/specifiedschemes.html",
+   "jurisdiction": "HK",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "hk-newcies",
+   "authority": "New Capital Investment Entrant Scheme Office",
+   "title": "Eligibility criteria",
+   "url": "https://www.newcies.gov.hk/en/eligibility-criteria/",
+   "jurisdiction": "HK",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "hk-immd-newcies",
+   "authority": "Immigration Department",
+   "title": "FAQ: New Capital Investment Entrant Scheme",
+   "url": "https://www.immd.gov.hk/eng/faq/newcies.html",
+   "jurisdiction": "HK",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "hk-immd-natz",
+   "authority": "Immigration Department",
+   "title": "Application for naturalisation as a Chinese national",
+   "url": "https://www.immd.gov.hk/eng/services/chinese_nationality/Application_for_Naturalization_as_a_Chinese_National.html",
+   "jurisdiction": "HK",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "hk-immd-roa",
+   "authority": "Immigration Department",
+   "title": "FAQ: right of abode",
+   "url": "https://www.immd.gov.hk/eng/faq/faqroa.html",
+   "jurisdiction": "HK",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "hk-ird-dsmm",
+   "authority": "Inland Revenue Department",
+   "title": "Demand-side stamp duty measures for residential property cancelled",
+   "url": "https://www.ird.gov.hk/eng/ppr/archives/24022808.htm",
+   "jurisdiction": "HK",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:20:00+08:00",
+   "publicationDate": "2024-02-28"
+  },
+  {
+   "sourceId": "hk-ird-avd",
+   "authority": "Inland Revenue Department",
+   "title": "Ad valorem stamp duty on residential property above HK$100 million",
+   "url": "https://www.ird.gov.hk/eng/ppr/archives/26022508.htm",
+   "jurisdiction": "HK",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:20:00+08:00",
+   "publicationDate": "2026-02-25"
+  },
+  {
+   "sourceId": "hk-ird-dta-news",
+   "authority": "Inland Revenue Department",
+   "title": "Double taxation agreement announcements",
+   "url": "https://www.ird.gov.hk/eng/tax/dta5.htm",
+   "jurisdiction": "HK",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "The Treasury (Australia)",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "hk-qs-2027",
+   "authority": "QS Quacquarelli Symonds",
+   "title": "QS World University Rankings 2027 results",
+   "url": "https://www.qs.com/en-us/insights/qs-world-university-rankings",
+   "jurisdiction": "HK",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "hk-hkust-qs",
+   "authority": "Hong Kong University of Science and Technology",
+   "title": "HKUST ranks 33rd in QS World University Rankings 2027",
+   "url": "https://hkust.edu.hk/news/hkust-leaps-11-places-rank-33rd-globally-qs-world-university-rankings-2027",
+   "jurisdiction": "HK",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "hk-aishk-fees",
+   "authority": "Australian International School Hong Kong",
+   "title": "Tuition and fees",
+   "url": "https://aishk.edu.hk/admissions/tuition-and-fees",
+   "jurisdiction": "HK",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "hk",
+  "name": "Hong Kong",
+  "region": "asia-pacific",
+  "referencePlace": "Hong Kong",
+  "currency": "HKD",
+  "taxYear": {
+   "label": "Year of assessment 2026/27 (1 April 2026 to 31 March 2027)",
+   "startMonth": 4
+  },
+  "taxSystem": {
+   "kind": "territorial",
+   "summary": "Only income arising in or derived from Hong Kong is taxed. Residence and citizenship do not decide who pays salaries tax.",
+   "sourceIds": [
+    "hk-fstb-policy",
+    "hk-pwc-income-tax"
+   ],
+   "confidence": "primary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Salaries tax",
+     "allowance": "145000",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "50000",
+       "rate": "0.02"
+      },
+      {
+       "over": "50000",
+       "upTo": "100000",
+       "rate": "0.06"
+      },
+      {
+       "over": "100000",
+       "upTo": "150000",
+       "rate": "0.1"
+      },
+      {
+       "over": "150000",
+       "upTo": "200000",
+       "rate": "0.14"
+      },
+      {
+       "over": "200000",
+       "upTo": "1987500",
+       "rate": "0.17"
+      },
+      {
+       "over": "1987500",
+       "upTo": "4855000",
+       "rate": "0.15"
+      },
+      {
+       "over": "4855000",
+       "upTo": null,
+       "rate": "0.16"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": [
+    {
+     "name": "Salaries tax (joint assessment)",
+     "allowance": "290000",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "50000",
+       "rate": "0.02"
+      },
+      {
+       "over": "50000",
+       "upTo": "100000",
+       "rate": "0.06"
+      },
+      {
+       "over": "100000",
+       "upTo": "150000",
+       "rate": "0.1"
+      },
+      {
+       "over": "150000",
+       "upTo": "200000",
+       "rate": "0.14"
+      },
+      {
+       "over": "200000",
+       "upTo": "3075000",
+       "rate": "0.17"
+      },
+      {
+       "over": "3075000",
+       "upTo": "4710000",
+       "rate": "0.15"
+      },
+      {
+       "over": "4710000",
+       "upTo": null,
+       "rate": "0.16"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "employmentDeduction": null,
+   "sourceIds": [
+    "hk-ird-examples",
+    "hk-ird-budget-faq",
+    "hk-gov-passage",
+    "hk-pwc-income-tax"
+   ],
+   "confidence": "primary",
+   "note": "Tax is the lower of progressive rates (2%, 6%, 10%, 14%, 17%) on income after allowances and a standard rate (15%, then 16% above HK$5 million) on income before allowances. The top two bands combine the two tests exactly: the switch comes at net income of HK$2,132,500 for one person and HK$3,365,000 for a couple. Joint assessment is a choice, and usually helps only where one spouse has little or no salary, so the lower of the two results applies."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Mandatory Provident Fund (employee)",
+     "rate": "0.05",
+     "floor": "0",
+     "ceiling": "360000"
+    }
+   ],
+   "deductibleFromIncomeTax": true,
+   "sourceIds": [
+    "hk-mpfa-employees"
+   ],
+   "confidence": "primary",
+   "note": "The monthly ceiling is HK$30,000, so the most an employee pays is HK$1,500 a month. No employee contribution is due on pay below HK$7,100 a month. The tax deduction and the exemption for some overseas employees were not confirmed on a page read."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "exempt"
+   },
+   "foreignInterest": {
+    "kind": "exempt"
+   },
+   "foreignRent": {
+    "kind": "exempt"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "hk-fstb-policy",
+    "hk-pwc-determination"
+   ],
+   "confidence": "primary",
+   "note": "The territorial rule is from the Hong Kong Government. PwC confirms no tax on dividends, bank interest or capital gains for individuals. Trading that amounts to a business in Hong Kong can be taxed."
+  },
+  "creditsForeignTax": false,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "No annual net wealth tax is modelled for Hong Kong.",
+   "sourceIds": [],
+   "confidence": "unverified",
+   "note": "No page stating outright that there is no net wealth tax was opened. The government tax policy page read does not mention one."
+  },
+  "regimes": [],
+  "taxResidence": {
+   "summary": "Salaries tax depends on where the job income arises, not on residence. Work done during visits of 60 days or fewer in a year can fall outside the tax.",
+   "dayCount": null,
+   "sourceIds": [
+    "hk-pwc-income-tax"
+   ],
+   "confidence": "secondary",
+   "note": "The 60 day rule is not a general residence test. It does not cover directors' fees or pensions."
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "Australia has no income tax treaty with Hong Kong. Australia's domestic withholding rates apply, and no treaty limits Australian tax on a departed resident's deferred share gains.",
+   "sourceIds": [
+    "au-treasury-treaties",
+    "hk-ird-dta-news"
+   ],
+   "confidence": "primary",
+   "note": "Hong Kong does not appear on the Australian Treasury list, and Australia is not in Hong Kong's recent treaty announcements. Whether a tax information exchange agreement is in place was not confirmed."
+  },
+  "routes": [
+   {
+    "id": "general-employment-policy",
+    "name": "General Employment Policy",
+    "summary": "A work visa for professionals with a confirmed job offer at market pay that local workers cannot readily fill. The first stay is normally 36 months, and a spouse may work.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "3800",
+     "currency": "HKD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "hk-immd-gep",
+     "hk-immd-fees"
+    ],
+    "confidence": "primary",
+    "note": "Fees are HK$600 to apply and HK$1,300 on issue, for each of two adults. Children pay the same. There is no published minimum salary."
+   },
+   {
+    "id": "top-talent-pass-a",
+    "name": "Top Talent Pass Scheme, Category A",
+    "summary": "A visa for people who earned at least HK$2.5 million in the year before applying. No job offer is needed and the first stay is 36 months.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "3800",
+     "currency": "HKD"
+    },
+    "minimumAnnualIncome": {
+     "amount": "2500000",
+     "currency": "HKD"
+    },
+    "basis": "income",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "hk-immd-ttps",
+     "hk-immd-fees"
+    ],
+    "confidence": "primary",
+    "note": "Categories B and C cover graduates of listed universities. Fees are for two adults."
+   },
+   {
+    "id": "new-capital-investment-entrant",
+    "name": "New Capital Investment Entrant Scheme",
+    "summary": "A residence route for people with at least HK$30 million in net assets who invest at least HK$30 million in permitted assets.",
+    "localWork": "yes",
+    "minimumCapital": {
+     "amount": "30000000",
+     "currency": "HKD"
+    },
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "hk-newcies",
+     "hk-immd-newcies"
+    ],
+    "confidence": "primary",
+    "note": "Net assets must be held for the 6 months before the assessment. The first stay is normally up to 24 months. Seven years in the scheme can lead to unconditional stay, and permanent residence only if the ordinary residence test is met. Scheme fees and limits on counting residential property were not confirmed."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 7,
+   "yearsToCitizenshipMin": null,
+   "yearsToCitizenshipMax": null,
+   "dualCitizenship": "renounce",
+   "languageOrCivicsTest": null,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "A foreign national can become a permanent resident after 7 continuous years of ordinary residence. The status is lost after 36 continuous months away once ordinary residence has ended. Naturalising as a Chinese national means giving up other nationalities.",
+   "sourceIds": [
+    "hk-immd-roa",
+    "hk-immd-gep",
+    "hk-immd-natz"
+   ],
+   "confidence": "primary",
+   "note": "Permanent residence does not require Chinese nationality. No minimum number of years is published for naturalisation. Knowledge of Chinese is one factor considered, but no test is described. Military service was not checked."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "Hong Kong has no capital gains tax, so no tax on unrealised share gains arises on leaving.",
+   "sourceIds": [
+    "hk-fstb-policy"
+   ],
+   "confidence": "primary",
+   "note": "Tax clearance for employees leaving Hong Kong is not covered."
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "Hong Kong has no estate duty.",
+   "sourceIds": [
+    "hk-fstb-policy"
+   ],
+   "confidence": "primary"
+  },
+  "propertyForForeigners": {
+   "summary": "The extra stamp duties once charged on foreign buyers, second homes and quick resales ended on 28 February 2024. Foreign buyers now pay the same scale as other buyers.",
+   "sourceIds": [
+    "hk-ird-dsmm",
+    "hk-ird-avd"
+   ],
+   "confidence": "primary",
+   "note": "The rate on homes above HK$100 million was announced to rise from 4.25% to 6.5% from 26 February 2026. Passage of that law was not confirmed. The equal scale follows from the removal of the extra duties."
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "The University of Hong Kong",
+     "rank": 11,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "The Chinese University of Hong Kong",
+     "rank": 18,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "The Hong Kong University of Science and Technology",
+     "rank": 33,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "Australian International School Hong Kong",
+    "low": "191200",
+    "high": "270000",
+    "currency": "HKD",
+    "schoolYear": "2027"
+   },
+   "sourceIds": [
+    "hk-qs-2027",
+    "hk-hkust-qs",
+    "hk-aishk-fees"
+   ],
+   "confidence": "primary",
+   "note": "Ranks come from the ranking body and the university itself, and fees from the school. The low figure is Preparatory to Year 6 and the high figure is the International Baccalaureate stream in Years 11 and 12. Years 7 to 10 cost HK$220,500. The school lists a capital levy of HK$25,000 a year on top for 2026."
+  },
+  "watchOuts": [
+   "There is no tax treaty with Australia, so Australian withholding is not reduced.",
+   "The Australian rate on unfranked dividends paid to a Hong Kong resident is the full domestic rate.",
+   "Permanent resident status can be lost after 36 continuous months away from Hong Kong."
+  ],
+  "pendingChanges": [
+   {
+    "change": "Stamp duty on homes above HK$100 million rises from 4.25% to 6.5%.",
+    "effective": "Instruments signed on or after 26 February 2026",
+    "status": "announced",
+    "sourceIds": [
+     "hk-ird-avd"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Child allowance of HK$140,000 a child for 2026/27",
+   "Deductions for home loan interest, rent, insurance and voluntary pension contributions",
+   "Property tax on Hong Kong rent",
+   "Profits tax on business income",
+   "Housing benefit rules for employer-provided homes",
+   "Credit for foreign tax, because foreign income is outside the tax"
+  ],
+  "coupleFiling": "elective"
+ }
+}

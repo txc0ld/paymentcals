@@ -1,0 +1,801 @@
+{
+ "rulePackId": "dest-es-2026",
+ "jurisdiction": "ES",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "es-aeat-state",
+   "authority": "Agencia Tributaria",
+   "title": "Income tax manual 2025: state scale",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-estatal.html",
+   "jurisdiction": "ES",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:12:00+08:00"
+  },
+  {
+   "sourceId": "es-aeat-madrid",
+   "authority": "Agencia Tributaria",
+   "title": "Income tax manual 2025: Madrid regional scale",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-madrid.html",
+   "jurisdiction": "ES",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:53:00+08:00"
+  },
+  {
+   "sourceId": "es-aeat-min-state",
+   "authority": "Agencia Tributaria",
+   "title": "Income tax manual 2025: taxpayer minimum",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/minimo-contribuyente.html",
+   "jurisdiction": "ES",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:10:00+08:00"
+  },
+  {
+   "sourceId": "es-aeat-min-madrid",
+   "authority": "Agencia Tributaria",
+   "title": "Income tax manual 2025: Madrid personal and family minimums",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/minimo-autonomico-personal-familiar/comunidad-madrid-importes-minimo-personal-familiar.html",
+   "jurisdiction": "ES",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:14:00+08:00"
+  },
+  {
+   "sourceId": "es-aeat-work-costs",
+   "authority": "Agencia Tributaria",
+   "title": "Income tax return guide 2025: deductible costs of employment",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/irpf-2025/7-cumplimentacion-irpf/7_1-rendimientos-trabajo-personal/7_1_5-rendimiento-neto-trabajo-gastos-deducibles.html",
+   "jurisdiction": "ES",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:20:00+08:00"
+  },
+  {
+   "sourceId": "es-pwc-income",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Spain: taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/spain/individual/taxes-on-personal-income",
+   "jurisdiction": "ES",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:24:00+08:00",
+   "publicationDate": "2026-06-30"
+  },
+  {
+   "sourceId": "es-pwc-determination",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Spain: income determination",
+   "url": "https://taxsummaries.pwc.com/spain/individual/income-determination",
+   "jurisdiction": "ES",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T05:10:00+08:00",
+   "publicationDate": "2026-06-30"
+  },
+  {
+   "sourceId": "es-pwc-other",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Spain: other taxes",
+   "url": "https://taxsummaries.pwc.com/spain/individual/other-taxes",
+   "jurisdiction": "ES",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:38:00+08:00",
+   "publicationDate": "2026-06-30"
+  },
+  {
+   "sourceId": "es-pwc-ftc",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Spain: foreign tax relief and tax treaties",
+   "url": "https://taxsummaries.pwc.com/spain/individual/foreign-tax-relief-and-tax-treaties",
+   "jurisdiction": "ES",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:14:00+08:00"
+  },
+  {
+   "sourceId": "es-pwc-residence",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Spain: residence",
+   "url": "https://taxsummaries.pwc.com/spain/individual/residence",
+   "jurisdiction": "ES",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T05:10:00+08:00",
+   "publicationDate": "2026-06-30"
+  },
+  {
+   "sourceId": "es-boe-madrid-wealth",
+   "authority": "Boletín Oficial del Estado",
+   "title": "Madrid Law 12/2023: wealth tax relief",
+   "url": "https://www.boe.es/boe/dias/2024/03/21/pdfs/BOE-A-2024-5609.pdf",
+   "jurisdiction": "ES",
+   "domain": "wealth",
+   "retrievedAt": "2026-12-25T05:16:00+08:00",
+   "publicationDate": "2024-03-21"
+  },
+  {
+   "sourceId": "es-aeat-art93",
+   "authority": "Agencia Tributaria",
+   "title": "Income tax manual 2025: special regime for workers moving to Spain",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/regimen-fiscal-especial-aplicable-trabajadores.html",
+   "jurisdiction": "ES",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:34:00+08:00"
+  },
+  {
+   "sourceId": "es-aeat-impatriates",
+   "authority": "Agencia Tributaria",
+   "title": "Non-resident tax manual: special regime for incoming workers",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-tributacion-no-residentes/regimenes-opcionales/regimen-especial-impatriados.html",
+   "jurisdiction": "ES",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:10:00+08:00"
+  },
+  {
+   "sourceId": "es-treasury",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:32:00+08:00"
+  },
+  {
+   "sourceId": "es-treaty",
+   "authority": "Australian Taxation Office",
+   "title": "Synthesised text of the MLI and the Australia Spain agreement",
+   "url": "https://ato.gov.au/law/view/pdf/mli/spain.pdf",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:32:00+08:00"
+  },
+  {
+   "sourceId": "es-uge-threshold",
+   "authority": "Ministry of Inclusion, Social Security and Migration",
+   "title": "EU Blue Card salary thresholds, June 2026",
+   "url": "https://www.inclusion.gob.es/documents/d/unidadgrandesempresas/umbral-salarial.pdf",
+   "jurisdiction": "ES",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:10:00+08:00"
+  },
+  {
+   "sourceId": "es-uge-nomad",
+   "authority": "Ministry of Inclusion, Social Security and Migration",
+   "title": "International remote workers: frequently asked questions",
+   "url": "https://bibliovirtual.inclusion.gob.es/documents/d/unidadgrandesempresas/nomadas-digitales-faqs-espanol",
+   "jurisdiction": "ES",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:10:00+08:00"
+  },
+  {
+   "sourceId": "es-ocu-iprem",
+   "authority": "OCU",
+   "title": "Minimum wage and IPREM in 2026",
+   "url": "https://www.ocu.org/dinero/trabajo-paro/noticias/smi-iprem",
+   "jurisdiction": "ES",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:20:00+08:00"
+  },
+  {
+   "sourceId": "es-sydney-nlv",
+   "authority": "Consulate General of Spain in Sydney",
+   "title": "Non-lucrative residence visa",
+   "url": "https://www.exteriores.gob.es:443/Consulados/sydney/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx",
+   "jurisdiction": "ES",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:08:00+08:00"
+  },
+  {
+   "sourceId": "es-sydney-fees",
+   "authority": "Consulate General of Spain in Sydney",
+   "title": "Consular fee list 2027",
+   "url": "https://www.exteriores.gob.es/Consulados/sydney/es/ServiciosConsulares/PublishingImages/Paginas/Tasas-consulares/Listado%20Tasas%202027.pdf",
+   "jurisdiction": "ES",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:16:00+08:00"
+  },
+  {
+   "sourceId": "es-ltr",
+   "authority": "Ministry of Inclusion, Social Security and Migration",
+   "title": "Information sheet 49: long-term residence",
+   "url": "https://www.inclusion.gob.es/es/web/migraciones/w/49.-autorizacion-de-residencia-de-larga-duracion-nacional",
+   "jurisdiction": "ES",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T05:12:00+08:00"
+  },
+  {
+   "sourceId": "es-nationality",
+   "authority": "Government of Spain",
+   "title": "Acquiring nationality",
+   "url": "https://administracion.gob.es/pag_Home/en/Tu-espacio-europeo/derechos-obligaciones/ciudadanos/residencia/obtencion-nacionalidad.html",
+   "jurisdiction": "ES",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:12:00+08:00"
+  },
+  {
+   "sourceId": "es-aeat-exit",
+   "authority": "Agencia Tributaria",
+   "title": "Income tax manual 2024: gains on change of residence",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c11-ganancias-perdidas-patrimoniales/regimen-especial-ganancias-patrimoniales-cambio-residencia/introduccion-ambito-aplicacion.html",
+   "jurisdiction": "ES",
+   "domain": "exit",
+   "retrievedAt": "2026-12-25T05:08:00+08:00"
+  },
+  {
+   "sourceId": "es-taxdown-inherit",
+   "authority": "TaxDown",
+   "title": "Inheritance tax in Madrid",
+   "url": "https://taxdown.es/informacion-impuestos/impuesto-sucesiones-madrid",
+   "jurisdiction": "ES",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T05:16:00+08:00"
+  },
+  {
+   "sourceId": "es-reuters-property",
+   "authority": "Reuters via Internazionale",
+   "title": "Spain's 100% tax on non-EU buyers stalls in congress",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/03/27/spain-s-100-non-eu-property-tax-stalls-in-congress",
+   "jurisdiction": "ES",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T05:20:00+08:00",
+   "publicationDate": "2026-03-27"
+  },
+  {
+   "sourceId": "es-vozpopuli",
+   "authority": "Vozpópuli",
+   "title": "Madrid approves plan for a half-point income tax cut in 2027",
+   "url": "https://www.vozpopuli.com/espana/madrid/ayuso-cumple-su-promesa-y-aprueba-una-nueva-rebaja-fiscal-bajara-medio-punto-el-irpf-a-los-madrilenos-en-2027.html",
+   "jurisdiction": "ES",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:42:00+08:00",
+   "publicationDate": "2026-10-30"
+  },
+  {
+   "sourceId": "es-forbes-qs",
+   "authority": "Forbes España",
+   "title": "Spanish universities in the QS World University Rankings 2027",
+   "url": "https://forbes.es/baleares/959642/lib-1-400-mejores-universidades-mundo/",
+   "jurisdiction": "ES",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:33:00+08:00"
+  },
+  {
+   "sourceId": "es-kings",
+   "authority": "King's College School Soto de Viñuelas",
+   "title": "Fees 2026-27",
+   "url": "https://www.madrid-soto.kingscollegeschools.org/sites/school65/files/2026-03/Fees_2026-27_KCS_Soto_de_Vinuelas_SP.pdf",
+   "jurisdiction": "ES",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T05:08:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "es",
+  "name": "Spain",
+  "region": "europe",
+  "referencePlace": "Madrid",
+  "currency": "EUR",
+  "taxYear": {
+   "label": "2026 (state and Madrid scales as published for 2025, with no confirmed change)",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "worldwide",
+   "summary": "Spanish residents are taxed on worldwide income. Wages and rent use combined state and regional rates, while dividends, interest and gains use a separate savings scale.",
+   "sourceIds": [
+    "es-pwc-income",
+    "es-pwc-determination"
+   ],
+   "confidence": "secondary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "State income tax",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "12450",
+       "rate": "0.095"
+      },
+      {
+       "over": "12450",
+       "upTo": "20200",
+       "rate": "0.12"
+      },
+      {
+       "over": "20200",
+       "upTo": "35200",
+       "rate": "0.15"
+      },
+      {
+       "over": "35200",
+       "upTo": "60000",
+       "rate": "0.185"
+      },
+      {
+       "over": "60000",
+       "upTo": "300000",
+       "rate": "0.225"
+      },
+      {
+       "over": "300000",
+       "upTo": null,
+       "rate": "0.245"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "527.25"
+    },
+    {
+     "name": "Madrid regional income tax",
+     "allowance": "0",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "13362.22",
+       "rate": "0.085"
+      },
+      {
+       "over": "13362.22",
+       "upTo": "19004.63",
+       "rate": "0.107"
+      },
+      {
+       "over": "19004.63",
+       "upTo": "35425.68",
+       "rate": "0.128"
+      },
+      {
+       "over": "35425.68",
+       "upTo": "57320.40",
+       "rate": "0.174"
+      },
+      {
+       "over": "57320.40",
+       "upTo": null,
+       "rate": "0.205"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "506.32"
+    }
+   ],
+   "coupleLayers": null,
+   "employmentDeduction": {
+    "rate": "0",
+    "minimum": "2000",
+    "maximum": "2000"
+   },
+   "sourceIds": [
+    "es-aeat-state",
+    "es-aeat-madrid",
+    "es-aeat-min-state",
+    "es-aeat-min-madrid",
+    "es-aeat-work-costs"
+   ],
+   "confidence": "primary",
+   "note": "Scales are from the 2025 tax manual, the latest published. PwC shows the same state bands in use for 2026. Personal minimums work as bottom-rate relief, so the credits are EUR 5,550 at 9.5% and EUR 5,956.65 at 8.5%. The wage deduction is the general EUR 2,000 for work costs. Joint returns exist but rarely help two earners, so spouses are taxed separately here."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Social security",
+     "rate": "0.065",
+     "floor": "0",
+     "ceiling": "61214.40"
+    },
+    {
+     "name": "Solidarity contribution, first tier",
+     "rate": "0.0019",
+     "floor": "61214.40",
+     "ceiling": "67335.84"
+    },
+    {
+     "name": "Solidarity contribution, second tier",
+     "rate": "0.0021",
+     "floor": "67335.84",
+     "ceiling": "91821.60"
+    },
+    {
+     "name": "Solidarity contribution, third tier",
+     "rate": "0.0024",
+     "floor": "91821.60",
+     "ceiling": null
+    }
+   ],
+   "deductibleFromIncomeTax": true,
+   "sourceIds": [
+    "es-pwc-other",
+    "es-aeat-work-costs"
+   ],
+   "confidence": "secondary",
+   "note": "Based on the 2026 monthly maximum of EUR 5,101.20. The solidarity tiers are 1.15%, 1.25% and 1.46%, of which employees pay 16.61%, rounded. Rates and the maximum rise each year."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "schedule",
+    "brackets": [
+     {
+      "over": "0",
+      "upTo": "6000",
+      "rate": "0.19"
+     },
+     {
+      "over": "6000",
+      "upTo": "50000",
+      "rate": "0.21"
+     },
+     {
+      "over": "50000",
+      "upTo": "200000",
+      "rate": "0.23"
+     },
+     {
+      "over": "200000",
+      "upTo": "300000",
+      "rate": "0.27"
+     },
+     {
+      "over": "300000",
+      "upTo": null,
+      "rate": "0.30"
+     }
+    ],
+    "stackedOnOrdinary": false,
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignInterest": {
+    "kind": "schedule",
+    "brackets": [
+     {
+      "over": "0",
+      "upTo": "6000",
+      "rate": "0.19"
+     },
+     {
+      "over": "6000",
+      "upTo": "50000",
+      "rate": "0.21"
+     },
+     {
+      "over": "50000",
+      "upTo": "200000",
+      "rate": "0.23"
+     },
+     {
+      "over": "200000",
+      "upTo": "300000",
+      "rate": "0.27"
+     },
+     {
+      "over": "300000",
+      "upTo": null,
+      "rate": "0.30"
+     }
+    ],
+    "stackedOnOrdinary": false,
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignRent": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignShareGains": {
+    "kind": "schedule",
+    "brackets": [
+     {
+      "over": "0",
+      "upTo": "6000",
+      "rate": "0.19"
+     },
+     {
+      "over": "6000",
+      "upTo": "50000",
+      "rate": "0.21"
+     },
+     {
+      "over": "50000",
+      "upTo": "200000",
+      "rate": "0.23"
+     },
+     {
+      "over": "200000",
+      "upTo": "300000",
+      "rate": "0.27"
+     },
+     {
+      "over": "300000",
+      "upTo": null,
+      "rate": "0.30"
+     }
+    ],
+    "stackedOnOrdinary": false,
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "sourceIds": [
+    "es-pwc-income",
+    "es-pwc-determination",
+    "es-pwc-ftc",
+    "es-aeat-art93"
+   ],
+   "confidence": "secondary",
+   "note": "The savings scale applies to dividends, interest and gains added together, not to each one alone. The scale itself appears on a tax agency page about the incoming worker regime. Unused personal minimum can reduce savings tax and is not modelled."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [
+    {
+     "over": "0",
+     "upTo": "3000000",
+     "rate": "0"
+    },
+    {
+     "over": "3000000",
+     "upTo": "5347998.03",
+     "rate": "0.017"
+    },
+    {
+     "over": "5347998.03",
+     "upTo": "10695996.06",
+     "rate": "0.021"
+    },
+    {
+     "over": "10695996.06",
+     "upTo": null,
+     "rate": "0.035"
+    }
+   ],
+   "allowancePerPerson": "700000",
+   "summary": "Madrid cancels regional wealth tax for most residents, but the national solidarity tax on large fortunes still applies. After a EUR 700,000 allowance, the first EUR 3 million is taxed at 0% and the next bands at 1.7% to 3.5%.",
+   "sourceIds": [
+    "es-pwc-other",
+    "es-boe-madrid-wealth"
+   ],
+   "confidence": "secondary",
+   "note": "Rates and the allowance are from PwC; Madrid's relief is from the official gazette. Madrid collects the same total as wealth tax while the solidarity tax exists. Up to EUR 300,000 of the main home is also exempt. A joint limit with income tax is not modelled."
+  },
+  "regimes": [
+   {
+    "id": "impatriate",
+    "name": "Special regime for incoming workers (Beckham regime)",
+    "years": 6,
+    "eligibility": "People who move to Spain for a Spanish job, a posting, remote employment or certain directorships or start-up work, and were not Spanish tax residents in the previous five years. A spouse and children under 25 can also join.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": "0.24",
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": {
+      "kind": "exempt"
+     },
+     "foreignInterest": {
+      "kind": "exempt"
+     },
+     "foreignRent": {
+      "kind": "exempt"
+     },
+     "foreignShareGains": {
+      "kind": "exempt"
+     }
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "es-aeat-art93",
+     "es-aeat-impatriates"
+    ],
+    "confidence": "primary",
+    "note": "The rate is 24% up to EUR 600,000 of pay and 47% above, and only the 24% rate is modelled. It lasts the arrival year plus five. All employment income counts as Spanish, wherever earned. The page says only Spanish-source income is taxed, from which the exemption of foreign investment income follows. People in the regime are not treated as residents under tax treaties."
+   }
+  ],
+  "taxResidence": {
+   "summary": "A person is resident with more than 183 days in Spain in a calendar year, or if their main economic interests are there. Residence is presumed when a spouse and minor children live in Spain.",
+   "dayCount": 183,
+   "sourceIds": [
+    "es-pwc-residence"
+   ],
+   "confidence": "secondary",
+   "note": "Whether Spain splits the year of arrival was not confirmed."
+  },
+  "treatyWithAustralia": {
+   "status": "in_force",
+   "dividendRate": "0.15",
+   "interestRate": "0.10",
+   "summary": "The treaty has been in force since 1992 and caps Australian tax at 15% on dividends and 10% on interest. It has no specific rule for departing residents and leaves each country's own law in place for other gains, so Australia could still tax deferred share gains.",
+   "sourceIds": [
+    "es-treasury",
+    "es-treaty"
+   ],
+   "confidence": "primary"
+  },
+  "routes": [
+   {
+    "id": "highly-qualified",
+    "name": "Highly qualified professional permit or EU Blue Card",
+    "summary": "A work and residence permit for a qualified job with an employer in Spain that meets a minimum salary.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "6140",
+     "currency": "AUD"
+    },
+    "minimumAnnualIncome": {
+     "amount": "41356.36",
+     "currency": "EUR"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "es-uge-threshold",
+     "es-sydney-fees",
+     "es-ltr"
+    ],
+    "confidence": "primary",
+    "note": "The threshold applies from June 2026; EUR 33,085.09 can apply to shortage occupations and recent graduates. The fee is the Sydney consulate's 2027 visa charge for Australian employees, set by reciprocity, for one worker. Family visa fees and the permit fee in Spain were not confirmed."
+   },
+   {
+    "id": "remote-work",
+    "name": "International remote work visa",
+    "summary": "A visa or permit to live in Spain while working for employers or clients outside Spain.",
+    "localWork": "conditional",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": {
+     "amount": "34188",
+     "currency": "EUR"
+    },
+    "basis": "income",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "es-uge-nomad",
+     "es-ocu-iprem",
+     "es-ltr"
+    ],
+    "confidence": "secondary",
+    "note": "Income must be 200% of the minimum wage, which is EUR 17,094 a year in 2026, plus 75% for the first family member and 25% for each other. A family of four would need about EUR 55,600. Employees may work only for the foreign employer. The Sydney fee list shows no charge for Australians on this visa."
+   },
+   {
+    "id": "non-lucrative",
+    "name": "Non-lucrative residence visa",
+    "summary": "Residence for people who can support themselves without working.",
+    "localWork": "no",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": {
+     "amount": "28800",
+     "currency": "EUR"
+    },
+    "basis": "income",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "es-sydney-nlv",
+     "es-ocu-iprem",
+     "es-ltr"
+    ],
+    "confidence": "secondary",
+    "note": "The rule is 400% of the IPREM index for the applicant and 100% for each family member. With the index at EUR 7,200 a year, a family of four needs EUR 50,400. The index value is from a consumer body. The fee for Australians was not confirmed."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 5,
+   "yearsToCitizenshipMin": 10,
+   "yearsToCitizenshipMax": 10,
+   "dualCitizenship": "renounce",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Long-term residence is available after five years. Citizenship needs 10 years of legal residence for Australians, two tests and a declaration giving up the earlier nationality.",
+   "sourceIds": [
+    "es-ltr",
+    "es-nationality"
+   ],
+   "confidence": "primary",
+   "note": "For long-term residence, absences can total at most 10 months over the five years and six months at a time. A year of marriage to a Spanish citizen shortens the citizenship period to one year. Military service was not checked."
+  },
+  "exitTax": {
+   "applies": true,
+   "summary": "People resident for at least 10 of the last 15 years are taxed on unrealised share gains when they leave, if their shares are worth over EUR 4 million, or over EUR 1 million with a holding above 25%.",
+   "sourceIds": [
+    "es-aeat-exit"
+   ],
+   "confidence": "primary"
+  },
+  "estateTax": {
+   "applies": true,
+   "summary": "Inheritance and gift tax runs from 7.65% to 34% on the state scale. Madrid cuts the bill by 99% for a spouse, children, grandchildren and parents.",
+   "sourceIds": [
+    "es-pwc-other",
+    "es-taxdown-inherit"
+   ],
+   "confidence": "secondary",
+   "note": "The Madrid reduction is from a tax filing firm that cites article 25 of Legislative Decree 1/2010; the law itself was not read."
+  },
+  "propertyForForeigners": {
+   "summary": "A plan to tax home purchases by non-EU non-residents at up to 100% of the price had stalled in Congress in March 2026 and is not law.",
+   "sourceIds": [
+    "es-reuters-property"
+   ],
+   "confidence": "secondary",
+   "note": "No official page on foreign ownership rules was opened, including any limits near military zones. The plan's progress after March 2026 was not confirmed."
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "University of Barcelona",
+     "rank": 165,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "Complutense University of Madrid",
+     "rank": 199,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "Autonomous University of Barcelona",
+     "rank": 211,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "King's College School, Soto de Viñuelas (Madrid)",
+    "low": "14490",
+    "high": "21630",
+    "currency": "EUR",
+    "schoolYear": "2026-27"
+   },
+   "sourceIds": [
+    "es-forbes-qs",
+    "es-kings"
+   ],
+   "confidence": "secondary",
+   "note": "School fees are from the school: three terms, Years 7 to 13, including the materials charge. Lunch adds EUR 676 a term. The top figure is the IB Diploma. Ranks are as reported by Forbes España."
+  },
+  "watchOuts": [
+   "Spanish naturalisation requires Australians to declare that they give up their earlier nationality.",
+   "The special regime for incoming workers has an application step and is not automatic.",
+   "Regional rates and reliefs differ. These figures assume Madrid."
+  ],
+  "pendingChanges": [
+   {
+    "change": "Madrid plans to cut every regional income tax rate by half a percentage point, to a range of 8% to 20%, for the 2027 tax year. A bill is due in the regional assembly in early 2027.",
+    "effective": "2027 tax year",
+    "status": "proposed",
+    "sourceIds": [
+     "es-vozpopuli"
+    ]
+   },
+   {
+    "change": "Social security solidarity rates rise every year until 2045.",
+    "effective": "2027-01-01",
+    "status": "enacted",
+    "sourceIds": [
+     "es-pwc-other"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Family minimums for children, which reduce tax at the lowest rates",
+   "47% rate above EUR 600,000 under the incoming worker regime",
+   "Joint income and wealth tax limit",
+   "Reductions on long-term home rentals",
+   "Pension and regional deductions"
+  ],
+  "coupleFiling": "elective"
+ }
+}

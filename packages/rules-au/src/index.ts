@@ -43,9 +43,11 @@ import dutySa from "./packs/au-stamp-duty-sa.json" with { type: "json" };
 import dutyTas from "./packs/au-stamp-duty-tas.json" with { type: "json" };
 import dutyAct from "./packs/au-stamp-duty-act.json" with { type: "json" };
 import dutyNt from "./packs/au-stamp-duty-nt.json" with { type: "json" };
+import auDepartureTax from "./packs/au-departure-tax.json" with { type: "json" };
 import manifest from "../integrity-manifest.json" with { type: "json" };
 import { zStampDutyRulePack, type StampDutyRulePack } from "./domains/stamp-duty";
 import { zCpiRulePack, type CpiRulePack } from "./domains/cpi";
+import { zDepartureRulePack, type DepartureRulePack } from "./domains/departure";
 import {
   zIncomePercentilesRulePack,
   zSuperStatisticsRulePack,
@@ -108,6 +110,8 @@ export const stampDutyPacks: StampDutyRulePack[] = [
   dutyNsw, dutyVic, dutyQld, dutyWa, dutySa, dutyTas, dutyAct, dutyNt,
 ].map((p) => zStampDutyRulePack.parse(p));
 
+export const departureTaxPack: DepartureRulePack = zDepartureRulePack.parse(auDepartureTax);
+
 export const allAuRulePacks: readonly RulePackV1[] = [
   gstPack,
   cpiPack,
@@ -128,6 +132,7 @@ export const allAuRulePacks: readonly RulePackV1[] = [
   ...superGuaranteePacks,
   ...paygWithholdingPacks,
   ...stampDutyPacks,
+  departureTaxPack,
 ];
 
 export const auIntegrityManifest: IntegrityManifest = manifest;
@@ -214,3 +219,9 @@ export {
   type DutyConcessionRulePack,
   type QldFirstHomeBand,
 } from "./domains/duty-concessions";
+export {
+  zDepartureRulePack,
+  zDepartureRules,
+  type DepartureRulePack,
+  type DepartureRules,
+} from "./domains/departure";

@@ -1,0 +1,643 @@
+{
+ "rulePackId": "dest-gb-2026",
+ "jurisdiction": "GB",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "gb-annexa-2026",
+   "authority": "HM Treasury / HMRC",
+   "title": "Budget 2026 OOTLAR, Annex A: rates and allowances",
+   "url": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "jurisdiction": "GB",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-employer-rates",
+   "authority": "HMRC",
+   "title": "Rates and thresholds for employers 2026 to 2027",
+   "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+   "jurisdiction": "GB",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-income-tax-rates",
+   "authority": "GOV.UK",
+   "title": "Income Tax rates and Personal Allowances",
+   "url": "https://www.gov.uk/income-tax-rates",
+   "jurisdiction": "GB",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-psa",
+   "authority": "GOV.UK",
+   "title": "Tax on savings interest: how much is tax free",
+   "url": "https://www.gov.uk/apply-tax-free-interest-on-savings/how-much-is-tax-free",
+   "jurisdiction": "GB",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-b25-rates",
+   "authority": "HMRC",
+   "title": "Income Tax: changes to tax rates for property, savings and dividend income (Budget 2025)",
+   "url": "https://www.gov.uk/government/publications/income-tax-changes-to-tax-rates-for-property-savings-and-dividend-income/income-tax-changes-to-tax-rates-for-property-savings-and-dividend-income",
+   "jurisdiction": "GB",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-b26-rates",
+   "authority": "HMRC",
+   "title": "Income Tax: changes to tax rates for property and savings income (Budget 2026)",
+   "url": "https://www.gov.uk/government/publications/income-tax-changes-to-tax-rates-for-property-and-savings-income/income-tax-changes-to-tax-rates-for-property-and-savings-income",
+   "jurisdiction": "GB",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-fig",
+   "authority": "HMRC",
+   "title": "Check if you can claim the 4-year foreign income and gains regime",
+   "url": "https://www.gov.uk/guidance/check-if-you-can-claim-the-4-year-foreign-income-and-gains-regime",
+   "jurisdiction": "GB",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-rdr3",
+   "authority": "HMRC",
+   "title": "RDR3: Statutory Residence Test notes",
+   "url": "https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3",
+   "jurisdiction": "GB",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-treasury-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-au-dtc",
+   "authority": "HMRC",
+   "title": "Synthesised text of the MLI and the 2003 Australia-UK Double Taxation Convention",
+   "url": "https://www.gov.uk/government/publications/australia-tax-treaties/synthesised-text-of-the-multilateral-instrument-and-the-2003-australia-uk-double-taxation-convention-in-force",
+   "jurisdiction": "GB",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-sw-job",
+   "authority": "GOV.UK",
+   "title": "Skilled Worker visa: your job",
+   "url": "https://www.gov.uk/skilled-worker-visa/your-job",
+   "jurisdiction": "GB",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-sw-cost",
+   "authority": "GOV.UK",
+   "title": "Skilled Worker visa: how much it costs",
+   "url": "https://www.gov.uk/skilled-worker-visa/how-much-it-costs",
+   "jurisdiction": "GB",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-ancestry",
+   "authority": "GOV.UK",
+   "title": "UK Ancestry visa: overview",
+   "url": "https://www.gov.uk/ancestry-visa",
+   "jurisdiction": "GB",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-fees",
+   "authority": "Home Office",
+   "title": "Immigration and nationality fees, 8 April 2026",
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-april-2026",
+   "jurisdiction": "GB",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-hc791",
+   "authority": "Home Office",
+   "title": "Explanatory memorandum to the statement of changes in Immigration Rules HC 791",
+   "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible",
+   "jurisdiction": "GB",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "publicationDate": "2026-12-10"
+  },
+  {
+   "sourceId": "gb-citizenship",
+   "authority": "GOV.UK",
+   "title": "Apply for citizenship if you have indefinite leave to remain",
+   "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+   "jurisdiction": "GB",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-dual",
+   "authority": "GOV.UK",
+   "title": "Dual citizenship",
+   "url": "https://www.gov.uk/dual-citizenship",
+   "jurisdiction": "GB",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-cg13400",
+   "authority": "HMRC",
+   "title": "Capital Gains Manual CG13400: migration and exit charges",
+   "url": "https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual/cg13400",
+   "jurisdiction": "GB",
+   "domain": "exit",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-ihtm47020",
+   "authority": "HMRC",
+   "title": "Inheritance Tax Manual IHTM47020: long-term UK residence test",
+   "url": "https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm47020",
+   "jurisdiction": "GB",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-iht-pensions",
+   "authority": "HMRC",
+   "title": "Inheritance Tax on pensions: summary of responses",
+   "url": "https://www.gov.uk/government/consultations/inheritance-tax-on-pensions-liability-reporting-and-payment/outcome/inheritance-tax-on-pensions-liability-reporting-and-payment-summary-of-responses",
+   "jurisdiction": "GB",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "publicationDate": "2025-07-21"
+  },
+  {
+   "sourceId": "gb-pwc-iht",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Inheritance and gift tax rates",
+   "url": "https://taxsummaries.pwc.com/quick-charts/inheritance-and-gift-tax-rates",
+   "jurisdiction": "GB",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-pwc-wealth",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Net wealth/worth tax rates",
+   "url": "https://taxsummaries.pwc.com/quick-charts/net-wealth-worth-tax-rates",
+   "jurisdiction": "GB",
+   "domain": "wealth",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-qs-2027",
+   "authority": "QS Quacquarelli Symonds",
+   "title": "QS World University Rankings 2027",
+   "url": "https://www.topuniversities.com/qs-top-uni-wur?year=2025",
+   "jurisdiction": "GB",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "gb-southbank",
+   "authority": "Southbank International School",
+   "title": "Fees 2026/27",
+   "url": "https://www.southbank.org/fees/",
+   "jurisdiction": "GB",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "gb",
+  "name": "United Kingdom",
+  "region": "europe",
+  "referencePlace": "London, England",
+  "currency": "GBP",
+  "taxYear": {
+   "label": "2026-27 (6 April 2026 to 5 April 2027)",
+   "startMonth": 4
+  },
+  "taxSystem": {
+   "kind": "worldwide",
+   "summary": "Residents are taxed on worldwide income and gains. People arriving after at least 10 years of non-residence can claim relief on foreign income and gains for up to four years.",
+   "sourceIds": [
+    "gb-fig",
+    "gb-rdr3"
+   ],
+   "confidence": "primary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Income Tax (England)",
+     "allowance": "12570",
+     "allowanceTaper": {
+      "over": "100000",
+      "reductionPerUnit": "0.5"
+     },
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "37700",
+       "rate": "0.2"
+      },
+      {
+       "over": "37700",
+       "upTo": "125140",
+       "rate": "0.4"
+      },
+      {
+       "over": "125140",
+       "upTo": null,
+       "rate": "0.45"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "gb-annexa-2026",
+    "gb-employer-rates",
+    "gb-income-tax-rates"
+   ],
+   "confidence": "primary",
+   "note": "Brackets apply to income after the personal allowance. The allowance falls by £1 for every £2 above £100,000 and reaches nil at £125,140. Scotland has its own rates."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "National Insurance main rate",
+     "rate": "0.08",
+     "floor": "12570",
+     "ceiling": "50270"
+    },
+    {
+     "name": "National Insurance upper rate",
+     "rate": "0.02",
+     "floor": "50270",
+     "ceiling": null
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "gb-employer-rates",
+    "gb-annexa-2026"
+   ],
+   "confidence": "primary",
+   "note": "Employee Class 1, category A. Income tax is worked out on pay before National Insurance."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "schedule",
+    "brackets": [
+     {
+      "over": "0",
+      "upTo": "37700",
+      "rate": "0.1075"
+     },
+     {
+      "over": "37700",
+      "upTo": "125140",
+      "rate": "0.3575"
+     },
+     {
+      "over": "125140",
+      "upTo": null,
+      "rate": "0.3935"
+     }
+    ],
+    "stackedOnOrdinary": true,
+    "includedShare": "1",
+    "annualExempt": "500"
+   },
+   "foreignInterest": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "500"
+   },
+   "foreignRent": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignShareGains": {
+    "kind": "schedule",
+    "brackets": [
+     {
+      "over": "0",
+      "upTo": "37700",
+      "rate": "0.18"
+     },
+     {
+      "over": "37700",
+      "upTo": null,
+      "rate": "0.24"
+     }
+    ],
+    "stackedOnOrdinary": true,
+    "includedShare": "1",
+    "annualExempt": "3000"
+   },
+   "sourceIds": [
+    "gb-annexa-2026",
+    "gb-psa"
+   ],
+   "confidence": "primary",
+   "note": "Dividend and gains brackets are measured on taxable income after the personal allowance. The interest exemption shown is the higher-rate amount; it is £1,000 for basic-rate and nil for additional-rate taxpayers. The 0% starting rate for savings is left out."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "The UK has no annual net wealth tax.",
+   "sourceIds": [
+    "gb-pwc-wealth"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [
+   {
+    "id": "fig-regime",
+    "name": "4-year foreign income and gains (FIG) regime",
+    "years": 4,
+    "eligibility": "UK tax resident within the first four years of residence after at least 10 consecutive tax years of non-residence. Claimed each year on the tax return.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": {
+      "kind": "exempt"
+     },
+     "foreignInterest": {
+      "kind": "exempt"
+     },
+     "foreignRent": {
+      "kind": "exempt"
+     },
+     "foreignShareGains": {
+      "kind": "exempt"
+     }
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "gb-fig"
+    ],
+    "confidence": "primary",
+    "note": "A claim removes the income tax personal allowance and the £3,000 capital gains exemption for that year. The estimate leaves this out: it costs about £2,514 a year for a basic-rate taxpayer and £5,028 for a higher-rate taxpayer, and nothing for income of £125,140 or more. Foreign earnings are not covered, though separate overseas workday relief may apply."
+   }
+  ],
+  "taxResidence": {
+   "summary": "Residence follows the statutory residence test. 183 days in a tax year is enough, and a UK home or full-time UK work can also be. Otherwise the outcome depends on days and ties.",
+   "dayCount": 183,
+   "sourceIds": [
+    "gb-rdr3"
+   ],
+   "confidence": "primary",
+   "note": "Someone not resident in the previous three tax years is automatically non-resident with fewer than 46 days. Split-year treatment can apply on arrival."
+  },
+  "treatyWithAustralia": {
+   "status": "in_force",
+   "dividendRate": "0.15",
+   "interestRate": "0.1",
+   "summary": "Where a person elects to defer Australian tax on departure and becomes a UK resident, later gains on those assets are taxable only in the UK. Dividends are capped at 15% and interest at 10%.",
+   "sourceIds": [
+    "gb-treasury-treaties",
+    "gb-au-dtc"
+   ],
+   "confidence": "primary",
+   "note": "Article 13(5). The 2003 convention has been in force since 17 December 2003. Taxable Australian real property has its own rule."
+  },
+  "routes": [
+   {
+    "id": "skilled-worker",
+    "name": "Skilled Worker visa",
+    "summary": "Needs a sponsoring employer, an eligible job and pay of at least £41,700 or the going rate for the job, whichever is higher. A partner and children can apply too.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "13586",
+     "currency": "GBP"
+    },
+    "minimumAnnualIncome": {
+     "amount": "41700",
+     "currency": "GBP"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "gb-sw-job",
+     "gb-sw-cost",
+     "gb-hc791"
+    ],
+    "confidence": "primary",
+    "note": "Fees are for two adults on a five-year visa from outside the UK: £1,618 each plus the £1,035 a year health surcharge each. Children cost extra. Employers sometimes pay these. That partners can join comes from general guidance and was not on the pages read."
+   },
+   {
+    "id": "uk-ancestry",
+    "name": "UK Ancestry visa",
+    "summary": "For Commonwealth citizens with a grandparent born in the UK, Channel Islands or Isle of Man. It lasts five years, allows any work and can lead to settlement.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "11802",
+     "currency": "GBP"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "discretion",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "gb-ancestry",
+     "gb-sw-cost"
+    ],
+    "confidence": "primary",
+    "note": "Fees assume £726 and five years of the £1,035 health surcharge for each of two adults. The partner's fee is assumed to match the main applicant's."
+   },
+   {
+    "id": "global-talent",
+    "name": "Global Talent visa",
+    "summary": "For recognised or emerging leaders in fields such as research, digital technology and the arts. No sponsoring employer is needed.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "11882",
+     "currency": "GBP"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "discretion",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "gb-fees",
+     "gb-sw-cost"
+    ],
+    "confidence": "unverified",
+    "note": "Only the £766 fee per person and the £1,035 a year health surcharge were read; the total assumes five years for two adults. Eligibility and settlement terms were not confirmed on an official page."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 5,
+   "yearsToCitizenshipMin": 6,
+   "yearsToCitizenshipMax": 11,
+   "dualCitizenship": "allowed",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Skilled Workers applying from 27 January 2027 normally need 10 years for settlement, or five if their sponsor pays at least £50,271. Citizenship usually needs a further 12 months.",
+   "sourceIds": [
+    "gb-hc791",
+    "gb-ancestry",
+    "gb-citizenship",
+    "gb-dual"
+   ],
+   "confidence": "primary",
+   "note": "Years to settlement use the five-year track. English and Life in the UK tests apply for citizenship. More than two years away can end settled status. Military service was not checked."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "There is no charge on unrealised gains when an individual leaves. Gains made while away for five years or less can be taxed on return.",
+   "sourceIds": [
+    "gb-cg13400",
+    "gb-rdr3"
+   ],
+   "confidence": "primary",
+   "note": "The return rule covers people UK resident in at least four of the seven tax years before leaving."
+  },
+  "estateTax": {
+   "applies": true,
+   "summary": "Inheritance tax is 40% above £325,000. Overseas assets come into scope after 10 years of UK residence in the past 20, and stay in scope for three to 10 years after leaving.",
+   "sourceIds": [
+    "gb-ihtm47020",
+    "gb-annexa-2026",
+    "gb-pwc-iht"
+   ],
+   "confidence": "primary",
+   "note": "A further £175,000 band can apply to a home left to direct descendants. The 40% rate was read on the PwC chart; thresholds and the residence test are from government pages."
+  },
+  "propertyForForeigners": {
+   "summary": "Stamp duty land tax in England runs from 0% to 12%. Certain non-UK residents pay 2% more and buyers of an additional home pay 5% more.",
+   "sourceIds": [
+    "gb-annexa-2026"
+   ],
+   "confidence": "primary",
+   "note": "Whether any restriction applies to foreign buyers was not checked. Owning a home elsewhere, including in Australia, can bring the additional-home rates into play, which was also not confirmed."
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "Imperial College London",
+     "rank": 2,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "University of Oxford",
+     "rank": 4,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "University of Cambridge",
+     "rank": 6,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "Southbank International School, London",
+    "low": "46200",
+    "high": "48099",
+    "currency": "GBP",
+    "schoolYear": "2026/27"
+   },
+   "sourceIds": [
+    "gb-qs-2027",
+    "gb-southbank"
+   ],
+   "confidence": "secondary",
+   "note": "Fees include VAT and cover Grades 6 to 12, as three term fees. Imperial shares second place. State schools were not costed."
+  },
+  "watchOuts": [
+   "A claim under the four-year foreign income and gains regime costs the personal allowance and the capital gains exemption for that year.",
+   "After four years, gains on shares brought from Australia become taxable in the UK. The pages read did not show any reset of cost to market value on arrival.",
+   "Income between £100,000 and £125,140 is taxed at an effective 60% as the personal allowance is withdrawn.",
+   "Settlement rules for Skilled Workers change on 27 January 2027.",
+   "After 10 years of residence, inheritance tax reaches assets held in Australia."
+  ],
+  "pendingChanges": [
+   {
+    "change": "Separate rates of 22%, 42% and 47% apply to savings and property income under Finance Act 2026.",
+    "effective": "6 April 2027",
+    "status": "enacted",
+    "sourceIds": [
+     "gb-b25-rates",
+     "gb-b26-rates"
+    ]
+   },
+   {
+    "change": "Budget 2026 would lift those savings and property rates to 24%, 44% and 49% before they start.",
+    "effective": "6 April 2027",
+    "status": "proposed",
+    "sourceIds": [
+     "gb-b26-rates",
+     "gb-annexa-2026"
+    ]
+   },
+   {
+    "change": "The standard settlement period for Skilled Workers rises from five to 10 years, with five years kept for pay of at least £50,271 and some public service jobs. Rules were laid before Parliament on 10 December 2026.",
+    "effective": "27 January 2027",
+    "status": "announced",
+    "sourceIds": [
+     "gb-hc791"
+    ]
+   },
+   {
+    "change": "Most unused pension funds and death benefits come into inheritance tax. The page read dates from July 2025, when the law was in draft.",
+    "effective": "6 April 2027",
+    "status": "announced",
+    "sourceIds": [
+     "gb-iht-pensions"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Loss of the personal allowance and capital gains exemption under a FIG claim",
+   "Marriage allowance and Child Benefit charge",
+   "Starting rate for savings",
+   "Pension contributions and salary sacrifice",
+   "Council tax",
+   "Student loan repayments",
+   "Scottish income tax rates"
+  ],
+  "coupleFiling": "elective"
+ }
+}

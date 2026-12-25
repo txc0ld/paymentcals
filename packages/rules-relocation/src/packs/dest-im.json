@@ -1,0 +1,564 @@
+{
+ "rulePackId": "dest-im-2026",
+ "jurisdiction": "IM",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "im-rates",
+   "authority": "Isle of Man Government, Income Tax Division",
+   "title": "Rates and allowances",
+   "url": "https://www.gov.im/categories/tax-vat-and-your-money/income-tax-and-national-insurance/tax-practitioners-and-technical-information/rates-and-allowances",
+   "jurisdiction": "IM",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "im-pn227",
+   "authority": "Isle of Man Government, Income Tax Division",
+   "title": "Practice Note PN 227/26: Budget 2026",
+   "url": "https://www.gov.im/media/1391759/pn-227-26-budget.pdf",
+   "jurisdiction": "IM",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "publicationDate": "2026-02-17"
+  },
+  {
+   "sourceId": "im-infopack",
+   "authority": "Isle of Man Government, Income Tax Division",
+   "title": "Information pack, August 2026",
+   "url": "https://www.gov.im/media/documents/tax-vat-and-your-money/income-tax-and-national-insurance/tax-practitioners-and-technical-information/information-pack/income-tax-division-information-pack-august-2026compressed.pdf",
+   "jurisdiction": "IM",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "im-ni",
+   "authority": "Isle of Man Government",
+   "title": "National Insurance rates and thresholds",
+   "url": "https://www.gov.im/categories/tax-vat-and-your-money/income-tax-and-national-insurance/national-insurance-contributions/rates-and-thresholds/",
+   "jurisdiction": "IM",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "im-gn51",
+   "authority": "Isle of Man Government, Income Tax Division",
+   "title": "Guidance Note 51: Income Tax Cap",
+   "url": "https://www.gov.im/media/1384454/gn51-income-tax-cap-uploaded-270624.pdf",
+   "jurisdiction": "IM",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "im-pn210",
+   "authority": "Isle of Man Government, Income Tax Division",
+   "title": "Practice Note PN 210/20: special treatment of key employees",
+   "url": "https://www.gov.im/media/1368486/pn-210-20-special-treatment-of-key-employees.pdf",
+   "jurisdiction": "IM",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "publicationDate": "2020-02-18"
+  },
+  {
+   "sourceId": "im-kpmg-ties",
+   "authority": "KPMG",
+   "title": "Taxation of international executives: Isle of Man",
+   "url": "https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2023/01/TIES-Isle-of-Man.pdf.coredownload.inline.pdf",
+   "jurisdiction": "IM",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "notes": "Dated March 2026"
+  },
+  {
+   "sourceId": "im-dtr",
+   "authority": "Isle of Man Government",
+   "title": "International agreements and double taxation relief",
+   "url": "https://www.gov.im/categories/tax-vat-and-your-money/income-tax-and-national-insurance/individuals/residents/international-agreements-and-double-taxation-relief/",
+   "jurisdiction": "IM",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "im-agreements",
+   "authority": "Isle of Man Government",
+   "title": "All agreements",
+   "url": "https://www.gov.im/categories/tax-vat-and-your-money/income-tax-and-national-insurance/international-agreements/all-agreements/",
+   "jurisdiction": "IM",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "im-aba",
+   "authority": "Australian Treasury",
+   "title": "Australia-Isle of Man agreement on allocation of taxing rights",
+   "url": "https://treasury.gov.au/sites/default/files/2019-03/Isle_of_Man_Australia_ABA.pdf",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "im-treasury-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "im-workers",
+   "authority": "Isle of Man Government",
+   "title": "Worker immigration routes",
+   "url": "https://www.gov.im/categories/travel-traffic-and-motoring/immigration/work/workers",
+   "jurisdiction": "IM",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "im-worker-guide",
+   "authority": "Isle of Man Government",
+   "title": "Worker Migrant visa guidance",
+   "url": "https://www.gov.im/categories/travel-traffic-and-motoring/immigration/work/workers/guidance-forms-for-worker-migrant-routes",
+   "jurisdiction": "IM",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "im-worker-ilr",
+   "authority": "Isle of Man Government",
+   "title": "Settlement guidance for Worker Migrants",
+   "url": "https://www.gov.im/media/1387458/worker-migrant-ilr-guidance-2025-02-10.pdf",
+   "jurisdiction": "IM",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "publicationDate": "2025-02-10"
+  },
+  {
+   "sourceId": "im-rules-2026",
+   "authority": "Isle of Man Government",
+   "title": "Immigration Rules, 1 June to 30 June 2026",
+   "url": "https://www.gov.im/media/documents/travel-traffic-and-motoring/immigration/immigration-rules/immigration-rules-from-1-june-to-30-june-2026compressed.pdf",
+   "jurisdiction": "IM",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "notes": "Contents pages only could be read"
+  },
+  {
+   "sourceId": "im-visa-fees",
+   "authority": "Isle of Man Government",
+   "title": "Visa application forms and fees",
+   "url": "https://www.gov.im/categories/travel-traffic-and-motoring/immigration/visa-application-forms-and-fees",
+   "jurisdiction": "IM",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "im-naturalisation",
+   "authority": "Isle of Man Government",
+   "title": "Naturalisation",
+   "url": "https://www.gov.im/categories/travel-traffic-and-motoring/naturalisation-and-registration-as-a-british-citizen/naturalisation/",
+   "jurisdiction": "IM",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "im-gb-dual",
+   "authority": "GOV.UK",
+   "title": "Dual citizenship",
+   "url": "https://www.gov.uk/dual-citizenship",
+   "jurisdiction": "GB",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "im-locate-home",
+   "authority": "Locate Isle of Man",
+   "title": "Buying a home in the Isle of Man",
+   "url": "https://www.locate.im/article/lifestyle-articles/buying-a-home-in-the-isle-of-man-a-guide-for-relocators",
+   "jurisdiction": "IM",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "im-pwc-iht",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Inheritance and gift tax rates",
+   "url": "https://taxsummaries.pwc.com/quick-charts/inheritance-and-gift-tax-rates",
+   "jurisdiction": "IM",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "im-pwc-wealth",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "Net wealth/worth tax rates",
+   "url": "https://taxsummaries.pwc.com/quick-charts/net-wealth-worth-tax-rates",
+   "jurisdiction": "IM",
+   "domain": "wealth",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "im-kwc-fees",
+   "authority": "King William's College",
+   "title": "School fees 2026-2027",
+   "url": "https://kwc.im/?p=31",
+   "jurisdiction": "IM",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "im",
+  "name": "Isle of Man",
+  "region": "europe",
+  "referencePlace": "Douglas",
+  "currency": "GBP",
+  "taxYear": {
+   "label": "2026/27 (6 April 2026 to 5 April 2027)",
+   "startMonth": 4
+  },
+  "taxSystem": {
+   "kind": "worldwide",
+   "summary": "Residents pay Manx income tax at up to 21% on worldwide income. There is no capital gains tax, inheritance tax or stamp duty, and a yearly tax cap can be elected.",
+   "sourceIds": [
+    "im-infopack",
+    "im-rates"
+   ],
+   "confidence": "primary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Manx income tax",
+     "allowance": "17000",
+     "allowanceTaper": {
+      "over": "100000",
+      "reductionPerUnit": "0.5"
+     },
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "6500",
+       "rate": "0.1"
+      },
+      {
+       "over": "6500",
+       "upTo": null,
+       "rate": "0.21"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": [
+    {
+     "name": "Manx income tax (jointly assessed)",
+     "allowance": "34000",
+     "allowanceTaper": {
+      "over": "200000",
+      "reductionPerUnit": "0.5"
+     },
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "13000",
+       "rate": "0.1"
+      },
+      {
+       "over": "13000",
+       "upTo": null,
+       "rate": "0.21"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "employmentDeduction": null,
+   "sourceIds": [
+    "im-rates",
+    "im-pn227"
+   ],
+   "confidence": "primary",
+   "note": "Joint assessment is by election and lets a couple share both allowances and bands, so it helps most when one partner earns little. Allowances are reduced in the year of arrival."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "National Insurance main rate",
+     "rate": "0.11",
+     "floor": "9152",
+     "ceiling": "56264"
+    },
+    {
+     "name": "National Insurance upper rate",
+     "rate": "0.01",
+     "floor": "56264",
+     "ceiling": null
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "im-ni",
+    "im-pn227",
+    "im-infopack",
+    "im-kpmg-ties"
+   ],
+   "confidence": "primary",
+   "note": "Weekly thresholds are £176 and £1,082, shown here times 52. KPMG states that contributions are not deductible."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignInterest": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignRent": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "im-infopack",
+    "im-kpmg-ties"
+   ],
+   "confidence": "primary",
+   "note": "Residents are taxed on worldwide income from all sources; the official pages do not list foreign dividends, interest and rent one by one. Gains are untaxed because there is no capital gains tax."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "The Isle of Man has no net wealth tax.",
+   "sourceIds": [
+    "im-pwc-wealth",
+    "im-kpmg-ties"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [
+   {
+    "id": "tax-cap",
+    "name": "Income tax cap election",
+    "years": 5,
+    "eligibility": "Any resident individual or jointly assessed couple whose election is approved. New residents apply within 60 days of becoming resident. Elections last five years, or 10 by choice.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "1",
+    "investment": {
+     "foreignDividends": {
+      "kind": "exempt"
+     },
+     "foreignInterest": {
+      "kind": "exempt"
+     },
+     "foreignRent": {
+      "kind": "exempt"
+     },
+     "foreignShareGains": {
+      "kind": "exempt"
+     }
+    },
+    "annualCharge": "220000",
+    "annualChargePerExtraFamilyMember": "220000",
+    "sourceIds": [
+     "im-gn51",
+     "im-rates",
+     "im-infopack"
+    ],
+    "confidence": "primary",
+    "note": "Modelled as a fixed £220,000 a year that replaces all income tax, because the full cap is payable even when normal tax would be lower. National Insurance still applies. A jointly assessed couple pays £440,000, so a second adult adds £220,000 here. Children add nothing. The cap is worthwhile only at income above roughly £1 million a person."
+   },
+   {
+    "id": "key-employee",
+    "name": "Key employee concession",
+    "years": 3,
+    "eligibility": "A new resident who is essential to setting up or expanding a business on the Island, accepted by the Assessor as creating further employment. Available once.",
+    "openToNewArrivals": true,
+    "employmentFlatRate": null,
+    "employmentExemptShare": "0",
+    "investment": {
+     "foreignDividends": {
+      "kind": "exempt"
+     },
+     "foreignInterest": {
+      "kind": "exempt"
+     },
+     "foreignRent": {
+      "kind": "exempt"
+     },
+     "foreignShareGains": {
+      "kind": "exempt"
+     }
+    },
+    "annualCharge": "0",
+    "annualChargePerExtraFamilyMember": "0",
+    "sourceIds": [
+     "im-pn210"
+    ],
+    "confidence": "primary",
+    "note": "Pay, benefits in kind and Manx rent stay taxable. The concession ends on leaving the business. It is discretionary and not available to ordinary hires."
+   }
+  ],
+  "taxResidence": {
+   "summary": "Residence follows from more than six months on the Island in a tax year, or an average of more than 90 days a year over at least four years. People moving to settle are resident from arrival.",
+   "dayCount": 183,
+   "sourceIds": [
+    "im-kpmg-ties"
+   ],
+   "confidence": "secondary",
+   "note": "The source states more than six months; 183 days is the usual day equivalent and is not a figure on the page."
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "There is no full tax treaty, so Australian domestic withholding rates apply and nothing limits Australian tax on deferred share gains. A tax information exchange agreement and a narrow agreement on pensions, government pay and students are in force.",
+   "sourceIds": [
+    "im-treasury-treaties",
+    "im-agreements",
+    "im-aba",
+    "im-dtr"
+   ],
+   "confidence": "primary",
+   "note": "The Isle of Man gives its own relief for foreign tax, at the lower of the foreign tax and the Manx tax on that income."
+  },
+  "routes": [
+   {
+    "id": "worker-migrant",
+    "name": "Worker Migrant visa",
+    "summary": "Needs a job offer and Confirmation of Employment for a role that local workers cannot fill. It lasts up to three years and can be extended to six in total.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "im-workers",
+     "im-worker-guide",
+     "im-worker-ilr"
+    ],
+    "confidence": "primary",
+    "note": "Rules tightened on 1 June 2026: only higher-skilled roles can bring a partner and children, and changing employer is barred for 12 months. New pay thresholds exist but could not be read, nor could the entry visa fee. No healthcare surcharge is payable."
+   },
+   {
+    "id": "ancestry",
+    "name": "Isle of Man, UK or Channel Islands ancestry",
+    "summary": "For Commonwealth citizens with a qualifying grandparent born in the Isle of Man, UK or Channel Islands.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "discretion",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "im-rules-2026"
+    ],
+    "confidence": "unverified",
+    "note": "The June 2026 rules list this route in their contents, but its text could not be read. Eligibility, work rights, fee and settlement terms are assumed to follow the matching UK route."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 5,
+   "yearsToCitizenshipMin": 6,
+   "yearsToCitizenshipMax": 6,
+   "dualCitizenship": "allowed",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Worker Migrants can apply to settle after five continuous years on the Island. Naturalisation as a British citizen usually needs a further year and costs £1,858.",
+   "sourceIds": [
+    "im-worker-ilr",
+    "im-naturalisation",
+    "im-gb-dual",
+    "im-visa-fees"
+   ],
+   "confidence": "primary",
+   "note": "The settlement guidance dates from February 2025. Whether the Island will follow the UK's move to a 10-year standard was not confirmed. Settlement applications cost £3,226 a person. Spouses of British citizens need not wait the extra year. Military service was not checked."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "No exit charge was found, and there is no capital gains tax to support one. Someone leaving during a tax cap election pays the full cap for that year.",
+   "sourceIds": [
+    "im-infopack",
+    "im-gn51"
+   ],
+   "confidence": "unverified",
+   "note": "No page read states outright that there is no exit tax. The entry is inferred from income tax being the Island's only direct tax."
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "There is no inheritance, estate or gift tax. A small probate fee applies.",
+   "sourceIds": [
+    "im-infopack",
+    "im-pwc-iht",
+    "im-kpmg-ties"
+   ],
+   "confidence": "primary"
+  },
+  "propertyForForeigners": {
+   "summary": "There are no limits on foreign buyers and no stamp duty. Land registration fees apply.",
+   "sourceIds": [
+    "im-locate-home",
+    "im-infopack"
+   ],
+   "confidence": "secondary",
+   "note": "The position on foreign buyers is from the government's relocation agency. Registration fees were not on that page and their amounts were not confirmed."
+  },
+  "education": {
+   "universities": [],
+   "schoolFee": {
+    "school": "King William's College",
+    "low": "26265",
+    "high": "33900",
+    "currency": "GBP",
+    "schoolYear": "2026-2027"
+   },
+   "sourceIds": [
+    "im-kwc-fees"
+   ],
+   "confidence": "primary",
+   "note": "Day fees including VAT for Years 7 to 13. This is an independent school rather than one branded international. No university on the Island was looked for in the QS ranking."
+  },
+  "watchOuts": [
+   "There is no full tax treaty with Australia, so treaty limits on Australian withholding tax do not apply.",
+   "The £220,000 tax cap is payable in full every year of the election, including the part year of arrival.",
+   "Manx income tax applies to foreign interest, dividends and rent even though gains are untaxed.",
+   "A UK home, work or time spent in the UK can also lead to UK tax residence."
+  ],
+  "pendingChanges": [],
+  "notModelled": [
+   "A cap election by only one adult in a couple assessed separately",
+   "Allowance reduction in the arrival year",
+   "Loan interest, pension and nursing relief",
+   "Domestic rates",
+   "Probate and land registration fees",
+   "UK tax for people who also work or live in the UK"
+  ],
+  "coupleFiling": "elective"
+ }
+}

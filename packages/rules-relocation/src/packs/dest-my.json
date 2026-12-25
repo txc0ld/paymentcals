@@ -1,0 +1,552 @@
+{
+ "rulePackId": "dest-my-2026",
+ "jurisdiction": "MY",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "my-lhdn-rates",
+   "authority": "Inland Revenue Board of Malaysia",
+   "title": "Tax rate",
+   "url": "https://www.hasil.gov.my/en/individu/kadar-cukai/",
+   "jurisdiction": "MY",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:20:00+08:00",
+   "notes": "Page shows assessment years 2023 to 2025, last updated 26 June 2026."
+  },
+  {
+   "sourceId": "my-pwc-pit",
+   "authority": "PwC Malaysia",
+   "title": "2026/2027 Malaysian Tax Booklet: Personal income tax",
+   "url": "https://www.pwc.com/my/en/publications/mtb/personal-income-tax.html",
+   "jurisdiction": "MY",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "my-pwc-exempt",
+   "authority": "PwC Malaysia",
+   "title": "Malaysian Tax Booklet: Income exempt from tax",
+   "url": "https://www.pwc.com/my/en/publications/mtb/income-exempt-from-tax.html",
+   "jurisdiction": "MY",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "my-lhdn-foreign",
+   "authority": "Inland Revenue Board of Malaysia",
+   "title": "Guidelines: tax treatment of income received from abroad (amendment)",
+   "url": "https://www.hasil.gov.my/wp-content/uploads/20240620-guidelines-tax-treatment-in-relation-to-income-received-from-abroad-amendment-june-2024.pdf",
+   "jurisdiction": "MY",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:20:00+08:00",
+   "notes": "States the exemption to 31 December 2026. PwC gives the later end date.",
+   "publicationDate": "2024-06-20"
+  },
+  {
+   "sourceId": "my-pwc-budget27",
+   "authority": "PwC Malaysia",
+   "title": "Tax in Motion: Budget 2027 edition",
+   "url": "https://www.pwc.com/my/en/assets/publications/tax-in-motion/2026/pwc-tax-in-motion-budget2027-edition.pdf",
+   "jurisdiction": "MY",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "my-malaymail-bill",
+   "authority": "Malay Mail",
+   "title": "Dewan Rakyat passes Finance Bill 2026",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/01/dewan-rakyat-passes-finance-bill-2026-with-tax-relief-for-msmes/245447",
+   "jurisdiction": "MY",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:20:00+08:00",
+   "notes": "News report, used only for the progress of the Bill.",
+   "publicationDate": "2026-12-01"
+  },
+  {
+   "sourceId": "my-kwsp-foreign",
+   "authority": "Employees Provident Fund",
+   "title": "Contribution for non-Malaysian citizen employees",
+   "url": "https://www.kwsp.gov.my/en/employer/responsibilities/non-malaysian-citizen-employees",
+   "jurisdiction": "MY",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "my-perkeso-24",
+   "authority": "Social Security Organisation (PERKESO)",
+   "title": "FAQ: LINDUNG 24 Jam",
+   "url": "https://www.perkeso.gov.my/images/lindung/lindung-24-jam/130826-FAQ%20_LINDUNG24Jam_EN_version.pdf",
+   "jurisdiction": "MY",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "my-mida-ep",
+   "authority": "Malaysian Investment Development Authority",
+   "title": "Implementation of new expatriate employment policy",
+   "url": "https://www.mida.gov.my/media-release/announcement-implementation-of-new-expatriate-employment-policy/",
+   "jurisdiction": "MY",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "my-motac-mm2h",
+   "authority": "Ministry of Tourism, Arts and Culture",
+   "title": "MM2H programme eligibility conditions as at 22 July 2024",
+   "url": "https://motac.gov.my/images/4_SYARAT-SYARAT_KELAYAKAN_BAHARU_PENYERTAAN_PROGRAM_MM2H_SETAKAT_22_JULAI_2024_-_ENGLISH.pdf",
+   "jurisdiction": "MY",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "The Treasury (Australia)",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "au-ato-my-treaty",
+   "authority": "Australian Taxation Office",
+   "title": "Synthesised text: Australia-Malaysia tax treaty",
+   "url": "https://www.ato.gov.au/law/view/pdf/mli/malaysia_c1.pdf",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "my-deloitte",
+   "authority": "Deloitte",
+   "title": "Malaysia Highlights 2026",
+   "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-malaysiahighlights-2026.pdf",
+   "jurisdiction": "MY",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "my-pwc-cgt",
+   "authority": "PwC Malaysia",
+   "title": "Capital gains tax",
+   "url": "https://www.pwc.com/my/en/issues/capital-gains-tax.html",
+   "jurisdiction": "MY",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "my-pwc-stamp",
+   "authority": "PwC Malaysia",
+   "title": "2026/2027 Malaysian Tax Booklet: Stamp duty",
+   "url": "https://pwc.com/my/en/publications/mtb/stamp-duty.html",
+   "jurisdiction": "MY",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "my-propertyguru",
+   "authority": "PropertyGuru Malaysia",
+   "title": "Malaysia foreign property rules: what it costs buyers",
+   "url": "https://www.propertyguru.com.my/property-guides/malaysia-foreign-property-rules-what-it-costs-buyers-pjx-79683",
+   "jurisdiction": "MY",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T05:30:00+08:00",
+   "notes": "Property portal. Threshold table compiled 5 May 2026 from state data."
+  },
+  {
+   "sourceId": "my-constitution",
+   "authority": "University of Minnesota Human Rights Library",
+   "title": "Constitution of Malaysia",
+   "url": "https://hrlibrary.law.umn.edu/research/malaysia-constitution.pdf",
+   "jurisdiction": "MY",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:30:00+08:00",
+   "notes": "Copy of the constitution, possibly without the latest amendments"
+  },
+  {
+   "sourceId": "my-moha-cit",
+   "authority": "Ministry of Home Affairs",
+   "title": "Citizenship",
+   "url": "https://www.moha.gov.my/utama/index.php/en/component/content/article/326-citizenship?catid=113",
+   "jurisdiction": "MY",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "my-imi-entry",
+   "authority": "Immigration Department of Malaysia",
+   "title": "Entry Permit",
+   "url": "https://www.imi.gov.my/?p=4716",
+   "jurisdiction": "MY",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "my-alice-smith",
+   "authority": "The Alice Smith School",
+   "title": "Tuition and fees 2026-2027",
+   "url": "https://www.alice-smith.edu.my/411/admissions/fees",
+   "jurisdiction": "MY",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  },
+  {
+   "sourceId": "my-eduadvisor",
+   "authority": "EduAdvisor",
+   "title": "QS World University Rankings 2027: Malaysia",
+   "url": "https://eduadvisor.my/articles/qs-world-university-rankings-2027",
+   "jurisdiction": "MY",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T05:30:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "my",
+  "name": "Malaysia",
+  "region": "asia-pacific",
+  "referencePlace": "Kuala Lumpur",
+  "currency": "MYR",
+  "taxYear": {
+   "label": "Year of assessment 2026 (calendar 2026)",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "territorial",
+   "summary": "Malaysian income is taxed. Foreign income brought into Malaysia by a resident individual is exempt until 31 December 2036, subject to conditions.",
+   "sourceIds": [
+    "my-pwc-exempt",
+    "my-lhdn-foreign",
+    "my-deloitte"
+   ],
+   "confidence": "secondary",
+   "note": "The main condition is that the income was subject to tax in the country it came from. The tax authority accepts some cases where no foreign tax was charged. PwC and Deloitte both give the 2036 end date for individuals. The 2024 guideline read still shows 31 December 2026. Income from a partnership business in Malaysia is outside the exemption."
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "National income tax (residents)",
+     "allowance": "13350",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "5000",
+       "rate": "0"
+      },
+      {
+       "over": "5000",
+       "upTo": "20000",
+       "rate": "0.01"
+      },
+      {
+       "over": "20000",
+       "upTo": "35000",
+       "rate": "0.03"
+      },
+      {
+       "over": "35000",
+       "upTo": "50000",
+       "rate": "0.06"
+      },
+      {
+       "over": "50000",
+       "upTo": "70000",
+       "rate": "0.11"
+      },
+      {
+       "over": "70000",
+       "upTo": "100000",
+       "rate": "0.19"
+      },
+      {
+       "over": "100000",
+       "upTo": "400000",
+       "rate": "0.25"
+      },
+      {
+       "over": "400000",
+       "upTo": "600000",
+       "rate": "0.26"
+      },
+      {
+       "over": "600000",
+       "upTo": "2000000",
+       "rate": "0.28"
+      },
+      {
+       "over": "2000000",
+       "upTo": null,
+       "rate": "0.3"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    }
+   ],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "my-lhdn-rates",
+    "my-pwc-pit"
+   ],
+   "confidence": "secondary",
+   "note": "The rates are on the tax authority's page for assessment years 2023 to 2025, and PwC's table shows the same scale for 2026. The allowance adds PwC's figures for self relief of RM9,000, provident fund relief of RM4,000 and social security relief of RM350. The last two are maximums, reached from a salary of about RM200,000 a year. A rebate of RM400 for chargeable income up to RM35,000 is left out."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Employees Provident Fund (foreign employee)",
+     "rate": "0.02",
+     "floor": "0",
+     "ceiling": null
+    },
+    {
+     "name": "Social security: Invalidity Scheme and LINDUNG 24 Jam (foreign employee)",
+     "rate": "0.0125",
+     "floor": "0",
+     "ceiling": "72000"
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "my-kwsp-foreign",
+    "my-perkeso-24"
+   ],
+   "confidence": "primary",
+   "note": "Provident fund contributions for foreign employees began with October 2025 pay, and the page states no wage ceiling. Social security is 0.5% plus 0.75%, on pay up to RM6,000 a month. The 0.75% part began in June 2026. Marked as not deductible because the capped tax relief is already in the income tax allowance. Permanent residents pay 11%."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "exempt"
+   },
+   "foreignInterest": {
+    "kind": "exempt"
+   },
+   "foreignRent": {
+    "kind": "exempt"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "my-pwc-exempt",
+    "my-lhdn-foreign",
+    "my-deloitte",
+    "my-pwc-cgt"
+   ],
+   "confidence": "secondary",
+   "note": "Dividends, interest and rent are exempt until 31 December 2036 if they were subject to tax where they came from. Gains of individuals on shares are not taxed: Deloitte and PwC both say capital gains tax does not apply to individuals. Frequent trading treated as a business was not checked."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "There is no net wealth tax.",
+   "sourceIds": [
+    "my-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [],
+  "taxResidence": {
+   "summary": "A person is generally tax resident after at least 182 days in Malaysia in a calendar year. Other tests link shorter stays to earlier years.",
+   "dayCount": 182,
+   "sourceIds": [
+    "my-pwc-pit"
+   ],
+   "confidence": "secondary"
+  },
+  "treatyWithAustralia": {
+   "status": "in_force",
+   "dividendRate": "0.15",
+   "interestRate": "0.15",
+   "summary": "The treaty limits Australian tax to 15% on unfranked portfolio dividends and 15% on interest. It leaves each country free to tax share gains under its own law, apart from land-rich companies.",
+   "sourceIds": [
+    "au-ato-my-treaty",
+    "au-treasury-treaties"
+   ],
+   "confidence": "primary",
+   "note": "Australia's domestic interest withholding rate of 10% is lower than the 15% cap, so the domestic rate decides the result. The franked dividend exemption in the treaty is for companies holding at least 10%. Article 13(5) preserves each country's capital gains law, so the treaty gives no protection for deferred Australian share gains."
+  },
+  "routes": [
+   {
+    "id": "employment-pass-cat-2",
+    "name": "Employment Pass, Category II",
+    "summary": "A work pass for a job paying RM10,000 to RM19,999 a month. Total time on the pass is limited to 10 years and family can come too.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": {
+     "amount": "120000",
+     "currency": "MYR"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "my-mida-ep"
+    ],
+    "confidence": "primary",
+    "note": "Income is RM10,000 a month times 12. The rules apply to applications from 1 June 2026, and the employer needs a plan to replace the role locally. Category III starts at RM5,000 a month with a 5 year limit. The immigration department accepts permanent residence applications from foreign nationals without family ties, but states no set period for pass holders, and the government fee was not read."
+   },
+   {
+    "id": "employment-pass-cat-1",
+    "name": "Employment Pass, Category I",
+    "summary": "A work pass for a job paying at least RM20,000 a month. Total time on the pass is limited to 10 years, and no replacement plan is needed.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": {
+     "amount": "240000",
+     "currency": "MYR"
+    },
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "my-mida-ep"
+    ],
+    "confidence": "primary",
+    "note": "Income is RM20,000 a month times 12, for applications from 1 June 2026. The immigration department accepts permanent residence applications from foreign nationals without family ties, but states no set period for pass holders, and the government fee was not read."
+   },
+   {
+    "id": "mm2h-silver",
+    "name": "Malaysia My Second Home, Silver",
+    "summary": "A 5 year renewable stay for people aged 25 and over with a US$150,000 fixed deposit. A home worth at least RM600,000 must also be bought.",
+    "localWork": "conditional",
+    "minimumCapital": {
+     "amount": "150000",
+     "currency": "USD"
+    },
+    "governmentFees": {
+     "amount": "1000",
+     "currency": "MYR"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "my-motac-mm2h"
+    ],
+    "confidence": "primary",
+    "note": "Capital shown is the deposit only, and the compulsory home purchase is on top. The Gold tier needs US$500,000 and a RM1 million home for 15 years, and Platinum US$1 million and a RM2 million home for 20 years. Work needs a separate pass on Silver and Gold. The stay is at least 90 days a year, which dependants can meet for people aged 25 to 49. The conditions read are dated 22 July 2024. That the programme does not lead to permanent residence was not confirmed."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": null,
+   "yearsToCitizenshipMin": 10,
+   "yearsToCitizenshipMax": 12,
+   "dualCitizenship": "restricted",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Permanent residence is discretionary and the immigration department publishes no fixed period. Citizenship needs 10 years of residence within the last 12, counted from permanent residence.",
+   "sourceIds": [
+    "my-constitution",
+    "my-moha-cit",
+    "my-imi-entry"
+   ],
+   "confidence": "primary",
+   "note": "Naturalisation needs an adequate knowledge of Malay. The Constitution lets the government remove citizenship from people who voluntarily take or use another country's citizenship. Whether an Australian must formally renounce when naturalising was not read. Military service was not confirmed. The 90 day rule for the MM2H programme is noted on that route."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "There are no exit tax rules.",
+   "sourceIds": [
+    "my-deloitte"
+   ],
+   "confidence": "secondary",
+   "note": "Deloitte states this in its corporate section and does not mention individuals separately."
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "There is no inheritance or estate tax.",
+   "sourceIds": [
+    "my-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "Foreign buyers need state approval and pay 8% stamp duty on homes from 1 January 2026. The minimum price is RM1 million in Kuala Lumpur and up to RM3 million in parts of Penang.",
+   "sourceIds": [
+    "my-pwc-stamp",
+    "my-propertyguru",
+    "my-deloitte",
+    "my-motac-mm2h"
+   ],
+   "confidence": "secondary",
+   "note": "State minimums are from a property portal that cites state data from April 2026. Real property gains tax for permanent residents runs from 30% within three years of purchase to 0% from year six. Non-resident non-citizens pay 30% within five years and 10% after. MM2H has its own purchase minimums."
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "Universiti Malaya",
+     "rank": 56,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "The Alice Smith School, Kuala Lumpur",
+    "low": "112950",
+    "high": "122370",
+    "currency": "MYR",
+    "schoolYear": "2026-2027"
+   },
+   "sourceIds": [
+    "my-alice-smith",
+    "my-eduadvisor"
+   ],
+   "confidence": "secondary",
+   "note": "Fees are the school's own figures for Year 7 to Year 13, before 6% service tax. The rank is from an education website. Ranks of the next public universities were not readable."
+  },
+  "watchOuts": [
+   "Foreign income generally needs to have been subject to tax in its country of origin to be exempt in Malaysia.",
+   "Employment Pass holders face a total limit of 5 or 10 years, depending on salary, from 1 June 2026.",
+   "MM2H needs a home purchase as well as a fixed deposit.",
+   "Permanent residence has no published timeline, and work passes are capped at 5 or 10 years."
+  ],
+  "pendingChanges": [
+   {
+    "change": "Rates fall from 19% to 18% (RM70,001 to RM100,000) and from 25% to 24% (RM100,001 to RM150,000). The 30% rate starts above RM1 million instead of RM2 million, and self relief rises from RM9,000 to RM12,000.",
+    "effective": "Year of assessment 2027",
+    "status": "proposed",
+    "sourceIds": [
+     "my-pwc-budget27",
+     "my-pwc-pit",
+     "my-malaymail-bill"
+    ]
+   },
+   {
+    "change": "The LINDUNG 24 Jam contribution rises from 0.75% to 1%, then to 1.25% from 1 June 2031.",
+    "effective": "1 June 2028",
+    "status": "announced",
+    "sourceIds": [
+     "my-perkeso-24"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Reliefs for a spouse (RM4,000), children, medical, education and insurance costs",
+   "Joint assessment for couples",
+   "Proposed 2027 rate cuts and higher self relief",
+   "2% tax on Malaysian dividends above RM100,000 a year",
+   "15% employment rate for special zones and the Returning Expert Programme",
+   "30% rate for non-residents",
+   "Higher provident fund rates after permanent residence"
+  ],
+  "coupleFiling": "elective"
+ }
+}

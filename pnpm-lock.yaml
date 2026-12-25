@@ -71,6 +71,9 @@ importers:
       '@paymentcalcs/engine-property':
         specifier: workspace:*
         version: link:../../packages/engine-property
+      '@paymentcalcs/engine-relocation':
+        specifier: workspace:*
+        version: link:../../packages/engine-relocation
       '@paymentcalcs/engine-savings':
         specifier: workspace:*
         version: link:../../packages/engine-savings
@@ -83,6 +86,9 @@ importers:
       '@paymentcalcs/rules-au':
         specifier: workspace:*
         version: link:../../packages/rules-au
+      '@paymentcalcs/rules-relocation':
+        specifier: workspace:*
+        version: link:../../packages/rules-relocation
       '@paymentcalcs/scenario-schema':
         specifier: workspace:*
         version: link:../../packages/scenario-schema
@@ -274,6 +280,21 @@ importers:
         specifier: workspace:*
         version: link:../rules-au
 
+  packages/engine-relocation:
+    dependencies:
+      '@paymentcalcs/calculation-core':
+        specifier: workspace:*
+        version: link:../calculation-core
+      '@paymentcalcs/rules-au':
+        specifier: workspace:*
+        version: link:../rules-au
+      '@paymentcalcs/rules-relocation':
+        specifier: workspace:*
+        version: link:../rules-relocation
+      zod:
+        specifier: 4.4.3
+        version: 4.4.3
+
   packages/engine-savings:
     dependencies:
       '@paymentcalcs/calculation-core':
@@ -305,6 +326,18 @@ importers:
         version: 4.4.3
 
   packages/rules-au:
+    dependencies:
+      '@paymentcalcs/calculation-core':
+        specifier: workspace:*
+        version: link:../calculation-core
+      '@paymentcalcs/rule-schema':
+        specifier: workspace:*
+        version: link:../rule-schema
+      zod:
+        specifier: 4.4.3
+        version: 4.4.3
+
+  packages/rules-relocation:
     dependencies:
       '@paymentcalcs/calculation-core':
         specifier: workspace:*

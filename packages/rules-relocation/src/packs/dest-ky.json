@@ -1,0 +1,434 @@
+{
+ "rulePackId": "dest-ky-2026",
+ "jurisdiction": "KY",
+ "subdivision": null,
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "ky-pwc-income",
+   "authority": "PwC",
+   "title": "Cayman Islands: Individual, taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/cayman-islands/individual/taxes-on-personal-income",
+   "jurisdiction": "KY",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:22:00+08:00",
+   "notes": "Last reviewed 29 May 2026."
+  },
+  {
+   "sourceId": "ky-pwc-other",
+   "authority": "PwC",
+   "title": "Cayman Islands: Individual, other taxes",
+   "url": "https://taxsummaries.pwc.com/cayman-islands/individual/other-taxes",
+   "jurisdiction": "KY",
+   "domain": "wealth",
+   "retrievedAt": "2026-12-25T04:22:00+08:00",
+   "notes": "Last reviewed 29 May 2026."
+  },
+  {
+   "sourceId": "ky-deloitte",
+   "authority": "Deloitte",
+   "title": "International Tax: Cayman Islands Highlights 2026",
+   "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-caymanislandshighlights-2026.pdf",
+   "jurisdiction": "KY",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:23:00+08:00"
+  },
+  {
+   "sourceId": "ky-dlp-faq",
+   "authority": "Cayman Islands Department of Labour and Pensions",
+   "title": "Frequently Asked Questions",
+   "url": "https://gov.ky/web/dlp/frequently-asked-questions",
+   "jurisdiction": "KY",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:23:00+08:00"
+  },
+  {
+   "sourceId": "ky-oecd-residency",
+   "authority": "OECD",
+   "title": "Cayman Islands: information on residency for tax purposes",
+   "url": "https://www.oecd.org/tax/automatic-exchange/crs-implementation-and-assistance/tax-residency/Cayman_Tax_Residency.pdf",
+   "jurisdiction": "KY",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:23:00+08:00"
+  },
+  {
+   "sourceId": "ky-reform",
+   "authority": "Cayman Islands Government",
+   "title": "Understanding Immigration Reform",
+   "url": "https://gov.ky/web/mcei/immigrationreform",
+   "jurisdiction": "KY",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:20:00+08:00"
+  },
+  {
+   "sourceId": "ky-conyers-moving",
+   "authority": "Conyers",
+   "title": "Moving to the Cayman Islands",
+   "url": "https://www.conyers.com/wp-content/uploads/2026/09/2026-06-CAY-Moving-to-the-Cayman-Islands-Brochure.pdf",
+   "jurisdiction": "KY",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:23:00+08:00"
+  },
+  {
+   "sourceId": "ky-conyers-reform",
+   "authority": "Conyers",
+   "title": "Cayman immigration reform: what insurance industry employers and employees need to know",
+   "url": "https://www.conyers.com/publications/view/cayman-immigration-reform-what-insurance-industry-employers-and-employees-need-to-know/",
+   "jurisdiction": "KY",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:40:00+08:00"
+  },
+  {
+   "sourceId": "ky-careyolsen",
+   "authority": "Carey Olsen",
+   "title": "Living but not working in the Cayman Islands",
+   "url": "https://www.careyolsen.com/briefing/pdf_generate/1163",
+   "jurisdiction": "KY",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:23:00+08:00",
+   "publicationDate": "2023-10-20"
+  },
+  {
+   "sourceId": "uk-botc",
+   "authority": "UK Home Office",
+   "title": "Naturalisation as a BOTC at discretion",
+   "url": "https://gov.uk/government/publications/naturalisation-as-a-botc-nationality-policy-guidance/naturalisation-as-a-botc-at-discretion-accessible",
+   "jurisdiction": "GB",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:37:00+08:00"
+  },
+  {
+   "sourceId": "uk-ky-profile",
+   "authority": "HM Passport Office",
+   "title": "Cayman Islands: knowledge base profile",
+   "url": "https://www.gov.uk/government/publications/cayman-islands-knowledge-base-profile/cayman-islands-knowledge-base-profile",
+   "jurisdiction": "GB",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:23:00+08:00"
+  },
+  {
+   "sourceId": "ky-stamp-regs",
+   "authority": "Parliament of the Cayman Islands",
+   "title": "Stamp Duty (Rates of Duty) (No. 2) Regulations, 2025",
+   "url": "https://parliament.ky/wp-content/uploads/2025/12/StampDutyRatesofDutyNo2Regulations2025.pdf",
+   "jurisdiction": "KY",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:23:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "Australian Treasury",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:24:00+08:00"
+  },
+  {
+   "sourceId": "au-treasury-tiea",
+   "authority": "Australian Treasury",
+   "title": "Tax information exchange agreements",
+   "url": "https://treasury.gov.au/tax-treaties/tax-information-exchange-agreements",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:22:00+08:00"
+  },
+  {
+   "sourceId": "qs-2027",
+   "authority": "QS Quacquarelli Symonds",
+   "title": "QS World University Rankings 2027",
+   "url": "https://www.topuniversities.com/world-university-rankings?page=-3",
+   "jurisdiction": "GB",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:50:00+08:00",
+   "publicationDate": "2026-06-18",
+   "notes": "The country rows were not readable, so the absence of local universities was not checked against the full table."
+  },
+  {
+   "sourceId": "ky-cis",
+   "authority": "Cayman International School",
+   "title": "Tuition and Fees",
+   "url": "https://www.cis.ky/admissions/tuition-fees",
+   "jurisdiction": "KY",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:55:00+08:00"
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "ky",
+  "name": "Cayman Islands",
+  "region": "americas",
+  "referencePlace": "George Town",
+  "currency": "KYD",
+  "taxYear": {
+   "label": "2026",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "none",
+   "summary": "The Cayman Islands has no income tax, capital gains tax or payroll tax on individuals. Public revenue comes mainly from duties, fees and stamp duty.",
+   "sourceIds": [
+    "ky-pwc-income",
+    "ky-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "incomeTax": {
+   "layers": [],
+   "coupleLayers": null,
+   "employmentDeduction": null,
+   "sourceIds": [
+    "ky-pwc-income",
+    "ky-deloitte"
+   ],
+   "confidence": "secondary",
+   "note": "No personal income tax."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Mandatory pension, employee share",
+     "rate": "0.05",
+     "floor": "0",
+     "ceiling": "87000"
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "ky-dlp-faq"
+   ],
+   "confidence": "primary",
+   "note": "There is no social security tax. This is a compulsory contribution to the employee's own pension plan, on earnings up to CI$87,000. For non-Caymanians it starts after nine months of employment, so the first year is lower than shown."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "exempt"
+   },
+   "foreignInterest": {
+    "kind": "exempt"
+   },
+   "foreignRent": {
+    "kind": "exempt"
+   },
+   "foreignShareGains": {
+    "kind": "exempt"
+   },
+   "sourceIds": [
+    "ky-pwc-income",
+    "ky-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "creditsForeignTax": false,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "There is no wealth tax and no annual property tax.",
+   "sourceIds": [
+    "ky-pwc-other"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [],
+  "taxResidence": {
+   "summary": "Local law has no tax residence test for individuals because there are no direct taxes. Residence for account reporting is worked out under the Common Reporting Standard.",
+   "dayCount": null,
+   "sourceIds": [
+    "ky-oecd-residency"
+   ],
+   "confidence": "secondary",
+   "note": "The page is the jurisdiction's own statement published by the OECD."
+  },
+  "treatyWithAustralia": {
+   "status": "none",
+   "dividendRate": null,
+   "interestRate": null,
+   "summary": "The Cayman Islands is not on the Treasury list of income tax treaties. A tax information exchange agreement has been in force since 14 February 2011, but it does not cap Australian withholding tax or allocate taxing rights over deferred share gains.",
+   "sourceIds": [
+    "au-treasury-treaties",
+    "au-treasury-tiea"
+   ],
+   "confidence": "primary",
+   "note": "The Treasury list shows no last-updated date. The information exchange agreement was signed on 30 March 2010."
+  },
+  "routes": [
+   {
+    "id": "work-permit",
+    "name": "Work permit",
+    "summary": "An employer sponsors the permit, and work permit holders face a nine-year term limit unless they have applied for permanent residence. Bringing one dependant needs gross pay of CI$5,000 a month, plus CI$1,000 a month for each extra dependant.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "conditional",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "ky-reform",
+     "ky-conyers-reform"
+    ],
+    "confidence": "secondary",
+    "note": "The nine-year limit is from Conyers. A spouse and two children imply CI$7,000 a month, or CI$84,000 a year. The annual permit fee depends on the occupation and the schedule was not read. People first granted a permit on or after 1 May 2026 generally stay with the sponsoring employer for two years."
+   },
+   {
+    "id": "residency-certificate-independent-means",
+    "name": "Residency Certificate for Persons of Independent Means",
+    "summary": "A renewable 25-year certificate for people who invest at least CI$1 million, half of it in developed real estate, and have outside income of about CI$120,000 a year. It gives no right to work.",
+    "localWork": "no",
+    "minimumCapital": {
+     "amount": "1000000",
+     "currency": "KYD"
+    },
+    "governmentFees": {
+     "amount": "53500",
+     "currency": "KYD"
+    },
+    "minimumAnnualIncome": {
+     "amount": "120000",
+     "currency": "KYD"
+    },
+    "basis": "investment",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "ky-conyers-moving",
+     "ky-careyolsen"
+    ],
+    "confidence": "secondary",
+    "note": "Conyers (June 2026) gives US dollar amounts: 1.22 million invested, 60,975 on grant, 610 to apply and 3,660 a year per dependant. These were converted at CI$1 = US$1.22 to 1,000,000, 50,000, 500 and 3,000. The fee entered is application, grant and one year for a spouse. A local deposit of about CI$400,000 can replace the income test."
+   },
+   {
+    "id": "permanent-residence-independent-means",
+    "name": "Certificate of Permanent Residence for Persons of Independent Means",
+    "summary": "An investment of at least CI$2 million in developed real estate gives a renewable permanent residence certificate. Work is not included at first, though the certificate can be varied to allow it.",
+    "localWork": "conditional",
+    "minimumCapital": {
+     "amount": "2000000",
+     "currency": "KYD"
+    },
+    "governmentFees": {
+     "amount": "203500",
+     "currency": "KYD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "ky-conyers-moving",
+     "ky-careyolsen"
+    ],
+    "confidence": "secondary",
+    "note": "Converted from US dollar amounts in Conyers (June 2026) at CI$1 = US$1.22: 2.44 million invested, 243,900 on grant, 610 to apply and 3,660 a year per dependant. The 2023 Carey Olsen briefing shows a lower grant fee of CI$100,000. Sufficient financial resources are required without a stated figure."
+   },
+   {
+    "id": "certificate-direct-investment",
+    "name": "Certificate of Direct Investment",
+    "summary": "An investment of at least CI$1 million in a business that employs local staff gives a renewable 25-year certificate with the right to work in that business. At least 90 days a year on the islands are required.",
+    "localWork": "conditional",
+    "minimumCapital": {
+     "amount": "1000000",
+     "currency": "KYD"
+    },
+    "governmentFees": {
+     "amount": "54000",
+     "currency": "KYD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "ky-conyers-moving"
+    ],
+    "confidence": "secondary",
+    "note": "Converted from US dollars at CI$1 = US$1.22: 1.22 million invested, 60,975 on grant, 1,220 to apply and 3,660 a year for a spouse. An annual fee equal to the work permit fee also applies and is not included. The source does not state whether it leads to permanent residence, so the estimate assumes it does not."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": 8,
+   "yearsToCitizenshipMin": 9,
+   "yearsToCitizenshipMax": 20,
+   "dualCitizenship": "allowed",
+   "languageOrCivicsTest": true,
+   "militaryService": null,
+   "daysPerYearToKeepStatus": null,
+   "summary": "People who have lived in Cayman for eight years can apply for permanent residence under a points system. Naturalisation as a British Overseas Territories Citizen can follow about a year later, and the right to be Caymanian now takes 20 years of residence or 10 years after naturalisation.",
+   "sourceIds": [
+    "ky-conyers-reform",
+    "ky-reform",
+    "uk-botc",
+    "uk-ky-profile"
+   ],
+   "confidence": "secondary",
+   "note": "The nine-year figure is derived: eight years plus 12 months without a time limit on stay under the UK guidance. The 20-year figure is for Caymanian status. The language requirement is sufficient English, usually assumed. Processing time is extra. Military service was not checked."
+  },
+  "exitTax": {
+   "applies": false,
+   "summary": "There is no income tax or gains tax, so leaving does not trigger one.",
+   "sourceIds": [
+    "ky-pwc-income"
+   ],
+   "confidence": "secondary",
+   "note": "Inferred from the absence of income and gains taxes."
+  },
+  "estateTax": {
+   "applies": false,
+   "summary": "There are no inheritance, estate or gift taxes.",
+   "sourceIds": [
+    "ky-pwc-other",
+    "ky-deloitte"
+   ],
+   "confidence": "secondary"
+  },
+  "propertyForForeigners": {
+   "summary": "Stamp duty on a purchase is 7.5% below CI$2 million and 10% from CI$2 million, with the higher rate starting on 1 January 2026. There is no annual property tax.",
+   "sourceIds": [
+    "ky-stamp-regs",
+    "ky-pwc-other"
+   ],
+   "confidence": "primary",
+   "note": "The rates were read in the regulations; the absence of property tax is from PwC. Any nationality limits on ownership were not separately checked."
+  },
+  "education": {
+   "universities": [],
+   "schoolFee": {
+    "school": "Cayman International School",
+    "low": "28200",
+    "high": "30700",
+    "currency": "KYD",
+    "schoolYear": "2026-2027"
+   },
+   "sourceIds": [
+    "ky-cis",
+    "qs-2027"
+   ],
+   "confidence": "secondary",
+   "note": "The fee range is for grades 6 to 12 on the school's own page. No Cayman institution was found in the QS 2027 ranking, but the full table was not readable."
+  },
+  "watchOuts": [
+   "Permanent residence depends on a points score, not only on time spent.",
+   "The wait for Caymanian status rose from 15 to 20 years on 1 May 2026.",
+   "Pension savings generally stay in the plan until pension age after a member leaves."
+  ],
+  "pendingChanges": [],
+  "notModelled": [
+   "Compulsory private health insurance and any share deducted from pay",
+   "The nine-month delay before pension contributions start for non-Caymanians",
+   "Import duty built into local prices",
+   "Annual fees after permanent residence is granted"
+  ],
+  "coupleFiling": "elective"
+ }
+}

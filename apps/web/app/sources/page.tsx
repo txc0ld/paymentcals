@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { allAuRulePacks } from "@paymentcalcs/rules-au";
+import { allRulePacks } from "../../lib/all-rule-packs";
 
 export const metadata: Metadata = {
   title: "Sources and Rule Packs",
@@ -30,7 +30,7 @@ export default function SourcesPage() {
       {/* content-start: cells are row-height matched, so without it a short
        * pack's content spreads down the middle of a tall row. */}
       <ul className="rule-grid mt-12 md:grid-cols-2">
-        {allAuRulePacks.map((pack) => (
+        {allRulePacks.map((pack) => (
           <li key={pack.rulePackId} className="grid content-start gap-4 bg-surface p-6 md:p-8">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <span className="font-mono text-[14px] text-ink">{pack.rulePackId}</span>

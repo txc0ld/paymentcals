@@ -1,0 +1,1010 @@
+{
+ "rulePackId": "dest-us-ca-2026",
+ "jurisdiction": "US",
+ "subdivision": "CA",
+ "domain": "relocation-destination",
+ "effectiveFrom": "2026-07-01",
+ "effectiveTo": null,
+ "status": "in_review",
+ "schemaVersion": 1,
+ "rulesVersion": "0.1.0",
+ "sources": [
+  {
+   "sourceId": "irs-2027",
+   "authority": "Internal Revenue Service",
+   "title": "IRS releases tax inflation adjustments for tax year 2027",
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+   "jurisdiction": "US",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "publicationDate": "2026-11-05"
+  },
+  {
+   "sourceId": "irs-rp-26-35",
+   "authority": "Internal Revenue Service",
+   "title": "Revenue Procedure 2026-35 (2027 inflation-adjusted amounts)",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+   "jurisdiction": "US",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-tc751",
+   "authority": "Internal Revenue Service",
+   "title": "Topic no. 751, Social Security and Medicare withholding rates",
+   "url": "https://www.irs.gov/taxtopics/tc751",
+   "jurisdiction": "US",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ssa-cbb",
+   "authority": "Social Security Administration",
+   "title": "Contribution and benefit base",
+   "url": "https://www.ssa.gov/oact/cola/cbb.html",
+   "jurisdiction": "US",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-tc409",
+   "authority": "Internal Revenue Service",
+   "title": "Topic no. 409, Capital gains and losses",
+   "url": "https://www.irs.gov/taxtopics/tc409",
+   "jurisdiction": "US",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-niit",
+   "authority": "Internal Revenue Service",
+   "title": "Questions and answers on the net investment income tax",
+   "url": "https://www.irs.gov/newsroom/questions-and-answers-on-the-net-investment-income-tax",
+   "jurisdiction": "US",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-i8621",
+   "authority": "Internal Revenue Service",
+   "title": "Instructions for Form 8621 (PFIC), Rev. December 2024",
+   "url": "https://www.irs.gov/pub/irs-prior/i8621--2024.pdf",
+   "jurisdiction": "US",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "pwc-us-income",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "United States: Individual, income determination",
+   "url": "https://taxsummaries.pwc.com/united-states/individual/income-determination",
+   "jurisdiction": "US",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "pwc-us-other",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "United States: Individual, other taxes",
+   "url": "https://taxsummaries.pwc.com/united-states/individual/other-taxes",
+   "jurisdiction": "US",
+   "domain": "wealth",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "pwc-us-ftc",
+   "authority": "PwC Worldwide Tax Summaries",
+   "title": "United States: Individual, foreign tax relief and tax treaties",
+   "url": "https://taxsummaries.pwc.com/united-states/individual/foreign-tax-relief-and-tax-treaties",
+   "jurisdiction": "US",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-p519",
+   "authority": "Internal Revenue Service",
+   "title": "Publication 519 (2025), U.S. Tax Guide for Aliens",
+   "url": "https://www.irs.gov/publications/p519",
+   "jurisdiction": "US",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-treaty-1982",
+   "authority": "Internal Revenue Service",
+   "title": "Australia-United States income tax convention (1982)",
+   "url": "https://www.irs.gov/pub/irs-trty/aus.pdf",
+   "jurisdiction": "US",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ust-protocol-2001",
+   "authority": "US Department of the Treasury",
+   "title": "Protocol amending the US-Australia income tax convention (27 September 2001)",
+   "url": "https://home.treasury.gov/system/files/131/Treaty-Australia-Protocol-9-27-2001.pdf",
+   "jurisdiction": "US",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "publicationDate": "2001-09-27"
+  },
+  {
+   "sourceId": "au-treasury-treaties",
+   "authority": "The Treasury (Australia)",
+   "title": "Income tax treaties",
+   "url": "https://treasury.gov.au/tax-treaties/income-tax-treaties",
+   "jurisdiction": "AU",
+   "domain": "treaty",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "fam-402-9",
+   "authority": "US Department of State",
+   "title": "9 FAM 402.9 Treaty traders, investors and specialty occupations (E visas)",
+   "url": "https://fam.state.gov/fam/09FAM/09FAM040209.html",
+   "jurisdiction": "US",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "dos-visa-fees",
+   "authority": "US Department of State",
+   "title": "Fees for visa services",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html",
+   "jurisdiction": "US",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "dos-eb",
+   "authority": "US Department of State",
+   "title": "Employment-based immigrant visas",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/immigrate/employment-based-immigrant-visas.html",
+   "jurisdiction": "US",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "fr-eb5-2027",
+   "authority": "US Citizenship and Immigration Services, Federal Register",
+   "title": "Adjustment of the EB-5 minimum investment amounts",
+   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
+   "jurisdiction": "US",
+   "domain": "immigration",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "publicationDate": "2026-12-28",
+   "notes": "Read before its scheduled publication date."
+  },
+  {
+   "sourceId": "usa-naturalization",
+   "authority": "USA.gov",
+   "title": "Become a U.S. citizen through naturalization",
+   "url": "https://www.usa.gov/naturalization",
+   "jurisdiction": "US",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "uscis-continuous",
+   "authority": "US Citizenship and Immigration Services",
+   "title": "Policy Manual, Volume 12, Part D, Chapter 3: Continuous residence",
+   "url": "https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-3",
+   "jurisdiction": "US",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "dos-dual",
+   "authority": "US Department of State",
+   "title": "Dual nationality",
+   "url": "https://travel.state.gov/content/travel/en/legal/travel-legal-considerations/Relinquishing-US-Nationality/Dual-Nationality.html",
+   "jurisdiction": "US",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "sss-register",
+   "authority": "Selective Service System",
+   "title": "Who needs to register",
+   "url": "https://www.sss.gov/wp-content/uploads/2026/07/WhoNeedstoRegister.Final.pdf",
+   "jurisdiction": "US",
+   "domain": "citizenship",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-i8854",
+   "authority": "Internal Revenue Service",
+   "title": "2026 Instructions for Form 8854 (expatriation)",
+   "url": "https://www.irs.gov/pub/irs-pdf/i8854.pdf",
+   "jurisdiction": "US",
+   "domain": "exit",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-i706",
+   "authority": "Internal Revenue Service",
+   "title": "Instructions for Form 706 (Rev. July 2026)",
+   "url": "https://www.irs.gov/pub/irs-pdf/i706.pdf",
+   "jurisdiction": "US",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-estate-treaties",
+   "authority": "Internal Revenue Service",
+   "title": "Estate and gift tax treaties (international)",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-gift-tax-treaties-international",
+   "jurisdiction": "US",
+   "domain": "estate",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "irs-firpta",
+   "authority": "Internal Revenue Service",
+   "title": "FIRPTA withholding",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/firpta-withholding",
+   "jurisdiction": "US",
+   "domain": "property",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "qs-2027",
+   "authority": "QS Quacquarelli Symonds",
+   "title": "QS World University Rankings 2027",
+   "url": "https://www.topuniversities.com/qs-top-uni-wur?year=2025",
+   "jurisdiction": "US",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ftb-2026-rates",
+   "authority": "California Franchise Tax Board",
+   "title": "Tax News, October 2026: 2026 California tax rates",
+   "url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+   "jurisdiction": "US",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ftb-540es",
+   "authority": "California Franchise Tax Board",
+   "title": "2026 Instructions for Form 540-ES",
+   "url": "https://www.ftb.ca.gov/forms/2026/2026-540-es-instructions.html",
+   "jurisdiction": "US",
+   "domain": "income-tax",
+   "retrievedAt": "2026-12-25T04:45:00+08:00",
+   "notes": "Used for the 1% Behavioral Health Services Tax above US$1 million. Its standard deduction is the 2025 figure."
+  },
+  {
+   "sourceId": "ftb-gains",
+   "authority": "California Franchise Tax Board",
+   "title": "Capital gains and losses",
+   "url": "https://www.ftb.ca.gov/file/personal/income-types/capital-gains-and-losses.html",
+   "jurisdiction": "US",
+   "domain": "investment",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ftb-1031",
+   "authority": "California Franchise Tax Board",
+   "title": "Publication 1031 (2024), Guidelines for determining resident status",
+   "url": "https://www.ftb.ca.gov/forms/2024/2024-1031-publication.pdf",
+   "jurisdiction": "US",
+   "domain": "residence",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "edd-rates",
+   "authority": "California Employment Development Department",
+   "title": "Rates and withholding",
+   "url": "https://edd.ca.gov/en/Payroll_taxes/Rates_and_withholding",
+   "jurisdiction": "US",
+   "domain": "social-contributions",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "lila-fees",
+   "authority": "International School of Los Angeles",
+   "title": "Tuition and financial aid",
+   "url": "https://www.internationalschool.la/?p=162",
+   "jurisdiction": "US",
+   "domain": "education",
+   "retrievedAt": "2026-12-25T04:45:00+08:00"
+  },
+  {
+   "sourceId": "ktvu-prop40",
+   "authority": "KTVU",
+   "title": "Prop. 40, California's 'billionaire tax' fails at the ballot box",
+   "url": "https://www.ktvu.com/news/prop-40-californias-billionaire-tax-fails-ballot-box",
+   "jurisdiction": "US",
+   "domain": "wealth",
+   "retrievedAt": "2026-12-25T05:15:00+08:00",
+   "notes": "News report, used only for the result of the November 2026 vote."
+  }
+ ],
+ "review": {
+  "preparedBy": "build-agent",
+  "approvedBy": null,
+  "approvedAt": null
+ },
+ "verifiedAt": null,
+ "rules": {
+  "code": "us-ca",
+  "name": "United States: California",
+  "region": "americas",
+  "referencePlace": "Los Angeles",
+  "currency": "USD",
+  "taxYear": {
+   "label": "2027 federal; 2026 California schedule (latest published)",
+   "startMonth": 1
+  },
+  "taxSystem": {
+   "kind": "worldwide",
+   "summary": "US tax residents are taxed on worldwide income, including Australian dividends, rent and share gains. California taxes residents on worldwide income as well and has no lower rate for capital gains.",
+   "sourceIds": [
+    "irs-p519",
+    "pwc-us-income",
+    "ftb-2026-rates",
+    "ftb-540es"
+   ],
+   "confidence": "secondary"
+  },
+  "incomeTax": {
+   "layers": [
+    {
+     "name": "Federal income tax 2027 (single or separate standard deduction)",
+     "allowance": "16600",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "12800",
+       "rate": "0.1"
+      },
+      {
+       "over": "12800",
+       "upTo": "52025",
+       "rate": "0.12"
+      },
+      {
+       "over": "52025",
+       "upTo": "109125",
+       "rate": "0.22"
+      },
+      {
+       "over": "109125",
+       "upTo": "208325",
+       "rate": "0.24"
+      },
+      {
+       "over": "208325",
+       "upTo": "264550",
+       "rate": "0.32"
+      },
+      {
+       "over": "264550",
+       "upTo": "661375",
+       "rate": "0.35"
+      },
+      {
+       "over": "661375",
+       "upTo": null,
+       "rate": "0.37"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    },
+    {
+     "name": "California income tax 2026, including 1% Behavioral Health Services Tax above US$1 million",
+     "allowance": "5900",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "11456",
+       "rate": "0.01"
+      },
+      {
+       "over": "11456",
+       "upTo": "27157",
+       "rate": "0.02"
+      },
+      {
+       "over": "27157",
+       "upTo": "42861",
+       "rate": "0.04"
+      },
+      {
+       "over": "42861",
+       "upTo": "59498",
+       "rate": "0.06"
+      },
+      {
+       "over": "59498",
+       "upTo": "75197",
+       "rate": "0.08"
+      },
+      {
+       "over": "75197",
+       "upTo": "384109",
+       "rate": "0.093"
+      },
+      {
+       "over": "384109",
+       "upTo": "460927",
+       "rate": "0.103"
+      },
+      {
+       "over": "460927",
+       "upTo": "768213",
+       "rate": "0.113"
+      },
+      {
+       "over": "768213",
+       "upTo": "1000000",
+       "rate": "0.123"
+      },
+      {
+       "over": "1000000",
+       "upTo": null,
+       "rate": "0.133"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "158"
+    }
+   ],
+   "coupleLayers": [
+    {
+     "name": "Federal income tax 2027, joint return",
+     "allowance": "33200",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "25600",
+       "rate": "0.1"
+      },
+      {
+       "over": "25600",
+       "upTo": "104050",
+       "rate": "0.12"
+      },
+      {
+       "over": "104050",
+       "upTo": "218250",
+       "rate": "0.22"
+      },
+      {
+       "over": "218250",
+       "upTo": "416650",
+       "rate": "0.24"
+      },
+      {
+       "over": "416650",
+       "upTo": "529100",
+       "rate": "0.32"
+      },
+      {
+       "over": "529100",
+       "upTo": "793650",
+       "rate": "0.35"
+      },
+      {
+       "over": "793650",
+       "upTo": null,
+       "rate": "0.37"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "0"
+    },
+    {
+     "name": "California income tax 2026, joint return",
+     "allowance": "11800",
+     "allowanceTaper": null,
+     "brackets": [
+      {
+       "over": "0",
+       "upTo": "22912",
+       "rate": "0.01"
+      },
+      {
+       "over": "22912",
+       "upTo": "54314",
+       "rate": "0.02"
+      },
+      {
+       "over": "54314",
+       "upTo": "85722",
+       "rate": "0.04"
+      },
+      {
+       "over": "85722",
+       "upTo": "118996",
+       "rate": "0.06"
+      },
+      {
+       "over": "118996",
+       "upTo": "150394",
+       "rate": "0.08"
+      },
+      {
+       "over": "150394",
+       "upTo": "768218",
+       "rate": "0.093"
+      },
+      {
+       "over": "768218",
+       "upTo": "921854",
+       "rate": "0.103"
+      },
+      {
+       "over": "921854",
+       "upTo": "1000000",
+       "rate": "0.113"
+      },
+      {
+       "over": "1000000",
+       "upTo": "1536426",
+       "rate": "0.123"
+      },
+      {
+       "over": "1536426",
+       "upTo": null,
+       "rate": "0.133"
+      }
+     ],
+     "multiplier": "1",
+     "credit": "316"
+    }
+   ],
+   "employmentDeduction": null,
+   "sourceIds": [
+    "irs-2027",
+    "irs-rp-26-35",
+    "ftb-2026-rates",
+    "ftb-540es"
+   ],
+   "confidence": "primary",
+   "note": "Federal figures are for 2027. California indexes its brackets each year and the 2027 schedule is not published, so 2026 figures are used. The credit is the personal exemption credit (US$158 each), which phases out at higher incomes; the phase-out is not modelled."
+  },
+  "socialContributions": {
+   "items": [
+    {
+     "name": "Social Security (OASDI) 2027",
+     "rate": "0.062",
+     "floor": "0",
+     "ceiling": "192300"
+    },
+    {
+     "name": "Medicare",
+     "rate": "0.0145",
+     "floor": "0",
+     "ceiling": null
+    },
+    {
+     "name": "Additional Medicare Tax (single threshold)",
+     "rate": "0.009",
+     "floor": "200000",
+     "ceiling": null
+    },
+    {
+     "name": "California State Disability Insurance 2027",
+     "rate": "0.014",
+     "floor": "0",
+     "ceiling": null
+    }
+   ],
+   "deductibleFromIncomeTax": false,
+   "sourceIds": [
+    "irs-tc751",
+    "ssa-cbb",
+    "edd-rates"
+   ],
+   "confidence": "primary",
+   "note": "Additional Medicare Tax applies above US$200,000 for a single filer and US$250,000 of combined wages on a joint return (US$125,000 filing separately). The single threshold is entered here, so a joint-filing couple with one salary above US$200,000 is overstated by up to US$450. California SDI is 1.4% of all wages in 2027, up from 1.3%, with no wage limit."
+  },
+  "investment": {
+   "foreignDividends": {
+    "kind": "schedule",
+    "brackets": [
+     {
+      "over": "0",
+      "upTo": "756",
+      "rate": "0.01"
+     },
+     {
+      "over": "756",
+      "upTo": "16457",
+      "rate": "0.02"
+     },
+     {
+      "over": "16457",
+      "upTo": "32161",
+      "rate": "0.04"
+     },
+     {
+      "over": "32161",
+      "upTo": "48798",
+      "rate": "0.06"
+     },
+     {
+      "over": "48798",
+      "upTo": "51050",
+      "rate": "0.08"
+     },
+     {
+      "over": "51050",
+      "upTo": "64497",
+      "rate": "0.23"
+     },
+     {
+      "over": "64497",
+      "upTo": "183400",
+      "rate": "0.243"
+     },
+     {
+      "over": "183400",
+      "upTo": "373409",
+      "rate": "0.281"
+     },
+     {
+      "over": "373409",
+      "upTo": "450227",
+      "rate": "0.291"
+     },
+     {
+      "over": "450227",
+      "upTo": "563200",
+      "rate": "0.301"
+     },
+     {
+      "over": "563200",
+      "upTo": "757513",
+      "rate": "0.351"
+     },
+     {
+      "over": "757513",
+      "upTo": "989300",
+      "rate": "0.361"
+     },
+     {
+      "over": "989300",
+      "upTo": null,
+      "rate": "0.371"
+     }
+    ],
+    "stackedOnOrdinary": true,
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignInterest": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignRent": {
+    "kind": "ordinary",
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "foreignShareGains": {
+    "kind": "schedule",
+    "brackets": [
+     {
+      "over": "0",
+      "upTo": "756",
+      "rate": "0.01"
+     },
+     {
+      "over": "756",
+      "upTo": "16457",
+      "rate": "0.02"
+     },
+     {
+      "over": "16457",
+      "upTo": "32161",
+      "rate": "0.04"
+     },
+     {
+      "over": "32161",
+      "upTo": "48798",
+      "rate": "0.06"
+     },
+     {
+      "over": "48798",
+      "upTo": "51050",
+      "rate": "0.08"
+     },
+     {
+      "over": "51050",
+      "upTo": "64497",
+      "rate": "0.23"
+     },
+     {
+      "over": "64497",
+      "upTo": "183400",
+      "rate": "0.243"
+     },
+     {
+      "over": "183400",
+      "upTo": "373409",
+      "rate": "0.281"
+     },
+     {
+      "over": "373409",
+      "upTo": "450227",
+      "rate": "0.291"
+     },
+     {
+      "over": "450227",
+      "upTo": "563200",
+      "rate": "0.301"
+     },
+     {
+      "over": "563200",
+      "upTo": "757513",
+      "rate": "0.351"
+     },
+     {
+      "over": "757513",
+      "upTo": "989300",
+      "rate": "0.361"
+     },
+     {
+      "over": "989300",
+      "upTo": null,
+      "rate": "0.371"
+     }
+    ],
+    "stackedOnOrdinary": true,
+    "includedShare": "1",
+    "annualExempt": "0"
+   },
+   "sourceIds": [
+    "irs-rp-26-35",
+    "irs-tc409",
+    "irs-niit",
+    "irs-i8621",
+    "pwc-us-income",
+    "pwc-us-ftc",
+    "ftb-gains",
+    "ftb-2026-rates"
+   ],
+   "confidence": "secondary",
+   "note": "Dividends and long-term gains use one schedule of 0%, 15% and 20%. The 3.8% net investment income tax is built into the brackets from US$183,400 of federal taxable income (US$200,000 of income less the standard deduction). Joint-return thresholds are US$102,100 and US$633,600, with the 3.8% tax from US$250,000 of income; the brackets here are for a single filer. Dividends qualify for these rates only if the payer is a qualified foreign corporation and not a PFIC, and holding periods are met; the detailed definition was not confirmed on an IRS page. California tax is added into the same brackets because the state taxes dividends and gains at ordinary rates; state thresholds are shifted by US$10,700 for the smaller state standard deduction, so each rate shown is federal plus California. Credits for Australian tax reduce only the federal part."
+  },
+  "creditsForeignTax": true,
+  "wealthTax": {
+   "brackets": [],
+   "allowancePerPerson": "0",
+   "summary": "There is no federal net wealth tax. California voters rejected a one-off tax on billionaires (Proposition 40) in November 2026.",
+   "sourceIds": [
+    "pwc-us-other",
+    "ktvu-prop40"
+   ],
+   "confidence": "secondary"
+  },
+  "regimes": [],
+  "taxResidence": {
+   "summary": "Federal tax residence starts with a green card, or with at least 31 days in the year and 183 weighted days: all days this year, one third of last year's and one sixth of the year before. California treats a person as resident when present for other than a temporary or transitory purpose, and presumes it after more than nine months in a year.",
+   "dayCount": 183,
+   "sourceIds": [
+    "irs-p519",
+    "ftb-1031"
+   ],
+   "confidence": "primary"
+  },
+  "treatyWithAustralia": {
+   "status": "in_force",
+   "dividendRate": "0.15",
+   "interestRate": "0.1",
+   "summary": "Australian tax on portfolio dividends is capped at 15% and on interest at 10%. Under Article 13(6), added by the 2001 protocol, a person who elects to defer Australian tax on leaving is taxable on the later sale only in the US while resident there; under Article 13(5), a person taxed on a deemed sale at departure may elect to be treated for US tax as having sold and rebought the asset at that time.",
+   "sourceIds": [
+    "au-treasury-treaties",
+    "irs-treaty-1982",
+    "ust-protocol-2001"
+   ],
+   "confidence": "primary",
+   "note": "The treaty covers federal tax. States may not follow it. The convention's saving clause lets the US tax its citizens as if the treaty did not exist, with listed exceptions."
+  },
+  "routes": [
+   {
+    "id": "e-3",
+    "name": "E-3 specialty occupation visa",
+    "summary": "Australian citizens only, with a US job offer that needs at least a relevant bachelor's degree. Stays are granted for up to two years at a time and can be renewed; a spouse can work in any job.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "630",
+     "currency": "USD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "fam-402-9",
+     "dos-visa-fees"
+    ],
+    "confidence": "primary",
+    "note": "Fee is US$315 each for the main applicant and spouse; children pay the same. Any visa issuance fee and the start date of the US$250 visa integrity fee were not confirmed. The annual cap is 10,500 first-time principal applicants. The employer must pay at least the prevailing wage."
+   },
+   {
+    "id": "employer-green-card",
+    "name": "Employer-sponsored green card (EB-2 or EB-3)",
+    "summary": "Permanent residence through a US employer, usually after a labour market certification and an approved petition. Spouse and unmarried children under 21 can be included.",
+    "localWork": "yes",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "690",
+     "currency": "USD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "job",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "dos-eb",
+     "dos-visa-fees"
+    ],
+    "confidence": "primary",
+    "note": "Fee is the US$345 immigrant visa application fee for two people. The employer's petition, the immigrant fee charged by USCIS and medical costs are not included. Waiting times depend on the monthly Visa Bulletin."
+   },
+   {
+    "id": "e-2",
+    "name": "E-2 treaty investor visa",
+    "summary": "For Australian citizens who invest a substantial amount in a US business they direct. It is temporary and tied to that business.",
+    "localWork": "conditional",
+    "minimumCapital": null,
+    "governmentFees": {
+     "amount": "630",
+     "currency": "USD"
+    },
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "no",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "fam-402-9",
+     "dos-visa-fees"
+    ],
+    "confidence": "primary",
+    "note": "No minimum dollar amount was found in the guidance read. Any visa issuance fee set by country was not confirmed."
+   },
+   {
+    "id": "eb-5",
+    "name": "EB-5 investor green card",
+    "summary": "Permanent residence for an investment of at least US$937,500 in a targeted area or infrastructure project, or US$1,250,000 elsewhere, for petitions filed from 1 January 2027.",
+    "localWork": "yes",
+    "minimumCapital": {
+     "amount": "937500",
+     "currency": "USD"
+    },
+    "governmentFees": null,
+    "minimumAnnualIncome": null,
+    "basis": "investment",
+    "leadsToPermanentResidence": "yes",
+    "openToNewApplicants": true,
+    "sourceIds": [
+     "fr-eb5-2027"
+    ],
+    "confidence": "primary",
+    "note": "Petition fees were not confirmed and are left blank."
+   }
+  ],
+  "settlement": {
+   "yearsToPermanentResidence": null,
+   "yearsToCitizenshipMin": 5,
+   "yearsToCitizenshipMax": null,
+   "dualCitizenship": "allowed",
+   "languageOrCivicsTest": true,
+   "militaryService": false,
+   "daysPerYearToKeepStatus": null,
+   "summary": "Citizenship generally needs five years as a green card holder (three if married to a US citizen), plus English and civics tests. Time on an E-3 visa does not count, and an absence of a year or more breaks the five-year period.",
+   "sourceIds": [
+    "usa-naturalization",
+    "uscis-continuous",
+    "dos-dual",
+    "sss-register"
+   ],
+   "confidence": "primary",
+   "note": "Years are counted from the green card, not from arrival. Male green card holders aged 18 to 25 must register with Selective Service; registration is recorded here as not being military service. Temporary visa holders are exempt. A separate rule on absences that can end green card status was not confirmed."
+  },
+  "exitTax": {
+   "applies": true,
+   "summary": "Citizens, and green card holders in at least 8 of the last 15 tax years, can face tax on unrealised gains when they give up that status. It applies if net worth is US$2 million or more, average income tax for five years is above US$218,000 (2027), or tax compliance can't be certified; the first US$940,000 of gain is excluded for 2027.",
+   "sourceIds": [
+    "irs-i8854",
+    "irs-rp-26-35"
+   ],
+   "confidence": "primary"
+  },
+  "estateTax": {
+   "applies": true,
+   "summary": "People domiciled in the US are covered on worldwide assets, with federal rates up to 40% above an exclusion of US$15.48 million per person for deaths in 2027. Australia and the US have a separate estate and gift tax treaty.",
+   "sourceIds": [
+    "irs-i706",
+    "irs-rp-26-35",
+    "irs-estate-treaties",
+    "pwc-us-other"
+   ],
+   "confidence": "secondary",
+   "note": "The exclusion and domicile test were read on IRS pages; worldwide scope on the PwC summary. Transfers to a spouse who is not a US citizen have special limits."
+  },
+  "propertyForForeigners": {
+   "summary": "Non-citizens can own homes in California on the federal rules described here. A buyer generally withholds 15% of the sale price when a foreign person (a non-resident for tax) sells US real estate.",
+   "sourceIds": [
+    "irs-firpta"
+   ],
+   "confidence": "primary"
+  },
+  "education": {
+   "universities": [
+    {
+     "name": "Stanford University",
+     "rank": 2,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "California Institute of Technology",
+     "rank": 7,
+     "ranking": "QS World University Rankings 2027"
+    },
+    {
+     "name": "University of California, Berkeley",
+     "rank": 20,
+     "ranking": "QS World University Rankings 2027"
+    }
+   ],
+   "schoolFee": {
+    "school": "International School of Los Angeles",
+    "low": "30375",
+    "high": "33160",
+    "currency": "USD",
+    "schoolYear": "2026-27"
+   },
+   "sourceIds": [
+    "qs-2027",
+    "lila-fees"
+   ],
+   "confidence": "secondary",
+   "note": "Ranks come from the publisher's own list; tuition from the school's own page. University rank excludes ties marked with an equals sign."
+  },
+  "watchOuts": [
+   "Australian ETFs, managed funds and many listed investment companies can be passive foreign investment companies (PFICs). Gains and larger distributions can be taxed at the top federal rate plus an interest charge, which this estimate does not include.",
+   "US tax on a share sale is normally worked out from original cost, so growth from before the move can be taxed unless the treaty election for a deemed sale applies.",
+   "The 3.8% net investment income tax can't be reduced by credits for Australian tax.",
+   "How the US taxes an Australian super balance, contributions and earnings is not covered by this estimate.",
+   "In the year of arrival a person is often a dual-status taxpayer, with limits on the standard deduction and joint returns.",
+   "California does not necessarily follow federal tax treaties, and the estimate allows no state credit for Australian tax."
+  ],
+  "pendingChanges": [
+   {
+    "change": "California's indexed 2027 brackets, standard deduction and exemption credit replace the 2026 figures used here once published.",
+    "effective": "Tax year 2027",
+    "status": "announced",
+    "sourceIds": [
+     "ftb-2026-rates"
+    ]
+   }
+  ],
+  "notModelled": [
+   "Itemised deductions, including state and local tax",
+   "Child and dependant credits, which depend on Social Security numbers",
+   "Net investment income tax on interest and rent",
+   "PFIC tax and interest charges",
+   "Alternative minimum tax",
+   "Limits on the foreign tax credit",
+   "Health insurance premiums, which are paid privately or through an employer",
+   "Married filing separately thresholds, which are lower for some rules",
+   "Phase-out of the California exemption credit",
+   "California dependent credit",
+   "Annual local property tax and home insurance",
+   "Joint-return thresholds in the combined dividend and gains schedule"
+  ],
+  "coupleFiling": "elective"
+ }
+}
