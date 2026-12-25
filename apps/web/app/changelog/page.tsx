@@ -4,7 +4,8 @@ import { allAuRulePacks } from "@paymentcalcs/rules-au";
 
 export const metadata: Metadata = {
   title: "Changelog",
-  description: "Calculation and rule-pack changes on PaymentCalcs, in the open.",
+  description:
+    "Every change to PaymentCalcs calculators, engines and rule packs, dated and in the open: new calculators, rule-pack activations and corrections.",
   alternates: { canonical: "/changelog" },
 };
 
@@ -17,6 +18,15 @@ const REVIEW_PACKS = allAuRulePacks.length - ACTIVE_PACKS;
  * packs at build time so they never drift from the code.
  */
 const ENTRIES = [
+  {
+    date: "2026-12-25",
+    title: "Worked figures on every calculator",
+    items: [
+      "Every calculator page now carries a table of results for common inputs: take-home pay by salary, tax brackets, HECS and HELP repayments by income, stamp duty by state, mortgage repayments by loan size, contractor day rates and more. The tables run on the same engines and verified rule packs as the calculators, and state their assumptions and sources.",
+      "The homepage, footer and sources page link straight to the calculators, and each page shows the date it was last updated.",
+      "Page titles and descriptions shortened to fit search results. Structured data now describes each calculator as a web application and each methodology page as an article.",
+    ],
+  },
   {
     date: "2026-09-05",
     title: "Search and answer-engine pass",

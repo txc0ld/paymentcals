@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { CategoryDirectory } from "../../../components/calculator-directory";
 
 export const metadata: Metadata = {
-  title: "Mortgage and Property Calculators Australia: Repayments, Duty",
-  description: "Mortgage repayments, simulation, offsets, refinance, stamp duty and buying-cost calculators on a reconciled scheduled ledger.",
+  title: { absolute: "Mortgage and Property Calculators Australia: Stamp Duty, LVR" },
+  description:
+    "Calculators for mortgage repayments, offsets, extra repayments, refinancing, stamp duty in every state, LVR, deposits and the full cost of buying a home.",
   alternates: { canonical: "/au/property-mortgage" },
 };
 

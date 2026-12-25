@@ -49,7 +49,7 @@ test.describe("mobile (iPhone 13 viewport)", () => {
     await page.getByLabel("Unit amount for line 1").fill("99.95");
     await expect(page.getByRole("status").filter({ hasText: "$109.95" })).toBeVisible();
     await page.getByRole("tab", { name: "Breakdown" }).click();
-    await expect(page.getByRole("table")).toBeVisible();
+    await expect(page.getByRole("tabpanel").getByRole("table")).toBeVisible();
     const overflow = await page.evaluate(
       () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
     );

@@ -32,7 +32,7 @@ test.describe("mortgage routes (scheduled ledger)", () => {
     await page.getByLabel("Loan amount").fill("500000");
     await page.getByLabel("Interest rate % p.a.").fill("6");
     await page.getByLabel("Extra repayment (per repayment period)").fill("500");
-    await expect(page.getByText("Time saved", { exact: true })).toBeVisible();
+    await expect(page.getByRole("region", { name: "Results" }).getByText("Time saved", { exact: true })).toBeVisible();
     await expect(page.getByRole("status").filter({ hasText: "$" })).toBeVisible();
   });
 

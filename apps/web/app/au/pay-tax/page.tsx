@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { CategoryDirectory } from "../../../components/calculator-directory";
 
 export const metadata: Metadata = {
-  title: "Pay and Tax Calculators Australia: Take-Home, PAYG, HECS",
+  title: { absolute: "Pay and Tax Calculators Australia: Take-Home, PAYG, HECS" },
   description: "Australian pay, tax, withholding and study-loan calculators with full working, official-source rule packs and separated liability vs withholding.",
   alternates: { canonical: "/au/pay-tax" },
 };

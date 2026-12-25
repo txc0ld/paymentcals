@@ -26,8 +26,8 @@ describe("calculator registry", () => {
   it("every entry carries a disclosure set and SEO metadata", () => {
     for (const entry of calculatorRegistry) {
       expect(entry.disclosureSet.length).toBeGreaterThan(0);
-      expect(entry.seo.title.length).toBeLessThanOrEqual(70);
-      expect(entry.seo.description.length).toBeLessThanOrEqual(165);
+      expect(entry.seo.title.length).toBeLessThanOrEqual(60);
+      expect(entry.seo.description.length).toBeLessThanOrEqual(160);
     }
   });
 });

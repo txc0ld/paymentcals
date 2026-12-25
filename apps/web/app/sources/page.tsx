@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { calculatorRegistry, routePath } from "@paymentcalcs/calculator-registry";
 import { allAuRulePacks } from "@paymentcalcs/rules-au";
 
 export const metadata: Metadata = {
@@ -7,6 +9,26 @@ export const metadata: Metadata = {
     "Every statutory value on PaymentCalcs traces to a versioned rule pack citing an official source, with retrieval dates and verification status shown here.",
   alternates: { canonical: "/sources" },
 };
+
+/** Calculators that read a pack, so a source leads on to the figures built from it. */
+function UsedBy({ domain }: { domain: string }) {
+  const entries = calculatorRegistry.filter((entry) => entry.rulePackDependencies.includes(domain));
+  if (entries.length === 0) return null;
+  return (
+    <p className="flex flex-wrap items-center gap-x-4 text-[12px] text-ink-3">
+      Used by
+      {entries.map((entry) => (
+        <Link
+          key={entry.id}
+          href={routePath(entry)}
+          className="inline-flex min-h-11 items-center underline decoration-hairline-strong underline-offset-4 hover:decoration-current focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus"
+        >
+          {entry.displayName}
+        </Link>
+      ))}
+    </p>
+  );
+}
 
 export default function SourcesPage() {
   return (
@@ -58,6 +80,7 @@ export default function SourcesPage() {
                 </li>
               ))}
             </ul>
+            <UsedBy domain={pack.domain} />
           </li>
         ))}
       </ul>

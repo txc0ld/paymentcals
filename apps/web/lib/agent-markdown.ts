@@ -7,6 +7,7 @@ import { categoryHubByPath, CATEGORY_HUBS } from "./category-hubs";
 import { relatedCalculators } from "./related-calculators";
 import { CONTENT_PAGES, type ContentPage } from "./site-content";
 import { SITE_NAME, SITE_URL } from "./site";
+import { workedFigures, type WorkedTable } from "./worked-figures";
 
 /**
  * Markdown representations of the site's pages, served via Accept
@@ -92,17 +93,38 @@ function absoluteLinks(markdown: string): string {
   return markdown.replaceAll("](/", `](${SITE_URL}/`);
 }
 
-function calculatorMarkdown(entry: RegistryEntry): string[] {
+function workedTableMarkdown(table: WorkedTable): string[] {
+  const line = (cells: string[]) => `| ${cells.join(" | ")} |`;
+  return [
+    `## ${table.heading}`,
+    "",
+    table.answer,
+    "",
+    line(table.columns),
+    line(table.columns.map(() => "---")),
+    ...table.rows.map(line),
+    "",
+    table.basis,
+    ...(table.sources.length > 0
+      ? ["", `Sources: ${table.sources.map((source) => `[${source.authority}, ${source.title}](${source.url})`).join("; ")}`]
+      : []),
+    "",
+  ];
+}
+
+async function calculatorMarkdown(entry: RegistryEntry): Promise<string[]> {
   const notes = engineNotesFor(entry);
   const packs = allAuRulePacks.filter((pack) => entry.rulePackDependencies.includes(pack.domain));
   const latestRetrieval = latestRuleRetrievalDate(entry.id);
   const faqs = calculatorFaqs(entry.id);
+  const tables = await workedFigures(entry.id);
   return [
     ...heading(`${entry.displayName} · ${SITE_NAME}`),
     entry.seo.description,
     "",
     `This is an interactive calculator; open it at ${SITE_URL}${routePath(entry)} to enter inputs. ${NOT_ADVICE}`,
     "",
+    ...tables.flatMap(workedTableMarkdown),
     "## How it calculates",
     "",
     ...notes.map(({ engineId, note }) => `- ${engineId} ${note.name}: ${note.method}`),
@@ -226,7 +248,7 @@ export function notFoundMarkdown(path: string): string {
 }
 
 /** Markdown body for a path, or null when the path has no page. */
-export function renderMarkdownForPath(rawPath: string): string | null {
+export async function renderMarkdownForPath(rawPath: string): Promise<string | null> {
   const path = rawPath !== "/" && rawPath.endsWith("/") ? rawPath.slice(0, -1) : rawPath;
 
   let lines: string[] | null = null;
@@ -244,7 +266,7 @@ export function renderMarkdownForPath(rawPath: string): string | null {
       if (entry) lines = methodologyMarkdown(entry);
     } else {
       const entry = calculatorRegistry.find((candidate) => routePath(candidate) === path);
-      if (entry) lines = calculatorMarkdown(entry);
+      if (entry) lines = await calculatorMarkdown(entry);
     }
   }
 

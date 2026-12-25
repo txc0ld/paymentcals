@@ -4,7 +4,7 @@ import { calculatorRegistry } from "@paymentcalcs/calculator-registry";
 import { CalculatorGrid, CATEGORY_LABELS } from "../../components/calculator-directory";
 
 export const metadata: Metadata = {
-  title: "All Calculators",
+  title: "All Australian Financial Calculators",
   description:
     "Every PaymentCalcs calculator: pay, tax, mortgage, property, loans, savings and business, each showing its working, assumptions and sources.",
   alternates: { canonical: "/calculators" },
@@ -84,6 +84,24 @@ export default function Page() {
           );
         })}
       </div>
+
+      <section aria-labelledby="methodology-heading" className="mt-20">
+        <h2
+          id="methodology-heading"
+          className="mb-6 border-b border-hairline pb-5 text-2xl font-bold tracking-[var(--pc-tracking-tight)] text-ink md:text-3xl"
+        >
+          How each calculator works
+        </h2>
+        <ul className="grid gap-x-10 text-[14px] text-ink-2 sm:grid-cols-2 lg:grid-cols-3">
+          {calculatorRegistry.map((entry) => (
+            <li key={entry.id}>
+              <Link href={`/methodology/${entry.slug}`} className="inline-flex min-h-11 items-center underline decoration-hairline-strong underline-offset-4 hover:decoration-current focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                {entry.displayName} methodology
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
     </section>
   );
 }

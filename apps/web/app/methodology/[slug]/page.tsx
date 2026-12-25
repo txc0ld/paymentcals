@@ -6,7 +6,7 @@ import { allAuRulePacks } from "@paymentcalcs/rules-au";
 import { MethodologyStructuredData } from "../../../components/structured-data";
 import { socialCard } from "../../../lib/calculator-metadata";
 import { calculatorEngineNote } from "../../../lib/engine-notes";
-import { latestRuleRetrievalDate } from "../../../lib/rule-freshness";
+import { latestRuleRetrievalDate, pageUpdatedAt } from "../../../lib/rule-freshness";
 
 /** §24 / §13.29: one methodology page per calculator, from the registry. */
 
@@ -21,11 +21,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   // Distinct from the calculator page's title and description on purpose:
   // the two pages target different intents (use the tool vs. audit the method)
   // and must not compete for the same head term.
+  const title = `How the ${entry.displayName} Works`;
   return {
-    title: `How the ${entry.displayName} Works: Method and Sources`,
-    description: `The engines, formulas, rule packs, official sources and verification tests behind the PaymentCalcs ${entry.displayName}. Read this to check how each figure is produced.`,
+    title: { absolute: title },
+    description: `The formulas, rule packs, official sources and tests behind the PaymentCalcs ${entry.displayName}, set out so each figure can be checked.`,
     alternates: { canonical: `/methodology/${slug}` },
-    openGraph: socialCard(`/methodology/${slug}`, `How the ${entry.displayName} Works: Method and Sources`, `Engines, formulas, rule packs, official sources and verification behind the ${entry.displayName}.`, entry.id),
+    openGraph: socialCard(`/methodology/${slug}`, title, `Engines, formulas, rule packs, official sources and verification behind the ${entry.displayName}.`, entry.id),
   };
 }
 
@@ -36,12 +37,13 @@ export default async function MethodologyPage({ params }: { params: Promise<{ sl
 
   const packs = allAuRulePacks.filter((pack) => entry.rulePackDependencies.includes(pack.domain));
   const latest = latestRuleRetrievalDate(entry.id);
+  const updated = pageUpdatedAt(entry.id);
 
   return (
     <article className="mx-auto w-full max-w-[100rem] px-4 py-16 md:px-8 md:py-24">
       <MethodologyStructuredData id={entry.id} />
       <p className="mb-4 font-mono text-[10px] uppercase tracking-[0.2em] text-ink-3">
-        Methodology · {entry.id}
+        Methodology · {entry.id} · Updated <time dateTime={updated}>{updated}</time>
       </p>
       <h1 className="max-w-[18ch] text-balance text-[length:var(--pc-text-h2)] font-bold leading-[0.98] tracking-[var(--pc-tracking-tight)] text-ink">
         How the {entry.displayName} works

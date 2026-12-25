@@ -102,9 +102,9 @@ const breadthEntries: RegistryEntry[] = [
     category: "savings-investing",
     scope: "global",
     engines: ["E14"],
-    title: "Compound Interest Calculator Australia: Savings Growth by Year",
+    title: "Compound Interest Calculator Australia: Growth by Year",
     description:
-      "Savings calculator: project how a balance grows with compound interest and regular deposits, with the year-by-year breakdown, exact formula and editable assumptions.",
+      "Savings calculator: see how a balance grows with compound interest and regular deposits, year by year, with the exact formula and editable assumptions.",
   }),
   simpleEntry({
     id: "GL-SAVE-003",
@@ -125,7 +125,7 @@ const breadthEntries: RegistryEntry[] = [
     engines: ["E11"],
     title: "Personal Loan Calculator Australia: Repayments and Schedule",
     description:
-      "Calculate personal loan repayments, total interest and payoff date, with a full loan payment schedule, optional monthly fees and the working behind every figure.",
+      "Calculate personal loan repayments, total interest and payoff date, with a full payment schedule, optional monthly fees and the working behind every figure.",
   }),
   simpleEntry({
     id: "AU-DEBT-003",
@@ -133,7 +133,7 @@ const breadthEntries: RegistryEntry[] = [
     displayName: "Car Loan Calculator",
     category: "loans-debt",
     engines: ["E11"],
-    title: "Car Loan Repayment Calculator Australia: Balloon and Residual",
+    title: "Car Loan Repayment Calculator Australia: Balloon or Residual",
     description:
       "Calculate car loan repayments with or without a balloon or residual payment. See total cost, total interest and the full schedule, period by period.",
   }),
@@ -199,9 +199,9 @@ const breadthEntries: RegistryEntry[] = [
     calculationClass: "B",
     engines: ["E08"],
     rulePacks: ["stamp-duty"],
-    title: "Property Buying Costs Calculator Australia: Conveyancing and Duty",
+    title: "Property Buying Costs Calculator: Stamp Duty, Conveyancing",
     description:
-      "Upfront costs of buying a house: transfer duty plus conveyancing, inspection, loan and registration fees for the total cash needed. Duty from official state tables.",
+      "Upfront costs of buying a house: stamp duty plus conveyancing, inspection, loan and registration fees, for the total cash needed. Duty from state tables.",
   }),
   simpleEntry({
     id: "AU-BIZ-006",
@@ -242,7 +242,7 @@ const entries: RegistryEntry[] = [
     slug: "extra-repayments-calculator",
     displayName: "Extra Repayments Calculator",
     engines: ["E07"],
-    title: "Extra Repayments Calculator Australia: Pay Off Your Loan Sooner",
+    title: "Extra Repayments Calculator Australia: Mortgage Paid Sooner",
     description:
       "See the interest and years saved by regular or one-off extra mortgage repayments, computed on a dated schedule rather than a shortcut formula. Working shown.",
   }),

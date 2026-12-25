@@ -32,7 +32,7 @@ test.describe("GST calculator (draft rules dev preview)", () => {
     await page.goto("/au/business/gst-calculator");
     await page.getByLabel("Amount excluding GST").fill("100");
     await expect(page.getByRole("status").filter({ hasText: "$110.00" })).toBeVisible();
-    await expect(page.getByText("$10.00").first()).toBeVisible();
+    await expect(page.getByRole("region", { name: "Results" }).getByText("$10.00").first()).toBeVisible();
 
     await page.getByRole("tab", { name: "Working" }).click();
     await expect(page.getByText("gst = exclusive × g")).toBeVisible();
@@ -85,7 +85,7 @@ test.describe("GST calculator (draft rules dev preview)", () => {
     await page.getByLabel("Unit amount for line 1").fill("1500.33");
     await expect(page.getByRole("status").filter({ hasText: "$1,650.36" })).toBeVisible();
     await page.getByRole("tab", { name: "Breakdown" }).click();
-    await expect(page.getByRole("table")).toContainText("Totals");
+    await expect(page.getByRole("tabpanel").getByRole("table")).toContainText("Totals");
   });
 
   test("calculator page is axe-clean in both themes", async ({ page }) => {
