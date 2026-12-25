@@ -97,7 +97,7 @@ export default async function MethodologyPage({ params }: { params: Promise<{ sl
           </p>
           <ul className="mt-4 grid gap-4">
             {packs.map((pack) => (
-              <li key={pack.rulePackId} className="grid gap-2 border-b border-hairline pb-4">
+              <li key={`${pack.rulePackId}@${pack.rulesVersion}`} className="grid gap-2 border-b border-hairline pb-4">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <span className="font-mono text-[13px] text-ink">{pack.rulePackId}</span>
                   <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-ink-3">

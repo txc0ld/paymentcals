@@ -4,6 +4,7 @@ import {
   incomeTaxPacks,
   medicarePacks,
   paygWithholdingPacks,
+  sapto2627Pack,
   saptoPack,
   sbitoPack,
   stslPacks,
@@ -244,12 +245,16 @@ describe("net-to-gross (AU-PAY-004, §12.2)", () => {
 
 describe("SAPTO (F-TAX-006)", () => {
   const saptoResolution: AuPayResolution = {
-    ...resolutionFor("2026-27"),
+    ...resolutionFor("2025-26"),
     sapto: { pack: saptoPack, manifestRef: ref(saptoPack) },
   };
-  const saptoInput = (income: string, status: "single" | "couple_each" | "illness_separated_each" = "single") =>
+  const saptoInput = (
+    income: string,
+    status: "single" | "couple_each" | "illness_separated_each" = "single",
+    financialYear: "2025-26" | "2026-27" = "2025-26",
+  ) =>
     zAuPayInput.parse({
-      financialYear: "2026-27",
+      financialYear,
       income: { amount: aud(income), frequency: "annually" },
       package: { treatment: "base_plus_super" },
       taxpayer: { residency: "resident", sapto: { eligible: true, status } },
@@ -282,6 +287,51 @@ describe("SAPTO (F-TAX-006)", () => {
     const grossTax = Number(output.liability.grossIncomeTax.minorUnits);
     const lito = Number(output.liability.litoOffset.minorUnits);
     expect(Number(output.liability.saptoOffset.minorUnits)).toBe(Math.max(0, grossTax - lito));
+  });
+
+  it("applies the SAPTO Medicare levy thresholds while an entitlement remains", () => {
+    // 2025-26, single: 0.10 × (45,000 − 44,268), not 2% of 45,000.
+    const { output } = computeAuPay(saptoInput("45000"), saptoResolution);
+    expect(output.liability.medicareLevy.minorUnits).toBe("7320");
+  });
+
+  it("returns to the ordinary Medicare levy once SAPTO shades out to nil", () => {
+    // $52,758 still leaves a $1 offset; $52,759 is the published cut-out.
+    expect(computeAuPay(saptoInput("52758"), saptoResolution).output.liability.medicareLevy.minorUnits).toBe("84900");
+    expect(computeAuPay(saptoInput("52759"), saptoResolution).output.liability.medicareLevy.minorUnits).toBe("105518");
+  });
+
+  it("the next $1,000 uses the same thresholds as a full recalculation", () => {
+    for (const [income, next] of [["45000", "46000"], ["52000", "53000"]] as const) {
+      const now = computeAuPay(saptoInput(income), saptoResolution).output;
+      const then = computeAuPay(saptoInput(next), saptoResolution).output;
+      expect(Number(now.netValueOfNextThousand.minorUnits)).toBe(
+        Number(then.netAnnualCash.minorUnits) - Number(now.netAnnualCash.minorUnits),
+      );
+    }
+  });
+
+  it("does not change the levy for someone who is not claiming SAPTO", () => {
+    const input = zAuPayInput.parse({
+      financialYear: "2025-26",
+      income: { amount: aud("45000"), frequency: "annually" },
+      package: { treatment: "base_plus_super" },
+      taxpayer: { residency: "resident" },
+    });
+    expect(computeAuPay(input, saptoResolution).output.liability.medicareLevy.minorUnits).toBe("90000");
+  });
+
+  it("uses the 2026-27 thresholds for 2026-27: $45,000 → $1,110", () => {
+    const { output, warnings } = computeAuPay(saptoInput("45000", "single", "2026-27"), {
+      ...resolutionFor("2026-27"),
+      sapto: { pack: sapto2627Pack, manifestRef: ref(sapto2627Pack) },
+    });
+    // 2,230 − 0.125 × (45,000 − 36,034) = 1,109.25 → 1,110.
+    expect(output.liability.saptoOffset.minorUnits).toBe("111000");
+    // The 2026-27 low-income Medicare thresholds are unpublished: full levy, with a warning.
+    expect(output.liability.medicareLevy.minorUnits).toBe("90000");
+    expect(warnings.map((w) => w.code)).toContain("PC-CALC-0202");
+    expect(warnings.find((w) => w.code === "PC-CALC-0204")?.message).toContain("2026-27");
   });
 
   it("fails closed when SAPTO is claimed but no pack resolves", () => {

@@ -15,6 +15,7 @@ export {
   medicareLevy,
   medicareLevySurcharge,
   progressiveTax,
+  saptoEntitlement,
   stslRepayment,
   RuleValueUnavailableError,
 } from "./liability";

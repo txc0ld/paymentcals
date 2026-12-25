@@ -14,6 +14,7 @@ import auSuperThresholds from "./packs/au-super-thresholds.json" with { type: "j
 import auWpiQuarterly from "./packs/au-wpi-quarterly.json" with { type: "json" };
 import auLenderRates from "./packs/au-lender-rates.json" with { type: "json" };
 import auSapto from "./packs/au-sapto.json" with { type: "json" };
+import auSapto2627 from "./packs/au-sapto-2026-27.json" with { type: "json" };
 import auSbito from "./packs/au-sbito.json" with { type: "json" };
 import auHelpIndexation from "./packs/au-help-indexation.json" with { type: "json" };
 import auGstRegistration from "./packs/au-gst-registration.json" with { type: "json" };
@@ -25,6 +26,7 @@ import auDutyConcAct from "./packs/au-duty-concessions-act.json" with { type: "j
 import incomeTax2425 from "./packs/au-income-tax-2024-25.json" with { type: "json" };
 import incomeTax2526 from "./packs/au-income-tax-2025-26.json" with { type: "json" };
 import incomeTax2627 from "./packs/au-income-tax-2026-27.json" with { type: "json" };
+import incomeTax2627v2 from "./packs/au-income-tax-2026-27.v0-2-0.json" with { type: "json" };
 import medicare2425 from "./packs/au-medicare-2024-25.json" with { type: "json" };
 import medicare2526 from "./packs/au-medicare-2025-26.json" with { type: "json" };
 import medicare2627 from "./packs/au-medicare-2026-27.json" with { type: "json" };
@@ -80,7 +82,10 @@ export const superBalanceByAgePack: SuperStatisticsRulePack = zSuperStatisticsRu
 export const superThresholdsPack: SuperThresholdsRulePack = zSuperThresholdsRulePack.parse(auSuperThresholds);
 export const wpiPack: WpiRulePack = zWpiRulePack.parse(auWpiQuarterly);
 export const lenderRatesPack: LenderRatesRulePack = zLenderRatesRulePack.parse(auLenderRates);
+/** SAPTO thresholds for 2025-26. */
 export const saptoPack: SaptoRulePack = zSaptoRulePack.parse(auSapto);
+/** SAPTO thresholds for 2026-27, which moved with the 1 July 2026 tax cut. */
+export const sapto2627Pack: SaptoRulePack = zSaptoRulePack.parse(auSapto2627);
 export const sbitoPack: SbitoRulePack = zSbitoRulePack.parse(auSbito);
 export const helpIndexationPack: HelpIndexationRulePack = zHelpIndexationRulePack.parse(auHelpIndexation);
 export const gstRegistrationPack: GstRegistrationRulePack = zGstRegistrationRulePack.parse(auGstRegistration);
@@ -92,6 +97,12 @@ export const dutyConcessionPacks: DutyConcessionRulePack[] = [auDutyConcNsw, auD
 export const incomeTaxPacks: IncomeTaxRulePack[] = [incomeTax2425, incomeTax2526, incomeTax2627].map(
   (p) => zIncomeTaxRulePack.parse(p),
 );
+/**
+ * FY2026-27 v0.2.0: v0.1.0 plus the foreign-resident brackets the ATO published
+ * on 19 November 2026. It sits beside v0.1.0 so residents keep a runnable pack
+ * while this version waits for human activation.
+ */
+export const incomeTax2627ForeignPack: IncomeTaxRulePack = zIncomeTaxRulePack.parse(incomeTax2627v2);
 export const medicarePacks: MedicareRulePack[] = [medicare2425, medicare2526, medicare2627].map((p) =>
   zMedicareRulePack.parse(p),
 );
@@ -117,12 +128,14 @@ export const allAuRulePacks: readonly RulePackV1[] = [
   wpiPack,
   lenderRatesPack,
   saptoPack,
+  sapto2627Pack,
   sbitoPack,
   helpIndexationPack,
   gstRegistrationPack,
   schedule5Pack,
   ...dutyConcessionPacks,
   ...incomeTaxPacks,
+  incomeTax2627ForeignPack,
   ...medicarePacks,
   ...stslPacks,
   ...superGuaranteePacks,

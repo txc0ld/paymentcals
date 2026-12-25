@@ -33,6 +33,7 @@ import {
   medicareLevy,
   medicareLevySurcharge,
   progressiveTax,
+  saptoEntitlement,
   stslRepayment,
 } from "./liability";
 import { zAuPayInput, type AuPayInput, type AuPayOutput, type WithholdingCycle } from "./schema";
@@ -182,6 +183,39 @@ export function computeAuPay(input: AuPayInput, resolution: AuPayResolution): Li
       ? (Dec.min(litoAmount(taxableIncome, taxRules), grossTax) as DecimalValue)
       : zero();
 
+  const rfb = moneyDec(adj.reportableFringeBenefits);
+  const netInvestmentLosses = moneyDec(adj.netInvestmentLosses);
+  const exemptForeign = moneyDec(adj.exemptForeignEmploymentIncome);
+  // MLS income adds RFB, reportable super and net investment losses to
+  // taxable income (ATO income-for-surcharge-purposes definition).
+  const surchargeExtras = rfb.plus(salarySacrifice).plus(netInvestmentLosses) as DecimalValue;
+
+  /* SAPTO entitlement comes before the Medicare levy because it decides which
+   * low-income thresholds the levy uses. Rebate income is approximated with
+   * the same components as the surcharge income tests; the exact statutory
+   * definition also includes reportable super beyond salary sacrifice. */
+  const saptoClaim =
+    input.taxpayer.sapto?.eligible && input.taxpayer.residency === "resident"
+      ? input.taxpayer.sapto
+      : null;
+  if (saptoClaim && !resolution.sapto) {
+    throw new RulesUnavailableError(`SAPTO rules are not available for ${input.financialYear}.`);
+  }
+  const saptoRules = resolution.sapto?.pack.rules ?? null;
+  const saptoEntitlementAt = (taxable: DecimalValue): DecimalValue => {
+    if (!saptoClaim || !saptoRules) return zero();
+    const entitlement = saptoEntitlement(
+      taxable.plus(surchargeExtras) as DecimalValue,
+      saptoClaim.status,
+      saptoRules,
+    );
+    if (entitlement === null) {
+      throw new RulesUnavailableError(`SAPTO status ${saptoClaim.status} is not in the resolved pack.`);
+    }
+    return entitlement;
+  };
+  const currentSaptoEntitlement = saptoEntitlementAt(taxableIncome);
+
   const medicareContext = {
     status: input.taxpayer.medicare.status,
     familyStatus: input.taxpayer.medicare.familyStatus,
@@ -190,7 +224,10 @@ export function computeAuPay(input: AuPayInput, resolution: AuPayResolution): Li
   };
   const levyResult =
     input.taxpayer.residency === "resident"
-      ? medicareLevy(taxableIncome, resolution.medicare.pack.rules, medicareContext)
+      ? medicareLevy(taxableIncome, resolution.medicare.pack.rules, {
+          ...medicareContext,
+          saptoEntitled: currentSaptoEntitlement.greaterThan(0),
+        })
       : { levy: zero(), usedFamilyReduction: false };
   if (levyResult.usedFamilyReduction) {
     warnings.push({
@@ -215,41 +252,16 @@ export function computeAuPay(input: AuPayInput, resolution: AuPayResolution): Li
     });
   }
 
-  const rfb = moneyDec(adj.reportableFringeBenefits);
-  const netInvestmentLosses = moneyDec(adj.netInvestmentLosses);
-  const exemptForeign = moneyDec(adj.exemptForeignEmploymentIncome);
-  // MLS income adds RFB, reportable super and net investment losses to
-  // taxable income (ATO income-for-surcharge-purposes definition).
-  const surchargeExtras = rfb.plus(salarySacrifice).plus(netInvestmentLosses) as DecimalValue;
-
   /* SAPTO (seniors and pensioners tax offset), non-refundable against income
-   * tax after LITO. Rebate income is approximated with the same components
-   * as the surcharge income tests; the exact statutory definition also
-   * includes reportable super beyond salary sacrifice. */
+   * tax after LITO. */
   let sapto = zero();
-  const saptoClaim = input.taxpayer.sapto;
-  if (saptoClaim?.eligible && input.taxpayer.residency === "resident") {
-    if (!resolution.sapto) {
-      throw new RulesUnavailableError(
-        `SAPTO rules are not available for ${input.financialYear}.`,
-      );
-    }
-    const saptoRules = resolution.sapto.pack.rules;
-    const row = saptoRules.statuses.find((s) => s.status === saptoClaim.status);
-    if (!row) {
-      throw new RulesUnavailableError(`SAPTO status ${saptoClaim.status} is not in the resolved pack.`);
-    }
+  if (saptoClaim && saptoRules) {
     const rebateIncome = taxableIncome.plus(surchargeExtras) as DecimalValue;
-    const excess = Dec.max(zero(), rebateIncome.minus(new Dec(row.shadingOutThreshold))) as DecimalValue;
-    const raw = new Dec(row.maxOffset).minus(excess.times(new Dec(saptoRules.shadeOutRatePerDollar)));
-    // The page: "We round up the amount to the nearest whole dollar."
-    const entitlement = Dec.max(zero(), raw.toDecimalPlaces(0, Dec.ROUND_CEIL)) as DecimalValue;
-    sapto = Dec.min(entitlement, Dec.max(zero(), grossTax.minus(lito)) as DecimalValue) as DecimalValue;
+    sapto = Dec.min(currentSaptoEntitlement, Dec.max(zero(), grossTax.minus(lito)) as DecimalValue) as DecimalValue;
     warnings.push({
       code: "PC-CALC-0204",
       severity: "info",
-      message:
-        "SAPTO uses rebate income approximated as taxable income plus reportable fringe benefits, salary-sacrificed super and net investment losses; the pack carries the latest published (2025-26) thresholds.",
+      message: `SAPTO uses rebate income approximated as taxable income plus reportable fringe benefits, salary-sacrificed super and net investment losses, with the ${saptoRules.financialYear} thresholds.`,
     });
     trace.push({
       id: "sapto",
@@ -356,9 +368,13 @@ export function computeAuPay(input: AuPayInput, resolution: AuPayResolution): Li
     input.taxpayer.residency === "resident"
       ? (Dec.min(litoAmount(bumpTaxable, taxRules), bumpTax) as DecimalValue)
       : zero();
+  const bumpSaptoEntitlement = saptoEntitlementAt(bumpTaxable);
   const bumpLevy =
     input.taxpayer.residency === "resident"
-      ? medicareLevy(bumpTaxable, resolution.medicare.pack.rules, medicareContext).levy
+      ? medicareLevy(bumpTaxable, resolution.medicare.pack.rules, {
+          ...medicareContext,
+          saptoEntitled: bumpSaptoEntitlement.greaterThan(0),
+        }).levy
       : zero();
   const bumpMls =
     input.taxpayer.residency === "resident"
@@ -377,18 +393,10 @@ export function computeAuPay(input: AuPayInput, resolution: AuPayResolution): Li
       resolution.stsl.pack.rules,
     );
   }
-  let bumpSapto = zero();
-  if (saptoClaim?.eligible && input.taxpayer.residency === "resident" && resolution.sapto) {
-    const saptoRules = resolution.sapto.pack.rules;
-    const row = saptoRules.statuses.find((s) => s.status === saptoClaim.status);
-    if (row) {
-      const bumpRebate = bumpTaxable.plus(surchargeExtras) as DecimalValue;
-      const bumpExcess = Dec.max(zero(), bumpRebate.minus(new Dec(row.shadingOutThreshold))) as DecimalValue;
-      const bumpRaw = new Dec(row.maxOffset).minus(bumpExcess.times(new Dec(saptoRules.shadeOutRatePerDollar)));
-      const bumpEntitlement = Dec.max(zero(), bumpRaw.toDecimalPlaces(0, Dec.ROUND_CEIL)) as DecimalValue;
-      bumpSapto = Dec.min(bumpEntitlement, Dec.max(zero(), bumpTax.minus(bumpLito)) as DecimalValue) as DecimalValue;
-    }
-  }
+  const bumpSapto = Dec.min(
+    bumpSaptoEntitlement,
+    Dec.max(zero(), bumpTax.minus(bumpLito)) as DecimalValue,
+  ) as DecimalValue;
   let bumpSbito = zero();
   if (sbitoClaim && resolution.sbito) {
     const sbitoRules = resolution.sbito.pack.rules.current;

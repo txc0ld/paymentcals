@@ -1,7 +1,7 @@
 import fc from "fast-check";
 import { describe, expect, it } from "vitest";
 import { Dec, dec, type DecimalValue } from "@paymentcalcs/calculation-core";
-import { incomeTaxPacks, medicarePacks, stslPacks } from "@paymentcalcs/rules-au";
+import { incomeTax2627ForeignPack, incomeTaxPacks, medicarePacks, stslPacks } from "@paymentcalcs/rules-au";
 import {
   litoAmount,
   medicareLevy,
@@ -100,6 +100,50 @@ describe("Medicare levy — official worked example (PAY-AC-004)", () => {
     expect(medicareLevy(d(aboveUpper), rules, single).levy.toFixed(2)).toBe(
       d(aboveUpper).times("0.02").toFixed(2),
     );
+  });
+});
+
+describe("Medicare levy — SAPTO thresholds", () => {
+  const rules = byYear(medicarePacks, "2025-26").rules;
+  const senior = {
+    status: "standard" as const,
+    familyStatus: "single" as const,
+    dependants: 0,
+    spouseIncome: d(0),
+    saptoEntitled: true,
+  };
+
+  it("uses the higher single thresholds: nil to $44,268, then 10c per dollar", () => {
+    expect(medicareLevy(d(44_268), rules, senior).levy.toFixed(2)).toBe("0.00");
+    // 0.10 × (45,000 − 44,268)
+    expect(medicareLevy(d(45_000), rules, senior).levy.toFixed(2)).toBe("73.20");
+  });
+
+  it("leaves the ordinary thresholds in place without an entitlement", () => {
+    expect(medicareLevy(d(45_000), rules, { ...senior, saptoEntitled: false }).levy.toFixed(2)).toBe("900.00");
+  });
+
+  it("uses the higher family thresholds, including the per-child increase", () => {
+    const couple = { ...senior, familyStatus: "family" as const, spouseIncome: d(20_000) };
+    // Family income 63,000 against 61,623.
+    expect(medicareLevy(d(43_000), rules, couple).levy.toFixed(2)).toBe("137.70");
+    expect(medicareLevy(d(43_000), rules, { ...couple, dependants: 1 }).levy.toFixed(2)).toBe("0.00");
+    expect(medicareLevy(d(43_000), rules, { ...couple, saptoEntitled: false }).levy.toFixed(2)).toBe("860.00");
+  });
+
+  it("fails closed when the SAPTO thresholds are missing", () => {
+    const missing = { ...rules, lowIncomeSingle: { ...rules.lowIncomeSingle!, saptoLower: null, saptoUpper: null } };
+    expect(() => medicareLevy(d(45_000), missing, senior)).toThrow(/SAPTO thresholds/);
+  });
+});
+
+describe("Foreign resident brackets FY2026-27", () => {
+  it("reproduces the ATO table's stated base amounts", () => {
+    const brackets = incomeTax2627ForeignPack.rules.foreignResident!;
+    expect(progressiveTax(d(100_000), brackets).toFixed(2)).toBe("30000.00");
+    expect(progressiveTax(d(135_000), brackets).toFixed(2)).toBe("40500.00");
+    expect(progressiveTax(d(190_000), brackets).toFixed(2)).toBe("60850.00");
+    expect(progressiveTax(d(200_000), brackets).toFixed(2)).toBe("65350.00");
   });
 });
 

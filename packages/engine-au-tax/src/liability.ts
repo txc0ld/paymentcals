@@ -2,6 +2,7 @@ import { Dec, dec, type DecimalValue } from "@paymentcalcs/calculation-core";
 import type {
   IncomeTaxRules,
   MedicareRules,
+  SaptoRules,
   StslRules,
   TaxBracket,
 } from "@paymentcalcs/rules-au";
@@ -64,17 +65,54 @@ export function litoAmount(taxableIncome: DecimalValue, rules: IncomeTaxRules): 
   return zero;
 }
 
+/**
+ * SAPTO entitlement after shade-out, before the cap at tax payable (F-TAX-006).
+ * Null when the status has no row in the pack.
+ */
+export function saptoEntitlement(
+  rebateIncome: DecimalValue,
+  status: SaptoRules["statuses"][number]["status"],
+  rules: SaptoRules,
+): DecimalValue | null {
+  const row = rules.statuses.find((s) => s.status === status);
+  if (!row) return null;
+  const zero = new Dec(0) as DecimalValue;
+  const excess = Dec.max(zero, rebateIncome.minus(dec(row.shadingOutThreshold))) as DecimalValue;
+  const raw = dec(row.maxOffset).minus(excess.times(dec(rules.shadeOutRatePerDollar)));
+  // The page: "We round up the amount to the nearest whole dollar."
+  return Dec.max(zero, raw.toDecimalPlaces(0, Dec.ROUND_CEIL)) as DecimalValue;
+}
+
 export interface MedicareContext {
   status: "standard" | "half_exemption" | "full_exemption";
   familyStatus: "single" | "family";
   dependants: number;
   spouseIncome: DecimalValue;
+  /**
+   * True when the taxpayer has a SAPTO entitlement above zero after shade-out,
+   * which switches the levy to the higher seniors and pensioners thresholds.
+   * Once the entitlement shades out to zero the ordinary thresholds apply.
+   */
+  saptoEntitled?: boolean;
 }
 
 export interface MedicareResult {
   levy: DecimalValue;
   /** True when the family reduction path was used (approximation — warned). */
   usedFamilyReduction: boolean;
+}
+
+/** Pick the ordinary or SAPTO threshold pair; a missing SAPTO pair fails closed. */
+function levyThresholds(
+  row: { lower: string; upper: string; saptoLower: string | null; saptoUpper: string | null },
+  saptoEntitled: boolean,
+  what: string,
+): { lower: string; upper: string } {
+  if (!saptoEntitled) return { lower: row.lower, upper: row.upper };
+  if (row.saptoLower === null || row.saptoUpper === null) {
+    throw new RuleValueUnavailableError(`medicare ${what} SAPTO thresholds`);
+  }
+  return { lower: row.saptoLower, upper: row.saptoUpper };
 }
 
 /** Medicare levy with low-income reduction (F-TAX-003). */
@@ -86,10 +124,12 @@ export function medicareLevy(
   const zero = new Dec(0) as DecimalValue;
   if (context.status === "full_exemption") return { levy: zero, usedFamilyReduction: false };
   if (rules.levyRate === null) throw new RuleValueUnavailableError("medicare levyRate");
+  const saptoEntitled = context.saptoEntitled === true;
   let levy = taxableIncome.times(dec(rules.levyRate)) as DecimalValue;
 
   if (context.familyStatus === "single" && rules.lowIncomeSingle) {
-    const { lower, upper, phaseInRate } = rules.lowIncomeSingle;
+    const { phaseInRate } = rules.lowIncomeSingle;
+    const { lower, upper } = levyThresholds(rules.lowIncomeSingle, saptoEntitled, "lowIncomeSingle");
     if (taxableIncome.lessThanOrEqualTo(dec(lower))) {
       levy = zero;
     } else if (taxableIncome.lessThanOrEqualTo(dec(upper))) {
@@ -106,8 +146,9 @@ export function medicareLevy(
     const upperIncrease = new Dec(rules.lowIncomeFamily.perDependentChildUpperIncrease).times(
       Math.max(0, context.dependants),
     );
-    const lower = dec(rules.lowIncomeFamily.lower).plus(childIncrease) as DecimalValue;
-    const upper = dec(rules.lowIncomeFamily.upper).plus(upperIncrease) as DecimalValue;
+    const family = levyThresholds(rules.lowIncomeFamily, saptoEntitled, "lowIncomeFamily");
+    const lower = dec(family.lower).plus(childIncrease) as DecimalValue;
+    const upper = dec(family.upper).plus(upperIncrease) as DecimalValue;
     if (familyIncome.lessThanOrEqualTo(lower)) {
       levy = zero;
       usedFamilyReduction = true;

@@ -1,0 +1,56 @@
+{
+  "rulePackId": "au-sapto-2026-27",
+  "jurisdiction": "AU",
+  "subdivision": null,
+  "domain": "sapto",
+  "effectiveFrom": "2026-07-01",
+  "effectiveTo": "2027-06-30",
+  "status": "in_review",
+  "schemaVersion": 1,
+  "rulesVersion": "0.1.0",
+  "sources": [
+    {
+      "sourceId": "ato-sapto-2026-27-2026-12-25",
+      "authority": "Australian Taxation Office",
+      "title": "Personal income tax - new tax cuts for every Australian taxpayer (SAPTO rates and rebate income thresholds for 2026-27)",
+      "url": "https://www.ato.gov.au/about-ato/new-legislation/in-detail/individuals/personal-income-tax-new-tax-cuts-for-every-australian-taxpayer",
+      "jurisdiction": "AU",
+      "domain": "sapto",
+      "publicationDate": "2026-05-13",
+      "retrievedAt": "2026-12-25T09:12:06+08:00",
+      "archivedSnapshotRef": "compliance-archive/sources/ato/sapto-2026-27.2026-12-25.png",
+      "contentHash": "f070cab04dc878f4b541f65736ff2c89eff8fb2fe8abd9003c4119e05a0ca2ab",
+      "notes": "Page last updated 13 May 2026 and states the measure is law. Archived as a browser capture, so contentHash covers the PNG, not the page HTML. Cut-out = shade-out + max/0.125 verified for all three rows, which also confirms the 12.5c shade-out rate carried from the 2025-26 pack."
+    }
+  ],
+  "review": {
+    "preparedBy": "claude-build-agent",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "verifiedAt": null,
+  "rules": {
+    "financialYear": "2026-27",
+    "shadeOutRatePerDollar": "0.125",
+    "statuses": [
+      {
+        "status": "single",
+        "maxOffset": "2230",
+        "shadingOutThreshold": "36034",
+        "cutOutThreshold": "53874"
+      },
+      {
+        "status": "couple_each",
+        "maxOffset": "1602",
+        "shadingOutThreshold": "31847",
+        "cutOutThreshold": "44663"
+      },
+      {
+        "status": "illness_separated_each",
+        "maxOffset": "2040",
+        "shadingOutThreshold": "34767",
+        "cutOutThreshold": "51087"
+      }
+    ]
+  }
+}
